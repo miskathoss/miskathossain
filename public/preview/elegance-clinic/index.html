@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elegance Clinic | Aesthetics in Sudbury, Suffolk</title>
+<meta name="description" content="Dermal filler, lip blush, fat-dissolving, laser and cryotherapy treatments by Jodie at Elegance Clinic, Friars Street, Sudbury. Real results and every price on the page. Book on Fresha.">
+<meta property="og:title" content="Elegance Clinic, Sudbury">
+<meta property="og:description" content="Real results and every price on the label. Redesign concept and site audit by Miskat Hossain.">
+<meta property="og:image" content="https://miskathossain.net/preview/elegance-clinic/hero-preview.png">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#EEF0EA">
+<link rel="icon" href="/preview/elegance-clinic/logo.png">
+<link rel="preload" as="image" href="/preview/elegance-clinic/jar-coral.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Hanken+Grotesk:wght@400;500;600&family=Kalam:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --haze-0: #F6F7F3;
+    --haze: #EEF0EA;
+    --haze-2: #DDE1D7;
+    --haze-3: #B9BFB2;
+    --ink-3: #5B6156;
+    --ink-2: #4C5249;
+    --ink: #26231F;
+    --kraft: #D8BD94;
+    --kraft-2: #C9A97E;
+    --kraft-ink: #3A2E1F;
+    --shelf: #A9845A;
+    --ruby: #8E1F3A;
+    --ruby-2: #741630;
+    --coral: #D9604F;
+    --dill: #4F6E42;
+    --gold: #C4A424;
+    --gold-2: #9C8016;
+    --white: #FFFFFF;
+    --serif: 'Gilda Display', 'Times New Roman', serif;
+    --sans: 'Hanken Grotesk', system-ui, sans-serif;
+    --hand: 'Kalam', 'Segoe Print', cursive;
+    --stamp: 'Special Elite', 'Courier New', monospace;
+    --ease-out: cubic-bezier(.16, 1, .3, 1);
+    --wrap: 1312px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body { margin: 0; background: var(--haze); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  h1, h2, h3, p { margin: 0; }
+  button { font: inherit; color: inherit; }
+  ::selection { background: var(--ruby); color: var(--white); }
+  :focus-visible { outline: 2px solid var(--ruby); outline-offset: 3px; border-radius: 4px; }
+  html { scrollbar-color: var(--haze-3) var(--haze); }
+  ::-webkit-scrollbar { width: 12px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--haze); }
+  ::-webkit-scrollbar-thumb { background: var(--haze-3); border-radius: 8px; border: 3px solid var(--haze); }
+  .wrap { width: min(var(--wrap), 100% - 64px); margin-inline: auto; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .skip { position: absolute; left: 16px; top: -60px; z-index: 80; background: var(--ink); color: var(--white); padding: 10px 16px; border-radius: 8px; }
+  .skip:focus { top: 12px; }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 12px 24px; border-radius: 999px; border: 0; font: 600 16px/1.2 var(--sans); text-decoration: none; cursor: pointer; transition: background-color 200ms ease, transform 200ms var(--ease-out), box-shadow 200ms ease; }
+  .btn svg { flex: none; }
+  .btn-ruby { background: var(--ruby); color: var(--white); box-shadow: 0 10px 22px -12px rgba(142,31,58,.7); }
+  .btn-ruby:hover { background: var(--ruby-2); transform: translateY(-1px); }
+  .btn-ruby:active { transform: translateY(0); }
+  .btn-ink { background: var(--ink); color: var(--white); }
+  .btn-ink:hover { background: #000; }
+  .link-call { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; padding: 10px 4px; min-height: 44px; }
+  .link-call span { text-decoration: underline; text-decoration-color: var(--haze-3); }
+  .link-call:hover span { text-decoration-color: var(--ink); }
+
+  /* Header */
+  .site-header { position: sticky; top: 0; z-index: 30; background: rgba(238,240,234,.92); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); border-bottom: 1px solid transparent; transition: border-color 200ms ease; }
+  .site-header.scrolled { border-bottom-color: var(--haze-2); }
+  .head-row { display: flex; align-items: center; gap: 28px; height: 72px; }
+  .brand { display: block; flex: none; }
+  .brand img { width: 214px; height: auto; margin-left: -10px; }
+  .nav { display: flex; gap: 26px; margin-left: auto; }
+  .nav a { text-decoration: none; font-size: 15.5px; font-weight: 500; color: var(--ink-2); padding: 8px 0; }
+  .nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
+  .head-phone { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .site-header .btn { min-height: 42px; padding: 10px 18px; font-size: 15px; }
+  .menu-btn { display: none; }
+
+  /* Hero */
+  .hero { padding: 26px 0 0; }
+  .hero-top { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
+  .hero h1 { font: 400 clamp(40px, 3.7vw, 54px)/1.06 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
+  .lede { margin-top: 18px; font-size: 18px; line-height: 1.58; color: var(--ink-2); max-width: 34em; }
+  .trust { display: flex; align-items: center; gap: 14px; margin-top: 22px; }
+  .trust img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; border: 2px solid var(--white); box-shadow: 0 6px 14px -8px rgba(38,35,31,.5); }
+  .trust p { font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+  .trust b { color: var(--ink); font-weight: 600; }
+  .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 24px; }
+
+  /* Viewer + label */
+  .counter { display: grid; grid-template-columns: var(--ph, 344px) minmax(0, 1fr); gap: 24px; align-items: stretch; }
+  .viewer { margin: 0; display: flex; flex-direction: column; }
+  .photo { position: relative; aspect-ratio: 1 / 1; width: 100%; background: var(--haze-2); border-radius: 6px; overflow: hidden; box-shadow: 0 18px 34px -22px rgba(38,35,31,.55); }
+  .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: filter 520ms var(--ease-out), opacity 360ms ease; }
+  .photo.swap img { filter: blur(14px) saturate(.6); opacity: .4; }
+  .band { position: absolute; pointer-events: none; backdrop-filter: saturate(.45) brightness(1.05); -webkit-backdrop-filter: saturate(.45) brightness(1.05); background: rgba(238,240,234,.26); transition: background-color 520ms var(--ease-out); }
+  .band.on { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(238,240,234,0); }
+  .photo.racking .band:not(.on) { animation: rack 620ms var(--ease-out); }
+  @keyframes rack { 0% { backdrop-filter: blur(8px) saturate(.45); -webkit-backdrop-filter: blur(8px) saturate(.45); } 100% { backdrop-filter: blur(0) saturate(.45) brightness(1.05); -webkit-backdrop-filter: blur(0) saturate(.45) brightness(1.05); } }
+  .band-tag { position: absolute; left: 10px; bottom: 8px; font: 400 12px/1 var(--stamp); color: var(--ink); background: rgba(246,247,243,.86); padding: 4px 7px 3px; border-radius: 2px; }
+  .stages { position: relative; display: flex; justify-content: space-between; margin-top: 14px; padding-top: 2px; }
+  .stages[hidden] { display: none; }
+  .stages::before { content: ""; position: absolute; left: 9px; right: 9px; top: 10px; height: 2px; background: var(--ink-2); opacity: .5; }
+  .stage-btn { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 44px; min-height: 48px; padding: 0 2px 4px; border: 0; background: none; font: 400 13.5px/1.1 var(--stamp); color: var(--ink-2); cursor: pointer; white-space: nowrap; }
+  .stage-btn:first-child { align-items: flex-start; }
+  .stage-btn:last-child { align-items: flex-end; }
+  .stage-btn::before { content: ""; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--ink-2); background: var(--haze); box-sizing: border-box; transition: background-color 200ms ease, border-color 200ms ease, transform 300ms var(--ease-out); }
+  .stage-btn:hover { color: var(--ink); }
+  .stage-btn:hover::before { transform: scale(1.12); }
+  .stage-btn[aria-pressed="true"] { color: var(--ink); }
+  .stage-btn[aria-pressed="true"]::before { background: var(--ink); border-color: var(--ink); }
+  .stage-btn[aria-pressed="true"].settled { color: var(--dill); }
+  .stage-btn[aria-pressed="true"].settled::before { background: var(--dill); border-color: var(--dill); }
+  .credit { margin-top: 8px; font-size: 13px; color: var(--ink-3); }
+
+  .label { position: relative; align-self: start; background: var(--kraft) url(/preview/elegance-clinic/kraft.jpg) 0 0 / 380px; color: var(--kraft-ink); border-radius: 3px; padding: 26px 24px 22px; display: flex; flex-direction: column; transform: rotate(.4deg); box-shadow: 0 1px 0 rgba(255,255,255,.4) inset, 0 16px 30px -20px rgba(58,46,31,.6); }
+  .label::before { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(58,46,31,.28); border-radius: 2px; pointer-events: none; }
+  .label-name { font: 700 34px/1.05 var(--hand); transition: opacity 260ms ease; }
+  .label-stamp { align-self: flex-start; margin-top: 12px; font: 400 14px/1.35 var(--stamp); color: var(--ruby); border: 1.5px solid currentColor; border-radius: 3px; padding: 4px 8px 3px; transform: rotate(-1.2deg); opacity: .88; }
+  .label-opts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; border: 0; padding: 0; }
+  .label-opts legend { font-size: 13px; font-weight: 600; margin-bottom: 8px; padding: 0; }
+  .opt { position: relative; }
+  .opt input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .opt span { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(58,46,31,.4); border-radius: 999px; font-size: 14px; font-weight: 500; transition: background-color 160ms ease, color 160ms ease; }
+  .opt input:hover + span { background: rgba(255,255,255,.35); }
+  .opt input:checked + span { background: var(--kraft-ink); color: var(--kraft); border-color: var(--kraft-ink); }
+  .opt input:focus-visible + span { outline: 2px solid var(--ruby); outline-offset: 2px; }
+  .label-price { display: flex; align-items: baseline; justify-content: space-between; margin-top: 18px; padding-top: 16px; border-top: 1px dashed rgba(58,46,31,.4); }
+  .label-price span { font-size: 14px; font-weight: 600; }
+  .label-price b { font: 400 46px/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+  .label-note { font-size: 15px; line-height: 1.5; margin-top: 16px; }
+  .label .btn { margin-top: 14px; width: 100%; }
+
+  /* Shelf */
+  .shelf-wrap { position: relative; margin-top: 24px; }
+  .shelf { position: relative; display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; align-items: end; padding: 0 22px; list-style: none; margin: 0; }
+  .shelf::after { content: ""; position: absolute; left: 0; right: 0; bottom: -18px; height: 18px; background: var(--shelf) url(/preview/elegance-clinic/wood.jpg) center / 1600px 100%; box-shadow: 0 2px 0 rgba(255,236,200,.35) inset, 0 -1px 0 rgba(58,46,31,.25) inset, 0 18px 20px -16px rgba(38,35,31,.75); }
+  .jar { position: relative; width: calc(var(--w, 150px) * 1.0); max-width: 100%; aspect-ratio: 320 / 480; margin: 0 auto; display: block; background: none; border: 0; padding: 0; cursor: pointer; transition: transform 460ms var(--ease-out), filter 300ms ease; filter: drop-shadow(0 10px 8px rgba(38,35,31,.18)); }
+  .jar:hover { transform: translateY(-5px); }
+  .jar[aria-checked="true"] { transform: translateY(-14px); filter: drop-shadow(0 22px 14px rgba(38,35,31,.22)); }
+  .jar-img, .jar-front { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .jar-front { z-index: 2; }
+  .jar[data-shape="a"] { --tag-top: 52%; --tag-x: 15%; --brine: 62%; }
+  .jar[data-shape="b"] { --tag-top: 48%; --tag-x: 21%; --brine: 57%; }
+  .jar[data-shape="c"] { --tag-top: 55%; --tag-x: 11%; --brine: 67%; }
+  .cloud { position: absolute; left: calc(var(--tag-x) - 4%); right: calc(var(--tag-x) - 4%); top: var(--brine); bottom: 3%; border-radius: 6px; opacity: var(--cloud, 0); transform: translateY(calc((var(--cloud, 0) - 1) * -12%)); pointer-events: none; transition: opacity 900ms var(--ease-out), transform 900ms var(--ease-out); background: radial-gradient(40% 30% at 30% 30%, rgba(255,255,255,.9), transparent), radial-gradient(45% 35% at 70% 45%, rgba(255,255,255,.85), transparent), radial-gradient(50% 30% at 45% 75%, rgba(255,255,255,.8), transparent); }
+  .tag { position: absolute; left: var(--tag-x); right: var(--tag-x); top: var(--tag-top); z-index: 1; background: var(--kraft) url(/preview/elegance-clinic/kraft.jpg) 0 0 / 260px; color: var(--kraft-ink); border-radius: 0 0 50% 50% / 0 0 7px 7px; padding: 11px 6px 9px; text-align: center; transform: rotate(var(--r, -1deg)); -webkit-mask: radial-gradient(62% 7px at 50% 0, transparent 98%, #000 100%); mask: radial-gradient(62% 7px at 50% 0, transparent 98%, #000 100%); box-shadow: inset 8px 0 8px -6px rgba(58,46,31,.38), inset -8px 0 8px -6px rgba(58,46,31,.42), 0 4px 6px -5px rgba(58,46,31,.7); }
+  .tag b { display: block; font: 700 17px/1.1 var(--hand); }
+  .tag small { display: block; margin-top: 3px; font: 600 13px/1.2 var(--sans); }
+  .tag i { display: block; margin-top: 5px; font: 400 11px/1.25 var(--stamp); font-style: normal; color: var(--ruby); white-space: nowrap; }
+  .jar:focus-visible { outline: 2px solid var(--ruby); outline-offset: 4px; border-radius: 18px; }
+  .shelf-note { display: flex; justify-content: space-between; gap: 16px; margin-top: 26px; font-size: 14px; color: var(--ink-3); }
+
+  /* Sections */
+  section { padding: 104px 0; }
+  .sec-head { max-width: 40em; }
+  .sec-head h2 { font: 400 clamp(32px, 3.2vw, 46px)/1.1 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
+  .sec-head p { margin-top: 16px; font-size: 18px; color: var(--ink-2); }
+  .on-white { background: var(--haze-0); }
+
+  /* About */
+  .about-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 72px; align-items: start; }
+  .portrait { position: relative; margin: 0; }
+  .portrait img { width: 100%; aspect-ratio: 533 / 606; object-fit: cover; border-radius: 4px; box-shadow: 0 24px 40px -28px rgba(38,35,31,.6); }
+  .portrait figcaption { position: absolute; left: -18px; bottom: 28px; background: var(--kraft) url(/preview/elegance-clinic/kraft.jpg) 0 0 / 300px; color: var(--kraft-ink); padding: 12px 18px 10px; border-radius: 3px; transform: rotate(-3deg); box-shadow: 0 10px 18px -12px rgba(58,46,31,.8); }
+  .portrait figcaption b { display: block; font: 700 24px/1 var(--hand); }
+  .portrait figcaption span { font: 400 13px var(--stamp); }
+  .about-copy p { color: var(--ink-2); margin-top: 16px; max-width: 38em; }
+  .facts { list-style: none; padding: 0; margin: 32px 0 0; border-top: 1px solid var(--haze-3); }
+  .facts li { display: grid; grid-template-columns: 180px 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--haze-3); }
+  .facts b { font: 400 22px/1.2 var(--serif); }
+  .facts span { color: var(--ink-2); font-size: 16px; padding-top: 2px; }
+
+  /* Reviews */
+  .reviews-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; margin-top: 48px; align-items: start; }
+  .lead-quote blockquote { margin: 0; font: 400 clamp(26px, 2.5vw, 34px)/1.32 var(--serif); text-wrap: pretty; }
+  .who { display: inline-block; margin-top: 18px; font: 400 13px/1.2 var(--stamp); color: var(--kraft-ink); background: var(--kraft) url(/preview/elegance-clinic/kraft.jpg) 0 0 / 260px; padding: 7px 10px 6px; border-radius: 2px; transform: rotate(-1deg); box-shadow: 0 4px 6px -5px rgba(58,46,31,.7); }
+  .who b { font: 700 16px/1 var(--hand); margin-right: 4px; }
+  .plist p.rx { font-size: 16px; color: var(--ink-2); padding: 12px 0; border-bottom: 1px solid var(--haze-2); }
+  .quotes { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--haze-3); }
+  .quotes li { padding: 20px 0; border-bottom: 1px solid var(--haze-3); }
+  .quotes blockquote { margin: 0; font-size: 17px; line-height: 1.55; }
+  .quotes .who { margin-top: 8px; font-size: 14px; }
+  .reviews-more { margin-top: 20px; font-size: 15px; }
+
+  /* Price list */
+  .price-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 56px; margin-top: 52px; }
+  .plist h3 { font: 700 26px/1.1 var(--hand); padding-bottom: 10px; border-bottom: 3px solid var(--shelf); }
+  .plist dl { margin: 0; }
+  .plist div { display: flex; align-items: baseline; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--haze-2); }
+  .plist dt { flex: 1; font-size: 16px; }
+  .plist dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .plist p.small { font-size: 14px; color: var(--ink-3); margin-top: 10px; }
+  .plist + .plist { margin-top: 0; }
+  .beauty { margin-top: 72px; padding-top: 40px; border-top: 1px solid var(--haze-3); display: grid; grid-template-columns: 4fr 8fr; gap: 56px; }
+  .beauty h3 { font: 400 30px/1.15 var(--serif); }
+  .beauty > div > p { margin-top: 12px; color: var(--ink-2); font-size: 16px; }
+  .beauty ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; }
+  .beauty li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--haze-2); font-size: 16px; }
+  .beauty li b { font-weight: 600; white-space: nowrap; }
+
+  /* Visit */
+  .visit { background: var(--ink); color: var(--haze-0); }
+  .visit-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 72px; align-items: end; }
+  .visit h2 { font: 400 clamp(36px, 4vw, 60px)/1.04 var(--serif); }
+  .visit p { color: #CDD1C6; margin-top: 18px; max-width: 32em; font-size: 18px; }
+  .visit .btn-ruby { margin-top: 30px; box-shadow: none; }
+  .contact { list-style: none; margin: 0; padding: 0; border-top: 1px solid #4A4842; }
+  .contact li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid #4A4842; }
+  .contact span { color: #A9AEA2; font-size: 15px; }
+  .contact a { color: var(--haze-0); }
+
+  footer { background: var(--ink); color: #A9AEA2; padding: 28px 0 96px; font-size: 14px; border-top: 1px solid #3A3833; }
+  .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+  footer a { color: var(--haze-0); }
+
+  /* Preview dock + audit */
+  .dock { position: fixed; right: 16px; bottom: 16px; z-index: 40; display: flex; align-items: center; gap: 12px; padding: 6px 6px 6px 18px; background: rgba(246,247,243,.94); backdrop-filter: blur(18px) saturate(150%); -webkit-backdrop-filter: blur(18px) saturate(150%); border: 1px solid var(--haze-2); border-radius: 999px; box-shadow: 0 12px 30px -14px rgba(38,35,31,.55); font-size: 14px; }
+  .dock-text { color: var(--ink-2); white-space: nowrap; }
+  .dock-text strong { color: var(--ink); font-weight: 600; }
+  .dock-text a { color: var(--ruby); }
+  .dock .btn { min-height: 40px; padding: 9px 18px; font-size: 14px; }
+  .scrim { position: fixed; inset: 0; z-index: 55; background: rgba(38,35,31,.42); opacity: 0; pointer-events: none; transition: opacity 300ms ease; }
+  .scrim.open { opacity: 1; pointer-events: auto; }
+  .audit { position: fixed; top: 0; right: 0; bottom: 0; z-index: 60; width: min(580px, 100%); background: var(--haze-0); display: flex; flex-direction: column; transform: translateX(104%); transition: transform 440ms var(--ease-out); box-shadow: -30px 0 60px -30px rgba(38,35,31,.5); }
+  .audit.open { transform: translateX(0); }
+  .audit[hidden] { display: none; }
+  .audit-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 24px 26px 20px; border-bottom: 1px solid var(--haze-2); }
+  .audit-head h2 { font: 400 28px/1.15 var(--serif); margin: 0 0 6px; }
+  .audit-head p { font-size: 15px; color: var(--ink-2); }
+  .icon-btn { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--haze-3); background: var(--white); cursor: pointer; }
+  .icon-btn:hover { border-color: var(--ink-2); }
+  .audit-body { overflow-y: auto; padding: 4px 26px 36px; overscroll-behavior: contain; }
+  .audit-summary { margin-top: 22px; font: 400 21px/1.45 var(--serif); }
+  .audit-summary b { font-weight: 400; color: var(--ruby); }
+  .stack { margin-top: 20px; padding: 14px 0; border-top: 1px solid var(--haze-2); border-bottom: 1px solid var(--haze-2); }
+  .stack h3 { font: 600 14px var(--sans); margin: 0 0 4px; }
+  .stack p { font-size: 14px; color: var(--ink-2); }
+  .audit-group { margin-top: 26px; }
+  .audit-group > h3 { display: flex; align-items: center; gap: 10px; font: 600 15px var(--sans); margin: 0 0 2px; }
+  .sev { width: 10px; height: 10px; border-radius: 50%; }
+  .sev.crit { background: var(--ruby); }
+  .sev.major { background: var(--coral); }
+  .sev.minor { background: var(--gold); }
+  .sev.keep { background: var(--dill); }
+  .finding { padding: 14px 0; border-bottom: 1px solid var(--haze-2); }
+  .finding h4 { font: 600 16px/1.35 var(--sans); margin: 0 0 4px; }
+  .finding p { font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+  .finding .fix { margin-top: 8px; color: var(--ink); }
+  .finding .fix b { display: inline-block; margin-right: 8px; font: 400 13px var(--stamp); color: var(--dill); }
+  .audit-foot { margin-top: 24px; font-size: 13.5px; color: var(--ink-3); }
+
+  /* Laptop heights */
+  @media (max-height: 820px) and (min-width: 1081px) {
+    .counter { --ph: 300px; }
+    .jar { width: calc(var(--w, 150px) * .86); }
+    .hero h1 { font-size: clamp(38px, 3.3vw, 48px); }
+  }
+
+  /* Tablet */
+  @media (max-width: 1080px) {
+    .nav { display: none; }
+    .head-phone { margin-left: auto; }
+    .hero-top { grid-template-columns: 1fr; gap: 32px; }
+    .counter { --ph: minmax(0, 1fr); }
+    .hero > .wrap { display: flex; flex-direction: column; }
+    .hero-top { display: contents; }
+    .hero-copy { order: 1; }
+    .shelf-wrap { order: 2; margin-top: 36px; }
+    .counter { order: 3; margin-top: 28px; }
+    .shelf { grid-template-columns: repeat(6, 150px); overflow-x: auto; overflow-y: hidden; padding: 22px 16px 0; scroll-snap-type: x mandatory; border-bottom: 16px solid var(--shelf); border-image: url(/preview/elegance-clinic/wood.jpg) 0 0 48 0 / 0 0 16px 0 stretch; }
+    .shelf li { scroll-snap-align: center; }
+    .shelf::after { display: none; }
+    .shelf-note { margin-top: 14px; }
+    .about-grid, .reviews-grid, .visit-grid { grid-template-columns: 1fr; gap: 40px; }
+    .portrait { max-width: 420px; }
+    .price-cols { grid-template-columns: repeat(2, 1fr); }
+    .beauty { grid-template-columns: 1fr; gap: 24px; }
+  }
+
+  /* Phone */
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { width: calc(100% - 32px); }
+    .head-row { height: 64px; gap: 12px; }
+    .brand img { width: 140px; }
+    .head-phone .num { display: none; }
+    .head-phone { width: 44px; height: 44px; justify-content: center; border: 1px solid var(--haze-3); border-radius: 50%; }
+    .site-header .btn { padding: 9px 14px; font-size: 14px; }
+    .hero { padding-top: 18px; }
+    .hero h1 { font-size: 36px; }
+    .lede { font-size: 16.5px; }
+    .counter { grid-template-columns: 1fr; }
+    .label-name { font-size: 30px; }
+    .shelf { grid-template-columns: repeat(6, 112px); gap: 12px; padding-inline: 12px; }
+    .jar { width: 112px; }
+    .tag { padding: 6px 3px 5px; }
+    .tag b { font-size: 14px; }
+    .tag small { font-size: 11.5px; }
+    .tag i { font-size: 11px; }
+    .portrait img { aspect-ratio: 1 / 1; object-position: 50% 20%; }
+    .shelf-note { flex-direction: column; gap: 4px; }
+    section { padding: 72px 0; }
+    .facts li { grid-template-columns: 1fr; gap: 2px; }
+    .price-cols { grid-template-columns: 1fr; gap: 36px; }
+    .beauty ul { grid-template-columns: 1fr; }
+    .contact li { grid-template-columns: 1fr; gap: 2px; }
+    .portrait figcaption { left: 12px; }
+    .dock { left: 12px; right: 12px; bottom: 12px; justify-content: space-between; transition: transform 360ms var(--ease-out), opacity 240ms ease; }
+    .dock.tucked { transform: translateY(140%); opacity: 0; pointer-events: none; }
+    .dock-text .long { display: none; }
+    footer { padding-bottom: 104px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 1ms !important; animation: none !important; }
+    .audit { transform: none; opacity: 0; visibility: hidden; transition: opacity 200ms ease, visibility 0s linear 200ms !important; }
+    .audit.open { opacity: 1; visibility: visible; transition: opacity 200ms ease !important; }
+  }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .site-header, .dock { background: var(--haze-0); }
+    .band { background: rgba(238,240,234,.62); }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" aria-label="Elegance Clinic, home"><img src="/preview/elegance-clinic/logo.png" width="620" height="188" alt="Elegance, Medical Aesthetics Laser Beauty Clinic"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#shelf">Treatments</a>
+      <a href="#about">About Jodie</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#prices">Prices</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="head-phone" href="tel:01787731962" aria-label="Call 01787 731962">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span class="num">01787 731962</span>
+    </a>
+    <a class="btn btn-ruby" href="https://www.fresha.com/a/elegance-sudbury-uk-6-friars-street-t8pg6cqr/all-offer?menu=true&amp;pId=1137890" target="_blank" rel="noopener">Book on Fresha</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <h1>See how your result settles, before you book it</h1>
+          <p class="lede">Natural-looking filler, lip blush, fat-dissolving and laser treatments by Jodie on Friars Street, Sudbury. Real results from her own clinic, and every price on the label.</p>
+          <div class="trust">
+            <img src="/preview/elegance-clinic/jodie.jpg" width="533" height="606" alt="">
+            <p><b>Jodie, owner and practitioner.</b> In medicine since 2001 and aesthetics since 2010. Registered, licensed and insured.</p>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-ruby" href="https://www.fresha.com/a/elegance-sudbury-uk-6-friars-street-t8pg6cqr/all-offer?menu=true&amp;pId=1137890" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              Book on Fresha
+            </a>
+            <a class="link-call" href="tel:07594957449">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+              <span>Or call Jodie, 07594 957449</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="counter" aria-live="polite">
+          <figure class="viewer">
+            <div class="photo" id="photo">
+              <img id="photoImg" src="/preview/elegance-clinic/lipblush.jpg" width="492" height="432" alt="Lip blush on one client: before, right after and healed">
+              <div id="bands"></div>
+            </div>
+            <div class="stages" id="stages" role="group" aria-label="Result stage"></div>
+            <figcaption class="credit" id="credit">One client, three stages. From the Elegance Clinic gallery.</figcaption>
+          </figure>
+
+          <div class="label" id="label">
+            <h2 class="label-name" id="labelName">Lip blush</h2>
+            <p class="label-stamp" id="labelStamp">HEALED IN 4 TO 6 WEEKS</p>
+            <fieldset class="label-opts" id="labelOpts"></fieldset>
+            <p class="label-note" id="labelNote"></p>
+            <div class="label-price"><span id="priceLabel">Price</span><b id="labelPrice">£220</b></div>
+            <a class="btn btn-ruby" id="labelBook" href="https://www.fresha.com/a/elegance-sudbury-uk-6-friars-street-t8pg6cqr/all-offer?menu=true&amp;pId=1137890" target="_blank" rel="noopener">Book lip blush on Fresha</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="shelf-wrap" id="shelf">
+        <h2 class="sr">Treatments on the shelf</h2>
+        <ul class="shelf" role="radiogroup" aria-label="Choose a treatment">
+          <li><button class="jar" type="button" role="radio" data-key="lipblush" data-shape="b" style="--w:160px;--r:-1.5deg"><img class="jar-img" src="/preview/elegance-clinic/jar-b-haze.png" alt=""><span class="cloud"></span><span class="tag"><b>Lip blush</b><small>£220</small><i>HEALED<br>4‑6 WKS</i></span><img class="jar-front" src="/preview/elegance-clinic/jar-b-front.png" alt=""></button></li>
+          <li><button class="jar" type="button" role="radio" data-key="lipfiller" data-shape="a" style="--w:146px;--r:1deg"><img class="jar-img" src="/preview/elegance-clinic/jar-a-haze.png" alt=""><span class="cloud"></span><span class="tag"><b>Lip filler</b><small>from £110</small><i>SETTLES<br>~2 WKS</i></span><img class="jar-front" src="/preview/elegance-clinic/jar-a-front.png" alt=""></button></li>
+          <li><button class="jar" type="button" role="radio" data-key="filler" data-shape="c" style="--w:166px;--r:-.6deg"><img class="jar-img" src="/preview/elegance-clinic/jar-c-haze.png" alt=""><span class="cloud"></span><span class="tag"><b>Dermal filler</b><small>from £100</small><i>SETTLES<br>~2 WKS</i></span><img class="jar-front" src="/preview/elegance-clinic/jar-c-front.png" alt=""></button></li>
+          <li><button class="jar" type="button" role="radio" data-key="fat" data-shape="a" style="--w:156px;--r:1.2deg"><img class="jar-img" src="/preview/elegance-clinic/jar-a-haze.png" alt=""><span class="cloud"></span><span class="tag"><b>Fat-dissolving</b><small>from £100</small><i>COURSE<br>OF 3</i></span><img class="jar-front" src="/preview/elegance-clinic/jar-a-front.png" alt=""></button></li>
+          <li><button class="jar" type="button" role="radio" data-key="laser" data-shape="b" style="--w:150px;--r:-1deg"><img class="jar-img" src="/preview/elegance-clinic/jar-b-haze.png" alt=""><span class="cloud"></span><span class="tag"><b>Laser</b><small>from £40</small><i>COURSE<br>AT CONSULT</i></span><img class="jar-front" src="/preview/elegance-clinic/jar-b-front.png" alt=""></button></li>
+          <li><button class="jar" type="button" role="radio" data-key="cryo" data-shape="c" style="--w:150px;--r:.8deg"><img class="jar-img" src="/preview/elegance-clinic/jar-c-haze.png" alt=""><span class="cloud"></span><span class="tag"><b>Cryotherapy</b><small>from £40</small><i>PLANNED<br>AT CONSULT</i></span><img class="jar-front" src="/preview/elegance-clinic/jar-c-front.png" alt=""></button></li>
+        </ul>
+        <p class="shelf-note"><span>Choose a jar to see a real result and its price. Every other treatment is on the <a href="#prices">full price list</a>.</span></p>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <figure class="portrait">
+        <img src="/preview/elegance-clinic/jodie.jpg" width="533" height="606" alt="Jodie, owner of Elegance Clinic" loading="lazy">
+        <figcaption><b>Jodie</b><span>Owner, Elegance Clinic</span></figcaption>
+      </figure>
+      <div class="about-copy">
+        <div class="sec-head">
+          <h2>A medical background first, aesthetics second</h2>
+        </div>
+        <p>Jodie has worked in the medical sector since 2001 and in beauty and aesthetics since 2010. She was trained by surgeons, doctors and nurses, and keeps her first aid, anaphylaxis, complications and health and safety training up to date.</p>
+        <p>Every treatment starts with an honest plan. Whether it's a one-off for a special occasion or a gradual, natural refresh, your wishes are taken seriously and the plan is built around what you want to achieve.</p>
+        <ul class="facts">
+          <li><b>Since 2001</b><span>Working in the medical sector</span></li>
+          <li><b>Since 2010</b><span>Beauty and aesthetics practitioner</span></li>
+          <li><b>Regulated</b><span>Registered, licensed and insured, following strict professional and legal guidelines</span></li>
+          <li><b>Products</b><span>Clinicare facials (vegan, cruelty-free), Tropic natural skincare and Mii make-up, all available in the clinic</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="on-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Nervous before, glad after</h2>
+        <p>From the 21 reviews clients have left for Jodie.</p>
+      </div>
+      <div class="reviews-grid">
+        <figure class="lead-quote" style="margin:0">
+          <blockquote>“Treatment was done gently with total consideration of my nerves, as I had never had anything like this before. I am blown away by the results and it’s boosted my confidence tremendously.”</blockquote>
+          <figcaption class="who"><b>Spyda Spyda</b> · January 2023</figcaption>
+        </figure>
+        <ul class="quotes">
+          <li><blockquote>“Helping me feel relaxed from when I arrived and throughout my lip fillers. I truly love the result and feel so much more confident within myself now.”</blockquote><span class="who"><b>Nicky Dennis</b> · lip filler · March 2023</span></li>
+          <li><blockquote>“I’ve had a course of 3 fat dissolving injections in my neck and chin with great results. She has always made me feel calm and comfortable.”</blockquote><span class="who"><b>Rose Martin</b> · fat-dissolving · May 2023</span></li>
+          <li><blockquote>“Very professional with outstanding knowledge of products. Beautiful environment and the treatment result is amazing.”</blockquote><span class="who"><b>Katie Louise</b> · February 2023</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The whole shelf, priced</h2>
+        <p>Every treatment Jodie can advertise is priced here, from her own published list. Your plan is confirmed face to face before any treatment.</p>
+      </div>
+      <div class="price-cols">
+        <div class="plist">
+          <h3>Fat-dissolving</h3>
+          <dl>
+            <div><dt>Small area: chin, jowls, knees, back</dt><dd>£100</dd></div>
+            <div><dt>Three small treatments or areas</dt><dd>£280</dd></div>
+            <div><dt>Large area: stomach, flanks, arms, legs, hips</dt><dd>£160</dd></div>
+            <div><dt>Three large treatments or areas</dt><dd>£380</dd></div>
+          </dl>
+          <h3 style="margin-top:36px">Prescription treatments</h3>
+          <p class="rx">Discussed only at a face-to-face consultation with Jodie, where she assesses you and explains your options.</p>
+        </div>
+        <div class="plist">
+          <h3>Dermal filler</h3>
+          <dl>
+            <div><dt>Lips 0.5 ml</dt><dd>£110</dd></div>
+            <div><dt>Lips 1.1 ml</dt><dd>£150</dd></div>
+            <div><dt>Russian lips 1.6 ml</dt><dd>£180</dd></div>
+            <div><dt>Frown lines</dt><dd>£100</dd></div>
+            <div><dt>Chin</dt><dd>£160</dd></div>
+            <div><dt>Marionette lines or jowls</dt><dd>£180</dd></div>
+            <div><dt>Cheeks, nasal folds or smoker lines</dt><dd>£220</dd></div>
+            <div><dt>Tear trough</dt><dd>£280</dd></div>
+            <div><dt>Jawline or non-surgical nose</dt><dd>£320</dd></div>
+            <div><dt>Full ultimate Hollywood facelift</dt><dd>£620</dd></div>
+          </dl>
+        </div>
+        <div class="plist">
+          <h3>Laser</h3>
+          <dl>
+            <div><dt>Hair removal</dt><dd>from £40</dd></div>
+            <div><dt>Tattoo removal</dt><dd>from £40</dd></div>
+            <div><dt>Pigmentation removal</dt><dd>from £60</dd></div>
+            <div><dt>Thread veins and broken capillaries</dt><dd>£120</dd></div>
+            <div><dt>Laser facial, 45 min</dt><dd>£120</dd></div>
+            <div><dt>Laser patch test consultation</dt><dd>Free</dd></div>
+          </dl>
+          <h3 style="margin-top:36px">Skin and wellbeing</h3>
+          <dl>
+            <div><dt>Cryotherapy: skin tags, warts, cherry angiomas</dt><dd>from £40</dd></div>
+            <div><dt>Microblading, powder brow or lip blush</dt><dd>£220</dd></div>
+            <div><dt>B12, vitamin C or biotin injection</dt><dd>£35</dd></div>
+          </dl>
+          <p class="small">Semi-permanent make-up includes the 4 to 6 week top-up.</p>
+        </div>
+      </div>
+
+      <div class="beauty">
+        <div>
+          <h3>Beauty, lashes, nails and piercing</h3>
+          <p>The same chair, for the rest of the routine. Combine any two treatments for 5% off, or three for 10% off.</p>
+        </div>
+        <ul>
+          <li><span>Facials, express to signature</span><b>£28 to £56</b></li>
+          <li><span>Massage, Indian head to full body</span><b>£25 to £48</b></li>
+          <li><span>Eyelash extensions, removal £15</span><b>patch test free</b></li>
+          <li><span>Mii make-up, day to bridal</span><b>£15 to £60</b></li>
+          <li><span>Manicure and pedicure</span><b>£15 to £35</b></li>
+          <li><span>Tropic body polish</span><b>£30</b></li>
+          <li><span>Ear, nose and body piercing</span><b>£15 to £35</b></li>
+          <li><span>Holiday Ready and Perfect Bride packages</span><b>£140 and £160</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <h2>4 Friars Street, Sudbury</h2>
+        <p>Jodie's main clinic is in Sudbury, and she also runs clinics in Bury St Edmunds, Felsham and Needham Market.</p>
+        <a class="btn btn-ruby" href="https://www.fresha.com/a/elegance-sudbury-uk-6-friars-street-t8pg6cqr/all-offer?menu=true&amp;pId=1137890" target="_blank" rel="noopener">Book on Fresha</a>
+      </div>
+      <ul class="contact">
+        <li><span>Address</span><a href="https://maps.google.com/?q=4+Friars+Street+Sudbury+CO10+2AA" target="_blank" rel="noopener">4 Friars Street, Sudbury CO10 2AA</a></li>
+        <li><span>Clinic</span><a href="tel:01787731962">01787 731962</a></li>
+        <li><span>Mobile</span><a href="tel:07594957449">07594 957449</a></li>
+        <li><span>Email</span><a href="mailto:elegance-aesthetics@hotmail.com">elegance-aesthetics@hotmail.com</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/elegance_clinic_sudbury/" target="_blank" rel="noopener">@elegance_clinic_sudbury</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>© 2026 Elegance Clinic, Sudbury · <a href="https://eleganceclinic.co.uk/assets/img/gdpr.pdf" target="_blank" rel="noopener">Privacy policy</a></span>
+    <span>Website redesign by <a href="https://miskathossain.net" target="_blank" rel="noopener">Miskat Hossain · miskathossain.net</a></span>
+  </div>
+</footer>
+
+<div class="dock" role="complementary" aria-label="Redesign preview">
+  <span class="dock-text"><strong>Redesign preview</strong><span class="long"> for Elegance Clinic · by <a href="https://miskathossain.net" target="_blank" rel="noopener">Miskat Hossain</a></span></span>
+  <button class="btn btn-ink" type="button" id="openAudit" aria-controls="audit" aria-expanded="false">Site audit</button>
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="audit" id="audit" role="dialog" aria-modal="true" aria-labelledby="audit-title" hidden>
+  <div class="audit-head">
+    <div>
+      <h2 id="audit-title">Site audit: eleganceclinic.co.uk</h2>
+      <p>What's costing the current site bookings, and what this redesign changes.</p>
+    </div>
+    <button class="icon-btn" type="button" id="closeAudit" aria-label="Close site audit">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="audit-body">
+    <p class="audit-summary">In short: the home page took <b>12.6 seconds</b> to finish loading in our test, it has <b>five H1 headings</b>, and the site lists <b>two different addresses</b> for the clinic.</p>
+    <div class="stack">
+      <h3>What the site runs on</h3>
+      <p>Hand-built PHP pages with jQuery, two Font Awesome icon sets and Montserrat from Google Fonts. Booking, payments and reminders run on Fresha.</p>
+    </div>
+    <div class="audit-group">
+      <h3><span class="sev crit" aria-hidden="true"></span>Critical</h3>
+      <div class="finding"><h4>The first screen doesn't say what Elegance does</h4><p>The hero is a stock model photo with the words "Elegance Clinic" and one button. No treatment, town, price, practitioner or booking link appears above the fold, on desktop or on a phone.</p><p class="fix"><b>FIX</b>A headline naming the treatments and Sudbury, Jodie's credentials, a real result with its price, and Book on Fresha in the header and hero.</p></div>
+      <div class="finding"><h4>Two different addresses</h4><p>The home page, contact page and footer say 4 Friars Street. The Fresha listing and the Package Deals page say 6 Friars Street. Clients can go to the wrong door, and Google sees two addresses for one business, which weakens local search.</p><p class="fix"><b>FIX</b>Confirm the right number and use it everywhere, including Fresha and the Google Business Profile.</p></div>
+      <div class="finding"><h4>Wording that UK advertising rules don't allow</h4><p>A gallery photo is titled "Dermal filler and Botox", the price list advertises anti-wrinkle injections by the area, and the Package Deals page promotes an anti-wrinkle party price. Prescription-only medicines can't be advertised to the public in the UK, and the ASA treats "anti-wrinkle injections" as a reference to one. It regularly acts against clinics over this.</p><p class="fix"><b>FIX</b>Promote the consultation, never the medicine: no names, prices or deals for prescription treatments. This redesign follows that rule throughout.</p></div>
+    </div>
+    <div class="audit-group">
+      <h3><span class="sev major" aria-hidden="true"></span>Major</h3>
+      <div class="finding"><h4>The best proof is hidden on other pages</h4><p>Jodie's medical background since 2001 sits in one long paragraph. The before-and-after gallery and all 21 named reviews are on separate pages, and the home page shows none of them.</p><p class="fix"><b>FIX</b>Real results in the hero, an About Jodie section with her portrait, and reviews on the home page.</p></div>
+      <div class="finding"><h4>Slow to load, especially on phones</h4><p>The home page made 44 requests (about 2.1 MB). It downloads both the desktop and the mobile hero image (325 KB and 462 KB), a 587 KB portrait graphic, a 185 KB phone illustration and two icon fonts. In our test it took about 7.4 seconds before the page was usable and 12.6 seconds to finish (single run; results vary by connection).</p><p class="fix"><b>FIX</b>One responsive, compressed hero image, inline SVG icons instead of icon fonts, and lazy-loaded images below the fold.</p></div>
+      <div class="finding"><h4>Search basics are missing</h4><p>Address, Phone, Email and Locations are all H1 headings, so the page has five. There's no meta description, share image, favicon, page language or local-business schema, so Google and social shares show a bare "Elegance Clinic".</p><p class="fix"><b>FIX</b>One H1 naming the service and town, a written description, a 1200×630 share image and LocalBusiness schema with opening hours.</p></div>
+      <div class="finding"><h4>Prices are thorough but disconnected from booking</h4><p>The price tables are long and live on three separate pages, with no link from a price to booking it.</p><p class="fix"><b>FIX</b>Every treatment on one priced shelf, with Book on Fresha next to each price.</p></div>
+    </div>
+    <div class="audit-group">
+      <h3><span class="sev minor" aria-hidden="true"></span>Minor</h3>
+      <div class="finding"><h4>Small errors on Package Deals</h4><p>The discounts read "any three treatments 10% off" and then "any three treatments 20% off". The Make Up Party description says "1.1ml lip filler each", which looks swapped with the Lip Filler Party.</p><p class="fix"><b>FIX</b>Corrected copy (this preview shows only the 5% and 10% offers until Jodie confirms the third).</p></div>
+      <div class="finding"><h4>Reviews look dated</h4><p>The newest review shown is from June 2023, and one review is listed twice.</p><p class="fix"><b>FIX</b>Link her Google and Fresha reviews so new ones appear automatically.</p></div>
+      <div class="finding"><h4>Text baked into images</h4><p>Gallery titles and frames are part of the image files, so search engines and screen readers can't read them. Eight of the ten home-page images share the alt text "Elegance Clinic".</p><p class="fix"><b>FIX</b>Clean photos with real captions and descriptive alt text.</p></div>
+    </div>
+    <div class="audit-group">
+      <h3><span class="sev keep" aria-hidden="true"></span>What stays</h3>
+      <div class="finding"><h4>Fresha keeps doing the booking</h4><p>Her Fresha account keeps handling availability, deposits and reminders. The new site links straight to it from every price, so nothing about how Jodie works changes.</p></div>
+    </div>
+    <p class="audit-foot">Audit run on the live site (home, Aesthetics, Beauty Treatments, Package Deals, Gallery, Reviews and Contact) at 1440×900 and 375×812. Load figures are from a single browser test. Photos, prices and reviews in this preview come from eleganceclinic.co.uk.</p>
+  </div>
+</aside>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FRESHA = 'https://www.fresha.com/a/elegance-sudbury-uk-6-friars-street-t8pg6cqr/all-offer?menu=true&pId=1137890';
+  const IMG = '/preview/elegance-clinic/';
+
+  // Bands are the regions of each gallery photo, as % boxes [left, top, width, height].
+  const jars = {
+    lipfiller: {
+      name: 'Lip filler', stamp: 'SWELLING SETTLES IN ABOUT 2 WEEKS', img: 'r13.jpg',
+      alt: 'Lips after dermal lip filler',
+      credit: 'Lip filler result from the Elegance Clinic gallery.',
+      stages: [{ t: 'Result' }],
+      legend: 'Volume', opts: [['0.5 ml', 110], ['1.1 ml', 150], ['Russian lips 1.6 ml', 180]], pick: 1,
+      note: 'Natural-looking volume, built around the shape you already have.'
+    },
+    lipblush: {
+      name: 'Lip blush', stamp: 'HEALED IN 4 TO 6 WEEKS', img: 'lipblush.jpg',
+      alt: 'Lip blush on one client: before, right after and healed',
+      credit: 'One client, three stages. From the Elegance Clinic gallery.',
+      stages: [{ t: 'Before', b: [0, 0, 100, 33.4] }, { t: 'Day 0', tag: 'Right after, day 0', b: [0, 33.3, 100, 33.4] }, { t: '4–6 wks', tag: 'Healed, 4 to 6 weeks', b: [0, 66.6, 100, 33.4] }],
+      legend: null, opts: [['Lip blush', 220]], pick: 0,
+      note: 'Price includes the 4 to 6 week top-up that completes the treatment.'
+    },
+    filler: {
+      name: 'Dermal filler', stamp: 'SETTLES IN ABOUT 2 WEEKS', img: 'filler.jpg',
+      alt: 'One client before and after a facial treatment plan including dermal filler',
+      credit: 'One client before and after her treatment plan. From the Elegance Clinic gallery.',
+      stages: [{ t: 'Before', b: [0, 0, 50, 100] }, { t: 'After', b: [50, 0, 50, 100] }],
+      legend: 'Area', opts: [['Frown lines', 100], ['Cheeks', 220], ['Tear trough', 280], ['Jawline', 320], ['Hollywood facelift', 620]], pick: 1,
+      note: 'Every area is priced on the full list below.'
+    },
+    fat: {
+      name: 'Fat-dissolving', stamp: 'USUALLY A COURSE OF 3', img: 'r7.jpg',
+      alt: 'Back before and after a course of fat-dissolving treatment',
+      credit: 'Before and after a course. From the Elegance Clinic gallery.',
+      stages: [{ t: 'Before', b: [0, 0, 50, 100] }, { t: 'After course', tag: 'After the course', b: [50, 0, 50, 100] }],
+      legend: 'Course', opts: [['Small area', 100], ['3 × small', 280], ['Large area', 160], ['3 × large', 380]], pick: 1,
+      note: 'Small: chin, jowls, knees, back. Large: stomach, flanks, arms, legs, hips.'
+    },
+    laser: {
+      name: 'Laser', stamp: 'A COURSE, PLANNED AT CONSULT', img: 'laser.jpg',
+      alt: 'Laser tattoo removal on a forearm',
+      credit: 'Laser tattoo removal, from the Elegance Clinic gallery.',
+      stages: [{ t: 'In treatment' }],
+      legend: 'Treatment', opts: [['Hair removal', 40], ['Tattoo removal', 40], ['Pigmentation', 60], ['Thread veins', 120]], pick: 0,
+      note: 'A course is usually recommended; Jodie plans it with you at your consultation.'
+    },
+    cryo: {
+      name: 'Cryotherapy', stamp: 'SESSIONS PLANNED AT CONSULT', img: 'r4.jpg',
+      alt: 'Skin before and after cryotherapy',
+      credit: 'Before and after cryotherapy. From the Elegance Clinic gallery.',
+      stages: [{ t: 'Before', b: [0, 0, 100, 50] }, { t: 'After', b: [0, 50, 100, 50] }],
+      legend: null, opts: [['From', 40]], pick: 0,
+      note: 'For skin tags, warts, cherry angiomas, keratosis and solar lentigos.'
+    }
+  };
+
+  const photo = $('photo'), img = $('photoImg'), bandsEl = $('bands'), stagesEl = $('stages');
+  const nameEl = $('labelName'), stampEl = $('labelStamp'), optsEl = $('labelOpts'), noteEl = $('labelNote'), priceEl = $('labelPrice'), book = $('labelBook');
+  const jarBtns = [...document.querySelectorAll('.jar')];
+  let current = null, playTimer = null;
+
+  function setStage(i) {
+    const j = jars[current];
+    const last = j.stages.length - 1, jb = jarBtns.find(b => b.dataset.key === current);
+    if (jb) jb.style.setProperty('--cloud', last > 0 ? (0.9 * (1 - i / last)).toFixed(2) : '0');
+    [...bandsEl.children].forEach((b, k) => b.classList.toggle('on', k === i));
+    [...stagesEl.children].forEach((s, k) => {
+      s.setAttribute('aria-pressed', String(k === i));
+      s.classList.toggle('settled', k === i && k === j.stages.length - 1 && j.stages.length > 1);
+    });
+  }
+
+  function rack() { if (reduce) return; photo.classList.remove('racking'); void photo.offsetWidth; photo.classList.add('racking'); }
+  function play(j) {
+    clearTimeout(playTimer);
+    const last = j.stages.length - 1;
+    if (reduce || last === 0) { setStage(last); return; }
+    let i = 0; setStage(0);
+    const step = () => { i++; rack(); setStage(i); if (i < last) playTimer = setTimeout(step, 900); };
+    playTimer = setTimeout(step, 900);
+  }
+
+  function setPrice(j, idx) {
+    const [label, price] = j.opts[idx];
+    priceEl.textContent = '£' + price;
+    $('priceLabel').textContent = j.opts.length > 1 ? label : (label === 'From' ? 'From' : 'Price');
+  }
+
+  function select(key, focus) {
+    if (key === current) return;
+    current = key;
+    const j = jars[key];
+    jarBtns.forEach(b => { const on = b.dataset.key === key; b.setAttribute('aria-checked', String(on)); b.tabIndex = on ? 0 : -1; b.querySelector('.jar-img').src = IMG + 'jar-' + b.dataset.shape + (on ? '-coral.png' : '-haze.png'); if (!on) b.style.removeProperty('--cloud'); });
+    if (focus) jarBtns.find(b => b.dataset.key === key).focus();
+
+    // photo: rack focus out, swap, in (not on first paint)
+    const first = !img.dataset.ready; img.dataset.ready = '1';
+    if (!first) photo.classList.add('swap');
+    const load = () => {
+      img.src = IMG + j.img; img.alt = j.alt;
+      bandsEl.innerHTML = j.stages.filter(s => s.b).map(s => `<div class="band" style="left:${s.b[0]}%;top:${s.b[1]}%;width:${s.b[2]}%;height:${s.b[3]}%"><span class="band-tag">${s.tag || s.t}</span></div>`).join('');
+      stagesEl.hidden = j.stages.length < 2;
+      stagesEl.innerHTML = j.stages.map((s, i) => `<button class="stage-btn" type="button" aria-pressed="false" data-i="${i}">${s.t}</button>`).join('');
+      requestAnimationFrame(() => { photo.classList.remove('swap'); play(j); });
+    };
+    (reduce || first) ? load() : setTimeout(load, 220);
+
+    $('credit').textContent = j.credit;
+    if (!first && matchMedia('(max-width: 1080px)').matches) {
+      const r = photo.getBoundingClientRect();
+      if (r.top < 64 || r.bottom > innerHeight) photo.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+    }
+    nameEl.textContent = j.name;
+    stampEl.textContent = j.stamp;
+    noteEl.textContent = j.note;
+    if (j.legend) {
+      optsEl.hidden = false;
+      optsEl.innerHTML = `<legend>${j.legend}</legend>` + j.opts.map((o, i) => `<label class="opt"><input type="radio" name="opt" value="${i}" ${i === j.pick ? 'checked' : ''}><span>${o[0]}</span></label>`).join('');
+    } else { optsEl.hidden = true; optsEl.innerHTML = ''; }
+    setPrice(j, j.pick);
+    book.textContent = 'Book ' + j.name.toLowerCase() + ' on Fresha';
+    book.href = FRESHA;
+  }
+
+  optsEl.addEventListener('change', e => { if (e.target.name === 'opt') setPrice(jars[current], +e.target.value); });
+  stagesEl.addEventListener('click', e => { const b = e.target.closest('.stage-btn'); if (!b) return; clearTimeout(playTimer); rack(); setStage(+b.dataset.i); });
+
+  jarBtns.forEach((b, i) => {
+    b.addEventListener('click', () => select(b.dataset.key));
+    b.addEventListener('keydown', e => {
+      const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (d) { e.preventDefault(); select(jarBtns[(i + d + jarBtns.length) % jarBtns.length].dataset.key, true); }
+    });
+  });
+
+  const startJar = new URLSearchParams(location.search).get('jar');
+  select(jars[startJar] ? startJar : 'lipblush');
+
+  // Header
+  const header = document.querySelector('.site-header');
+  const dock = document.querySelector('.dock'), small = matchMedia('(max-width: 640px)');
+  const onScroll = () => { header.classList.toggle('scrolled', scrollY > 8); dock.classList.toggle('tucked', small.matches && scrollY < 560); };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Audit sheet
+  const audit = $('audit'), scrim = $('scrim'), openBtn = $('openAudit'), closeBtn = $('closeAudit');
+  function openAudit() {
+    audit.hidden = false;
+    requestAnimationFrame(() => { audit.classList.add('open'); scrim.classList.add('open'); });
+    openBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+  function closeAudit() {
+    audit.classList.remove('open'); scrim.classList.remove('open');
+    openBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+    setTimeout(() => { if (!audit.classList.contains('open')) audit.hidden = true; }, reduce ? 220 : 460);
+    openBtn.focus();
+  }
+  openBtn.addEventListener('click', openAudit);
+  closeBtn.addEventListener('click', closeAudit);
+  scrim.addEventListener('click', closeAudit);
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape' && audit.classList.contains('open')) closeAudit();
+    if (e.key === 'Tab' && audit.classList.contains('open')) {
+      const f = [...audit.querySelectorAll('button, a[href]')];
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Elegance Clinic","address":{"@type":"PostalAddress","streetAddress":"4 Friars Street","addressLocality":"Sudbury","postalCode":"CO10 2AA","addressCountry":"GB"},"telephone":"+441787731962","email":"elegance-aesthetics@hotmail.com","url":"https://eleganceclinic.co.uk/"}
+</script>
+</body>
+</html>
