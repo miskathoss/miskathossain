@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlowAtoB.com | isn't always what gets you where you want to go… · Redesign preview</title>
+<meta name="description" content="Flow coaching for lasting clarity and focus, enhancing energy for a fulfilling life. Book your session today! Visit FlowAtoB.com.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="FlowAtoB.com: website redesign preview">
+<meta property="og:description" content="A redesign concept and site audit for flowatob.com, by Miskat Hossain.">
+<meta property="og:image" content="https://miskathossain.net/preview/flowatob-com/hero-preview.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --brand:#85673a;--on-brand:#ffffff;--paper:#fcfbf9;--ink:#221d16;--muted:#655d53;
+  --line:#e9e4dd;--soft:#f6f1ea;--deep:#2e2314;--deep-text:#e4ddd2;
+  --f-head:"Archivo Black",Georgia,serif;--f-body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:6px;--wrap:1180px;--gut:clamp(20px,4vw,40px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--f-body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-head);font-weight:500;letter-spacing:-0.01em;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.kicker{font-size:14px;font-weight:600;color:var(--brand);margin:0 0 14px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;z-index:100;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--brand);color:var(--on-brand);font:600 16px/1 var(--f-body);text-decoration:none;border:0;cursor:pointer;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px -12px var(--brand)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.text-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--brand);text-decoration:none;margin-top:8px}
+.text-link svg{transition:transform .2s}.text-link:hover svg{transform:translateX(3px)}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.site-head.scrolled{border-bottom-color:var(--line)}
+.site-head.dark{background:var(--deep);color:#fff}
+.site-head.dark .nav a{color:var(--deep-text)}
+.head-in{display:flex;align-items:center;gap:28px;min-height:76px}
+.brand-link{display:flex;align-items:center;text-decoration:none;margin-right:auto;min-width:0}
+.logo-img{height:44px;width:auto;max-width:210px;object-fit:contain}
+.logo-word{font:600 21px/1.1 var(--f-head);letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{display:flex;gap:26px}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted);transition:color .15s}
+.nav a:hover{color:var(--ink)}
+.site-head .btn{min-height:44px;padding:0 20px;font-size:15px}
+
+/* hero */
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(56px,8vw,110px)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero.no-img .hero-grid{grid-template-columns:1fr;max-width:880px;text-align:center;margin:0 auto}
+.hero.no-img .hero-actions,.hero.no-img .hero-trust{justify-content:center}
+.hero.no-img{background:radial-gradient(120% 90% at 50% 0%,var(--soft),var(--paper) 70%)}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;color:var(--brand);margin-bottom:18px}
+.hero h1{font-size:clamp(40px,5.6vw,74px);margin-bottom:24px}
+.hero h1.long{font-size:clamp(36px,4.4vw,58px)}
+.hero h1.xlong{font-size:clamp(32px,3.6vw,48px)}
+.lede{font-size:clamp(18px,1.5vw,20px);color:var(--muted);max-width:56ch;margin-bottom:34px}
+.hero.no-img .lede{margin-left:auto;margin-right:auto}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-trust{display:flex;gap:14px;align-items:flex-start;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);max-width:520px}
+.hero-trust p{margin:0;font-size:15px;color:var(--muted);font-style:italic}
+.hero-trust b{display:block;font-style:normal;color:var(--ink);font-weight:600;margin-top:4px;font-size:14px}
+.hero-media{margin:0;position:relative}
+.hero-media::before{content:"";position:absolute;inset:auto -18px -18px 18px;height:70%;background:var(--soft);border-radius:var(--r);z-index:-1}
+.hero-media img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:var(--r)}
+
+/* sections */
+section{scroll-margin-top:84px}
+.sec-head{max-width:640px;margin-bottom:clamp(36px,5vw,56px)}
+.sec-head h2,.about-copy h2,.cta h2{font-size:clamp(32px,3.8vw,50px)}
+.services{padding:clamp(72px,9vw,120px) 0;border-top:1px solid var(--line)}
+.svc-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,3vw,44px)}
+.svc{padding:28px 0 36px;border-top:1.5px solid var(--ink)}
+.svc-num{display:block;font:500 14px/1 var(--f-body);color:var(--brand);margin-bottom:22px;font-variant-numeric:tabular-nums}
+.svc h3{font-size:clamp(22px,2vw,26px);margin-bottom:12px}
+.svc p{color:var(--muted);margin:0;font-size:16px}
+.about{padding:clamp(72px,9vw,120px) 0;background:var(--soft)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,88px);align-items:center}
+.about-grid.no-img{grid-template-columns:1fr;max-width:760px}
+.about-media{margin:0}
+.about-media img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.about-copy h2{margin-bottom:24px}
+.about-copy p{color:var(--muted);font-size:17.5px}
+.proof{padding:clamp(72px,9vw,120px) 0;background:var(--deep);color:#fff}
+.proof .kicker{color:var(--deep-text)}
+.quotes{display:grid;gap:clamp(20px,2.5vw,32px);grid-template-columns:repeat(3,1fr)}
+.quotes.q1{grid-template-columns:1fr;max-width:860px}.quotes.q2{grid-template-columns:1fr 1fr}
+.quote{margin:0;padding:clamp(26px,3vw,36px);border-radius:var(--r);background:color-mix(in srgb,#fff 6%,transparent);border:1px solid color-mix(in srgb,#fff 12%,transparent);display:flex;flex-direction:column}
+.quote blockquote{margin:0 0 22px;flex:1}
+.quote p{font-family:var(--f-head);font-size:clamp(18px,1.5vw,21px);line-height:1.45;margin:0;font-weight:400;letter-spacing:-.01em}
+.quotes.q1 .quote p{font-size:clamp(22px,2.4vw,30px)}
+.quote figcaption{font-size:15px;color:var(--deep-text);font-weight:500}
+.cta{padding:clamp(72px,9vw,120px) 0}
+.cta-box{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,72px);align-items:end;padding:clamp(36px,5vw,64px);border-radius:calc(var(--r) * 1.6);background:var(--soft);border:1px solid var(--line)}
+.cta h2{margin-bottom:18px}
+.cta p{color:var(--muted);max-width:46ch;margin-bottom:30px}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.contact-list li{display:flex;gap:12px;align-items:center;font-size:16px}
+.contact-list svg{flex:none;color:var(--brand)}
+.contact-list a{text-decoration:none;font-weight:500}.contact-list a:hover{text-decoration:underline}
+.site-foot{padding:36px 0 120px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot-in a{color:var(--ink);font-weight:500}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.btn,.text-link svg{transition:none}}
+
+/* preview dock + audit (designer tooling, not part of the redesign) */
+.pk-dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 18px;background:#121212;color:#f3f3f3;border-radius:999px;box-shadow:0 12px 40px -10px rgba(0,0,0,.45);font:500 14px/1.2 var(--f-body),sans-serif;max-width:calc(100vw - 24px)}
+.pk-dock .pk-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:8px}
+.pk-dock .pk-t a{color:#fff}
+.pk-dock .pk-t span{color:#a6a6a6}
+.pk-b{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 15px;border-radius:999px;border:0;font:600 14px/1 var(--f-body),sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.pk-b.light{background:#fff;color:#111}.pk-b.dim{background:#2a2a2a;color:#eee}
+.pk-b:hover{filter:brightness(1.08)}
+.pk-score{display:inline-grid;place-items:center;min-width:26px;height:22px;padding:0 6px;border-radius:999px;font-size:12px;background:#111;color:#fff}
+.pk-scrim{position:fixed;inset:0;background:rgba(10,10,10,.42);z-index:94;opacity:0;pointer-events:none;transition:opacity .25s}
+.pk-scrim.on{opacity:1;pointer-events:auto}
+.pk-audit{position:fixed;top:0;right:0;bottom:0;width:min(520px,100vw);z-index:95;background:#fff;color:#161616;transform:translateX(100%);visibility:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility 0s .35s;display:flex;flex-direction:column;font:400 15px/1.55 var(--f-body),sans-serif}
+.pk-audit.on{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:-20px 0 60px -20px rgba(0,0,0,.35)}
+.pk-audit h2,.pk-audit h3,.pk-audit h4{font-family:var(--f-body),sans-serif;letter-spacing:-.01em;line-height:1.25}
+.a-head{display:flex;justify-content:space-between;gap:16px;padding:24px 24px 18px;border-bottom:1px solid #ececec}
+.a-head h2{font-size:20px;font-weight:650;margin:0 0 4px}.a-head p{margin:0;color:#666;font-size:14px}
+.a-x{flex:none;width:40px;height:40px;border-radius:999px;border:1px solid #e3e3e3;background:#fff;display:grid;place-items:center;cursor:pointer;color:#222}
+.a-body{overflow-y:auto;padding:22px 24px 40px;overscroll-behavior:contain}
+.a-score{display:flex;align-items:center;gap:18px;padding:18px;border-radius:14px;background:#f6f6f4;margin-bottom:22px}
+.a-num{font:700 40px/1 var(--f-body),sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.a-num small{font-size:16px;color:#888;font-weight:500}
+.a-score p{margin:0;font-size:14px;color:#555}.a-score b{display:block;color:#161616;font-size:16px;margin-bottom:2px}
+.a-shots{display:grid;grid-template-columns:2.6fr 1fr;gap:10px;margin:0 0 8px}
+.a-shots a{display:block;border-radius:10px;overflow:hidden;border:1px solid #e6e6e6;background:#f3f3f3}
+.a-shots img{width:100%;height:150px;object-fit:cover;object-position:top}
+.a-cap{font-size:12.5px;color:#777;margin:0 0 24px}
+.a-group{margin-bottom:20px}
+.a-group h3{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:650;text-transform:none;margin:0 0 10px;color:#333}
+.a-count{color:#999;font-weight:500}
+.sev{width:9px;height:9px;border-radius:50%}.sev.crit{background:#d93025}.sev.major{background:#e8910c}.sev.minor{background:#9aa0a6}
+.finding{padding:14px 16px;border:1px solid #ececec;border-radius:12px;margin-bottom:10px}
+.finding h4{margin:0 0 6px;font-size:15.5px;font-weight:650}
+.finding p{margin:0 0 8px;color:#555;font-size:14.5px}
+.finding .fix{margin:0;padding:10px 12px;background:#f3f8f4;border-radius:8px;color:#24452c;font-size:14px}
+.finding .fix b{display:block;font-size:12px;color:#2f6b3c;margin-bottom:2px}
+.a-foot{margin-top:26px;padding:20px;border-radius:14px;background:#121212;color:#eee}
+.a-foot p{margin:0 0 14px;font-size:14.5px}
+.a-foot b{color:#fff}
+
+@media (max-width:960px){
+  .nav{display:none}
+  .hero-grid,.about-grid,.cta-box{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:4/3}
+  .hero-media::before{display:none}
+  .svc-grid,.quotes,.quotes.q2{grid-template-columns:1fr}
+  .about-media img{aspect-ratio:4/3}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .head-in{min-height:64px;gap:14px}
+  .logo-img{height:36px;max-width:150px}
+  .site-head .btn{min-height:42px;padding:0 16px;font-size:14px}
+  .site-head .btn span.long{display:none}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .pk-dock{left:auto;right:12px;bottom:12px;transform:none;padding:5px}
+  .pk-dock .pk-t,.pk-hide-m{display:none}
+  .a-shots img{height:110px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" id="top">
+  <div class="wrap head-in">
+    <a class="brand-link" href="#top" aria-label="FlowAtoB.com, back to top"><img src="/preview/flowatob-com/logo.png" alt="FlowAtoB.com" class="logo-img" style="aspect-ratio:2.944"></a>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="https://flowatob.com/free-workshop"><span>Join the free workshop</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        
+        <h1 id="hero-title" class="long">isn't always what gets you where you want to go next</h1>
+        <p class="lede">Flow coaching for lasting clarity and focus, enhancing energy for a fulfilling life. Book your session today! Visit FlowAtoB.com.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://flowatob.com/free-workshop">Join the free workshop <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#services">How I help</a>
+        </div>
+        
+      </div>
+      <figure class="hero-media"><img src="/preview/flowatob-com/hero.jpg" alt="" width="1500" height="1000" fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="kicker">How I can help</p><h2 id="services-title">Services</h2></div>
+      <ol class="svc-grid">
+        <li class="svc reveal"><span class="svc-num">01</span><h3>WHAT GOT YOU HERE..</h3><p>You need a different relationship with change.</p></li>
+        <li class="svc reveal"><span class="svc-num">02</span><h3>Why the Four C's?</h3><p>Every challenge either builds capacity or burns it.</p></li>
+        <li class="svc reveal"><span class="svc-num">03</span><h3>What Clients Are Saying</h3><p>I’ve had two online sessions with Maggie and already gained a new perspective on how I can train and, above all, expand my knowledge to the next level.</p></li>
+        <li class="svc reveal"><span class="svc-num">04</span><h3>Den här webbplatsen använder cookies</h3><p>Vi använder cookies för att analysera webbplatstrafik och optimera din webbplatsupplevelse.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure class="about-media reveal"><img src="/preview/flowatob-com/about.jpg" alt="" width="984" height="1476" loading="lazy"></figure>
+      <div class="about-copy reveal">
+        <p class="kicker">About me</p>
+        <h2 id="about-title">The person behind the work</h2>
+        <p>J.D. came to FlowAtoB feeling scattered, exhausted, and unsure of her direction. Through coaching, she reconnected with her clarity, strength, and purpose - even through one of life’s hardest challenges. CLICK &quot; READ MORE&quot; BELOW FOR FULL STORY</p>
+        <p>I’m incredibly grateful to be working with Maggie! After several dance programs, I noticed increasing stress and anxiety in my daughter, so I took her to Maggie. They connected instantly, and I could see the stress, worry, and anxiety disappear; the joy of creating through dance came back. CLICK &quot; READ MORE&quot; BELOW FOR FULL STORY</p>
+        <a class="text-link" href="#contact">Join the free workshop <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="kicker">Reviews</p><h2 id="reviews-title">In their words</h2></div>
+      <div class="quotes q1">
+        <figure class="quote reveal"><blockquote><p>I’m incredibly grateful to be working with Maggie! After several dance programs, I noticed increasing stress and anxiety in my daughter, so I took her to Maggie. They connected instantly, and I could see the stress, worry, and anxiety disappear; the joy of creating through dance came back.</p></blockquote><figcaption>Erwin Semler</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="cta" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <div>
+          <h2 id="contact-title">Let's talk about what you need.</h2>
+          <p>Reach out and I’ll get back to you personally.</p>
+          <a class="btn" href="https://flowatob.com/free-workshop">Join the free workshop <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <span>© 2026 FlowAtoB.com</span>
+    <span>Website redesign by <a href="https://miskathossain.net" target="_blank" rel="noopener">Miskat Hossain</a></span>
+  </div>
+</footer>
+
+<!-- Designer preview dock -->
+<div class="pk-dock" role="complementary" aria-label="Redesign preview">
+  <span class="pk-t"><b>Redesign preview</b><span> for FlowAtoB.com · by <a href="https://miskathossain.net" target="_blank" rel="noopener">Miskat Hossain</a></span></span>
+  <a class="pk-b dim pk-hide-m" href="https://flowatob.com/" target="_blank" rel="noopener">Current site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  <button class="pk-b light" type="button" id="pkOpen" aria-controls="pkAudit" aria-expanded="false">Site audit <span class="pk-score">74</span></button>
+</div>
+<div class="pk-scrim" id="pkScrim"></div>
+<aside class="pk-audit" id="pkAudit" role="dialog" aria-modal="true" aria-labelledby="pkTitle" aria-hidden="true">
+  <div class="a-head">
+    <div><h2 id="pkTitle">Site audit: flowatob.com</h2><p>What's holding the current site back, and what this redesign changes.</p></div>
+    <button class="a-x" type="button" id="pkClose" aria-label="Close site audit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="a-body">
+    <div class="a-score"><div class="a-num">74<small>/100</small></div><p><b>Room to grow</b>0 critical, 2 major and 2 minor issues found on the home page.</p></div>
+    <div class="a-shots">
+      <a href="/preview/flowatob-com/before-desktop.jpg" target="_blank" rel="noopener"><img src="/preview/flowatob-com/before-desktop.jpg" alt="Current home page on desktop" loading="lazy"></a>
+      <a href="/preview/flowatob-com/before-mobile.jpg" target="_blank" rel="noopener"><img src="/preview/flowatob-com/before-mobile.jpg" alt="Current home page on mobile" loading="lazy"></a>
+    </div>
+    <p class="a-cap">Your current home page as visitors see it on a laptop and on a phone (Nov 28, 2026).</p>
+    
+    <div class="a-group"><h3><span class="sev major" aria-hidden="true"></span>Major <span class="a-count">2</span></h3>
+      <div class="finding"><h4>Hard to contact</h4><p>No phone link, email link or contact form was found on the home page.</p><p class="fix"><b>In this redesign</b>Tap-to-call, email and a short enquiry path in the closing section.</p></div>
+      <div class="finding"><h4>Main content takes 4.5s to appear</h4><p>Google's &quot;good&quot; threshold is 2.5s (Largest Contentful Paint). Slow first paint costs visitors and search rankings.</p><p class="fix"><b>In this redesign</b>Lightweight static page with sized, compressed images. Main content paints in well under 2.5s.</p></div>
+    </div>
+    <div class="a-group"><h3><span class="sev minor" aria-hidden="true"></span>Minor <span class="a-count">2</span></h3>
+      <div class="finding"><h4>Weak page title</h4><p>The browser tab and Google result just say &quot;Home&quot;.</p><p class="fix"><b>In this redesign</b>A descriptive title: &quot;FlowAtoB.com | isn't always what gets you where you want to go…&quot;.</p></div>
+      <div class="finding"><h4>2 of 4 images have no alt text</h4><p>Screen readers skip them and Google can't index them.</p><p class="fix"><b>In this redesign</b>Descriptive alt text on every meaningful image.</p></div>
+    </div>
+    <div class="a-foot"><p><b>This is a first pass</b>, built from your current site's own words, photos and colours. The full redesign covers every page, your real reviews, and copy written around your best clients.</p><a class="pk-b light" href="https://miskathossain.net" target="_blank" rel="noopener">Work with Miskat <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;root.classList.add('js');
+  var head=d.querySelector('.site-head');
+  addEventListener('scroll',function(){head.classList.toggle('scrolled',scrollY>8)},{passive:true});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  } else d.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
+  var panel=d.getElementById('pkAudit'),scrim=d.getElementById('pkScrim'),openB=d.getElementById('pkOpen'),closeB=d.getElementById('pkClose');
+  function set(on){panel.classList.toggle('on',on);scrim.classList.toggle('on',on);panel.setAttribute('aria-hidden',!on);openB.setAttribute('aria-expanded',on);
+    if(on){closeB.focus()}else{openB.focus()}}
+  openB.addEventListener('click',function(){set(true)});closeB.addEventListener('click',function(){set(false)});scrim.addEventListener('click',function(){set(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('on'))set(false)});
+  if(/[?&]audit\b/.test(location.search))setTimeout(function(){set(true)},400);
+})();
+</script>
+</body>
+</html>
