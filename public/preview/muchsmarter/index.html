@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MuchSmarter | Learn Without Fear: Become a Confident Test-Taker… · Redesign preview</title>
+<title>MuchSmarter | Learn Without Fear: Become a Confident Test-Taker · Redesign preview</title>
 <meta name="description" content="We help young people transform themselves into capable, confident learners.">
 <meta name="robots" content="noindex, nofollow">
+<meta name="pk-layout" content="bold">
 <meta property="og:title" content="MuchSmarter: website redesign preview">
 <meta property="og:description" content="A redesign concept and site audit for muchsmarter.com, by Miskat Hossain.">
 <meta property="og:image" content="https://miskathossain.net/preview/muchsmarter/hero-preview.png">
@@ -19,7 +20,7 @@
   --brand:#1135d3;--on-brand:#ffffff;--paper:#f9fafc;--ink:#161822;--muted:#535665;
   --line:#dddfe9;--soft:#e9ebf7;--deep:#111732;--deep-text:#d2d6e4;
   --f-head:"Montserrat",Georgia,serif;--f-body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --r:6px;--wrap:1180px;--gut:clamp(20px,4vw,40px);
+  --r:22px;--wrap:1180px;--gut:clamp(20px,4vw,40px);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -114,6 +115,81 @@ section{scroll-margin-top:84px}
 .foot-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot-in a{color:var(--ink);font-weight:500}
 
+/* layout: cover */
+.hero-cover{position:relative;padding:0;min-height:min(86vh,820px);display:grid;align-items:end;color:#fff;isolation:isolate;overflow:hidden;background:var(--deep)}
+.hero-cover .cover-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-cover::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,color-mix(in srgb,var(--deep) 94%,transparent) 0%,color-mix(in srgb,var(--deep) 62%,transparent) 42%,color-mix(in srgb,var(--deep) 12%,transparent) 100%)}
+.cover-in{width:100%;padding-top:150px;padding-bottom:clamp(48px,7vw,92px)}
+.hero-cover .hero-copy{max-width:860px}
+.hero-cover h1{color:#fff}
+.hero-cover .eyebrow{color:#fff;opacity:.85}
+.hero-cover .lede{color:color-mix(in srgb,#fff 84%,transparent)}
+.hero-cover .btn,.hero-bold .btn,.lay-cover .cta .btn,.lay-bold .cta .btn{background:#fff;color:var(--deep)}
+.hero-cover .btn-ghost,.hero-bold .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,#fff 45%,transparent)}
+.hero-cover .btn-ghost:hover,.hero-bold .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.lay-cover .services{background:var(--soft);border-top:0}
+.svc-cards{gap:clamp(16px,2vw,24px)}
+.svc-cards .svc{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:var(--r);padding:30px 28px 32px}
+.svc-cards .svc-num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--soft);margin-bottom:22px}
+.lay-cover .about{background:var(--paper)}
+.lay-cover .about-media{order:2}
+.lay-cover .proof,.lay-editorial .proof{background:var(--soft);color:var(--ink)}
+.lay-cover .proof .kicker,.lay-editorial .proof .kicker{color:var(--brand)}
+.lay-cover .quote{background:var(--paper);border:1px solid var(--line)}
+.lay-cover .quote::before{content:"\201C";font:700 64px/.6 var(--f-head);color:var(--brand);display:block;margin:14px 0 8px}
+.lay-cover .quote figcaption,.lay-editorial .quote figcaption{color:var(--muted)}
+.lay-cover .cta-box,.lay-bold .cta-box{background:var(--deep);color:#fff;border:0}
+.lay-cover .cta p,.lay-bold .cta p{color:var(--deep-text)}
+.lay-cover .contact-list svg,.lay-bold .contact-list svg{color:color-mix(in srgb,var(--brand) 40%,#fff)}
+
+/* layout: editorial */
+.hero-ed{padding:clamp(56px,8vw,112px) 0 clamp(48px,6vw,88px)}
+.hero-ed h1{font-size:clamp(46px,7.2vw,104px);max-width:15ch;line-height:1;margin-bottom:clamp(32px,4vw,52px)}
+.hero-ed h1.long{font-size:clamp(40px,5.6vw,80px);max-width:19ch}
+.hero-ed h1.xlong{font-size:clamp(34px,4.4vw,60px);max-width:24ch}
+.ed-row{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,80px);align-items:end;padding-top:28px;border-top:1.5px solid var(--ink)}
+.ed-row .lede{margin:0}
+.ed-side{display:flex;justify-content:flex-end}
+.ed-media{margin:clamp(40px,6vw,72px) 0 0}
+.ed-media img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:var(--r)}
+.hero-ed .hero-trust{max-width:none}
+.lay-editorial .sec-head{max-width:none;display:grid;grid-template-columns:1fr 2fr;gap:24px;align-items:baseline}
+.svc-rows{grid-template-columns:1fr;gap:0}
+.svc-rows .svc{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.25fr);gap:clamp(16px,3vw,48px);align-items:baseline;padding:30px 0;border-top:1px solid var(--line)}
+.svc-rows .svc:last-child{border-bottom:1px solid var(--line)}
+.svc-rows .svc-num{margin:0}
+.svc-rows h3{margin:0;font-size:clamp(24px,2.4vw,32px)}
+.lay-editorial .services{border-top:0}
+.lay-editorial .about{background:var(--paper);border-top:1px solid var(--line)}
+.lay-editorial .quotes{grid-template-columns:1fr;max-width:920px}
+.lay-editorial .quote{background:none;border:0;border-left:3px solid var(--brand);border-radius:0;padding:4px 0 4px clamp(20px,3vw,36px)}
+.lay-editorial .quote p{font-size:clamp(22px,2.2vw,30px)}
+.lay-editorial .cta-box{background:none;border:0;border-top:1.5px solid var(--ink);border-radius:0;padding:clamp(36px,5vw,56px) 0 0}
+.lay-editorial .cta h2{font-size:clamp(38px,5vw,68px)}
+
+/* layout: bold */
+.hero-bold{background:var(--deep);color:#fff;padding:clamp(56px,8vw,104px) 0;overflow:hidden}
+.hero-bold h1{color:#fff}
+.hero-bold .eyebrow{color:color-mix(in srgb,var(--brand) 40%,#fff)}
+.hero-bold .lede{color:var(--deep-text)}
+.hero-bold .hero-trust{border-top-color:color-mix(in srgb,#fff 16%,transparent)}
+.hero-bold .hero-trust p{color:var(--deep-text)}.hero-bold .hero-trust b{color:#fff}
+.hero-bold.no-img .hero-grid{grid-template-columns:1fr;max-width:940px}
+.bold-media{margin:0;position:relative}
+.bold-media::before{content:"";position:absolute;width:58%;aspect-ratio:1;right:-12%;top:-8%;border-radius:50%;background:var(--brand)}
+.bold-media img{position:relative;width:100%;aspect-ratio:4/4.7;object-fit:cover;border-radius:999px 999px var(--r) var(--r)}
+.lay-bold .services{border-top:0}
+.svc-bento{gap:clamp(14px,1.6vw,20px)}
+.svc-bento .svc{background:var(--soft);border:0;border-radius:var(--r);padding:30px 30px 34px}
+.svc-bento .svc:first-child{background:var(--brand);color:var(--on-brand)}
+.svc-bento .svc:first-child p,.svc-bento .svc:first-child .svc-num{color:color-mix(in srgb,var(--on-brand) 82%,transparent)}
+.svc-bento .s2{grid-column:span 2}
+.svc-bento .s2 h3{font-size:clamp(26px,2.6vw,34px)}
+.lay-bold .about{background:var(--paper);border-top:1px solid var(--line)}
+.lay-bold .proof{background:var(--brand);color:var(--on-brand)}
+.lay-bold .proof .kicker,.lay-bold .quote figcaption{color:color-mix(in srgb,var(--on-brand) 78%,transparent)}
+.lay-bold .quote{background:color-mix(in srgb,var(--on-brand) 8%,transparent);border-color:color-mix(in srgb,var(--on-brand) 22%,transparent)}
+
 /* reveal */
 .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
 .js .reveal.in{opacity:1;transform:none}
@@ -166,6 +242,15 @@ section{scroll-margin-top:84px}
   .hero-media::before{display:none}
   .svc-grid,.quotes,.quotes.q2{grid-template-columns:1fr}
   .about-media img{aspect-ratio:4/3}
+  .lay-cover .about-media{order:0}
+  .ed-row,.lay-editorial .sec-head{grid-template-columns:1fr}
+  .ed-side{justify-content:flex-start}
+  .ed-media img{aspect-ratio:4/3}
+  .svc-rows .svc{grid-template-columns:1fr;gap:8px}
+  .svc-bento .s2{grid-column:auto}
+  .bold-media img{aspect-ratio:4/3;border-radius:var(--r)}
+  .bold-media::before{display:none}
+  .hero-cover{min-height:78vh}
 }
 @media (max-width:600px){
   body{font-size:16.5px}
@@ -180,9 +265,9 @@ section{scroll-margin-top:84px}
 }
 </style>
 </head>
-<body>
+<body class="lay-bold">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head" id="top">
+<header class="site-head dark" id="top">
   <div class="wrap head-in">
     <a class="brand-link" href="#top" aria-label="MuchSmarter, back to top"><span class="logo-word">MuchSmarter</span></a>
     <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
@@ -191,11 +276,11 @@ section{scroll-margin-top:84px}
 </header>
 
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title">
+  <section class="hero hero-bold" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         
-        <h1 id="hero-title" class="xlong">Learn Without Fear: Become a Confident Test-Taker | MuchSmarter</h1>
+        <h1 id="hero-title" class="long">Learn Without Fear: Become a Confident Test-Taker</h1>
         <p class="lede">We help young people transform themselves into capable, confident learners.</p>
         <div class="hero-actions">
           <a class="btn" href="https://www.muchsmarter.com/try-muchsmarter">Get in touch <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -203,25 +288,24 @@ section{scroll-margin-top:84px}
         </div>
         
       </div>
-      <figure class="hero-media"><img src="/preview/muchsmarter/hero.jpg" alt="" width="800" height="723" fetchpriority="high"></figure>
+      <figure class="bold-media"><img src="/preview/muchsmarter/hero.jpg" alt="" width="800" height="723" fetchpriority="high"></figure>
     </div>
   </section>
 
   <section class="services" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <div class="sec-head reveal"><p class="kicker">What we do</p><h2 id="services-title">Services</h2></div>
-      <ol class="svc-grid">
+      <div class="sec-head reveal"><p class="kicker">What we do</p><h2 id="services-title">What you can expect</h2></div>
+      <ol class="svc-grid svc-bento">
         <li class="svc reveal"><span class="svc-num">01</span><h3>Learning is a game of skill</h3><p>Instead of thinking about studying for a test you have to take, think about practicing a game you want to get better at.</p></li>
-        <li class="svc reveal"><span class="svc-num">02</span><h3>Our students' stories</h3><p>Whether you’ve “always been bad at standardized tests,” or you get too anxious to do your best work on big exams, or there’s one specific weakness in your skill set that’s holding you back…</p></li>
-        <li class="svc reveal"><span class="svc-num">03</span><h3>A little advice goes a long way</h3><p>Our co-founders talk about everything from how to approach tricky math problems or write “perfect” essays to how students can change the way they view their own potential.</p></li>
-        <li class="svc reveal"><span class="svc-num">04</span><h3>Get ready to play your best game</h3><p>Start your 30-day free trial of MuchSmarter Games.</p></li>
+        <li class="svc reveal"><span class="svc-num">02</span><h3>A little advice goes a long way</h3><p>Our co-founders talk about everything from how to approach tricky math problems or write “perfect” essays to how students can change the way they view their own potential.</p></li>
+        <li class="svc reveal"><span class="svc-num">03</span><h3>Get ready to play your best game</h3><p>Start your 30-day free trial of MuchSmarter Games.</p></li>
       </ol>
     </div>
   </section>
 
   <section class="about" id="about" aria-labelledby="about-title">
-    <div class="wrap about-grid">
-      <figure class="about-media reveal"><img src="/preview/muchsmarter/about.jpg" alt="" width="1100" height="171" loading="lazy"></figure>
+    <div class="wrap about-grid no-img">
+      
       <div class="about-copy reveal">
         <p class="kicker">About MuchSmarter</p>
         <h2 id="about-title">The people behind the work</h2>
@@ -270,10 +354,10 @@ section{scroll-margin-top:84px}
       <a href="/preview/muchsmarter/before-desktop.jpg" target="_blank" rel="noopener"><img src="/preview/muchsmarter/before-desktop.jpg" alt="Current home page on desktop" loading="lazy"></a>
       <a href="/preview/muchsmarter/before-mobile.jpg" target="_blank" rel="noopener"><img src="/preview/muchsmarter/before-mobile.jpg" alt="Current home page on mobile" loading="lazy"></a>
     </div>
-    <p class="a-cap">Your current home page as visitors see it on a laptop and on a phone (Nov 28, 2026).</p>
+    <p class="a-cap">Your current home page as visitors see it on a laptop and on a phone (Nov 29, 2026).</p>
     
     <div class="a-group"><h3><span class="sev major" aria-hidden="true"></span>Major <span class="a-count">4</span></h3>
-      <div class="finding"><h4>Headline doesn't say what you do</h4><p>The main headline is &quot;Welcome to MuchSmarter!&quot;. A first-time visitor gets about 5 seconds, and this doesn't tell them what MuchSmarter offers or who it's for.</p><p class="fix"><b>In this redesign</b>The headline now says what you offer: &quot;Learn Without Fear: Become a Confident Test-Taker | MuchSmarter&quot;.</p></div>
+      <div class="finding"><h4>Headline doesn't say what you do</h4><p>The main headline is &quot;Welcome to MuchSmarter!&quot;. A first-time visitor gets about 5 seconds, and this doesn't tell them what MuchSmarter offers or who it's for.</p><p class="fix"><b>In this redesign</b>The headline now says what you offer: &quot;Learn Without Fear: Become a Confident Test-Taker&quot;.</p></div>
       <div class="finding"><h4>No call to action on the first mobile screen</h4><p>On a phone, the first screen has no button to book or get in touch. Most local and service traffic is mobile.</p><p class="fix"><b>In this redesign</b>A thumb-sized action button on the first mobile screen.</p></div>
       <div class="finding"><h4>Hard to contact</h4><p>No phone link, email link or contact form was found on the home page.</p><p class="fix"><b>In this redesign</b>Tap-to-call, email and a short enquiry path in the closing section.</p></div>
       <div class="finding"><h4>Main content takes 11.2s to appear</h4><p>Google's &quot;good&quot; threshold is 2.5s (Largest Contentful Paint). Slow first paint costs visitors and search rankings.</p><p class="fix"><b>In this redesign</b>Lightweight static page with sized, compressed images. Main content paints in well under 2.5s.</p></div>
