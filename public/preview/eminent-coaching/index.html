@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eminent Coaching | Executive &amp; Leadership Coach in Houston · Redesign preview</title>
+<meta name="description" content="90 days of 1:1 executive coaching for senior managers and directors who can't leave work at work. Chandler Getzinger, ICF ACC credentialed coach, Houston and on Zoom.">
+<meta name="robots" content="noindex">
+<meta name="pk-layout" content="custom">
+<meta property="og:title" content="Eminent Coaching: website redesign preview">
+<meta property="og:description" content="A redesign concept and site audit for eminent-coaching.com, by Miskat Hossain.">
+<meta property="og:image" content="https://miskathossain.net/preview/eminent-coaching/hero-preview.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16352a">
+<link rel="icon" href="/preview/eminent-coaching/emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&family=Courier+Prime&display=swap">
+<link rel="preload" as="image" href="/preview/eminent-coaching/chandler-1046.jpg">
+<style>
+:root{
+  --cloth:#16352a;--lining:#0e2219;--paper:#efe8da;--paper-2:#e6ddca;--gold:#c39a45;--gold-ink:#7a5c1f;
+  --chalk:#efe8da;--chalk-2:#cfc8b6;--ink:#16352a;--ink-2:#46564c;--seam:rgba(22,53,42,.32);
+  --f-display:"Gloock",Georgia,serif;--f-body:"Hanken Grotesk",system-ui,sans-serif;--f-measure:"Courier Prime","Courier New",monospace;
+  --wrap:1296px;--gut:clamp(20px,5vw,72px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cloth);color:var(--chalk);font:400 17px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;caret-color:var(--gold)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;margin:0;letter-spacing:-.012em;text-wrap:balance}
+p{margin:0}
+::selection{background:var(--gold);color:var(--cloth)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+html{scrollbar-color:#3d5a4d var(--lining)}
+::-webkit-scrollbar{width:12px}::-webkit-scrollbar-track{background:var(--lining)}::-webkit-scrollbar-thumb{background:#3d5a4d;border:3px solid var(--lining);border-radius:8px}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--gold);color:var(--cloth);padding:10px 16px;font-weight:600}
+.skip:focus{top:12px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.measure{font-family:var(--f-measure);font-variant-numeric:tabular-nums;letter-spacing:0}
+
+/* materials */
+.twill{background-color:var(--cloth);background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.022) 0 1px,transparent 1px 4px),repeating-linear-gradient(45deg,rgba(0,0,0,.07) 0 1px,transparent 1px 5px)}
+.lining{background-color:var(--lining);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px)}
+.pattern-paper{background-color:var(--paper);color:var(--ink);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M60 54v12M54 60h12' stroke='%2316352a' stroke-opacity='.28' stroke-width='1.2'/%3E%3C/svg%3E"),radial-gradient(circle,rgba(22,53,42,.2) 1.1px,transparent 1.6px);
+  background-size:120px 120px,24px 24px;background-position:0 0,12px 12px}
+.paper{background:var(--paper);color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:2px;border:0;font:600 16px/1 var(--f-body);text-decoration:none;cursor:pointer;transition:background-color .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn svg{transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-gold{background:var(--gold);color:var(--cloth);box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
+.btn-gold:hover{background:#d0a952}
+.btn-gold:active{transform:translateY(1px)}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:underline;text-decoration-color:rgba(195,154,69,.7);text-underline-offset:.35em;min-height:44px}
+.link:hover{text-decoration-color:var(--gold)}
+
+/* header */
+.head{position:fixed;inset:0 0 auto;z-index:60;transition:background-color .3s var(--ease),box-shadow .3s var(--ease)}
+.head.solid{background:rgba(14,34,25,.97);box-shadow:0 10px 30px -18px rgba(0,0,0,.7)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px}
+.brand b{display:block;font:400 25px/1 var(--f-display);letter-spacing:.005em;color:var(--chalk)}
+.brand small{display:block;margin-top:4px;font:600 11px/1 var(--f-body);letter-spacing:.34em;color:var(--gold)}
+.nav{display:flex;gap:32px;list-style:none;margin:0;padding:0}
+.nav a{font-size:15px;color:var(--chalk-2);text-decoration:none;padding:8px 0}
+.nav a:hover{color:var(--chalk)}
+.head .btn{min-height:46px;padding:0 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:max(760px,100svh);padding-top:84px;display:flex;flex-direction:column;overflow:hidden}
+.hero-grid{flex:1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:center;padding-top:clamp(20px,3.5vh,48px);padding-bottom:calc(clamp(64px,9vh,90px) + 86px)}
+.hero h1{font-size:clamp(40px,4.55vw,68px);line-height:1.03}
+.hero h1 span{display:block}
+.stitch{display:block;width:min(460px,80%);height:10px;margin:30px 0 26px;color:var(--gold)}
+.stitch line{stroke:currentColor;stroke-width:2;stroke-dasharray:12 8;stroke-linecap:round}
+.js .hero .stitch{clip-path:inset(0 100% 0 0);animation:sew 1.6s .35s var(--ease) forwards}
+@keyframes sew{to{clip-path:inset(0 0 0 0)}}
+.lede{font-size:clamp(18px,1.35vw,20px);line-height:1.55;color:#ddd5c4;max-width:28em}
+.hero-acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:34px}
+.creds{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:30px;font-size:14.5px;color:var(--chalk-2)}
+.creds span{display:inline-flex;align-items:center;gap:9px}
+.creds span::before{content:"";width:10px;height:10px;border:1.5px solid var(--gold);transform:rotate(45deg)}
+
+/* fitting card */
+.fit-wrap{position:relative;justify-self:end;width:100%;max-width:510px}
+.fitting{position:relative;padding:32px 34px 26px;transform:rotate(.9deg);box-shadow:0 34px 60px -24px rgba(0,0,0,.6),0 2px 0 rgba(0,0,0,.08)}
+.fitting::after{content:"";position:absolute;inset:12px;border:1px dashed var(--seam);pointer-events:none}
+.pin{position:absolute;top:-11px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--gold);box-shadow:inset 0 0 0 1.5px var(--gold-ink),0 4px 6px -1px rgba(0,0,0,.4)}
+.notch{position:absolute;top:50%;width:14px;height:12px;margin-top:-6px;color:var(--cloth)}
+.notch.l{left:0}.notch.r{right:0;transform:scaleX(-1)}
+.fit-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.fitting h2{font-size:32px;line-height:1.1}
+.fit-step{font-size:13.5px;color:var(--gold-ink);white-space:nowrap}
+.fit-q{margin:8px 0 14px;font-size:16px;color:var(--ink-2)}
+.fit-q strong{display:block;color:var(--ink);font-weight:600;font-size:17px;margin-bottom:2px}
+.ticks{display:flex;gap:6px;margin:14px 0 4px}
+.ticks i{flex:1;height:4px;background:rgba(22,53,42,.15);transition:background-color .4s var(--ease)}
+.ticks i.on{background:var(--gold)}
+.opts{list-style:none;margin:0;padding:0}
+.opt{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:46px;padding:10px 12px;margin:0 -12px;width:calc(100% + 24px);background:none;border:0;border-top:1px solid rgba(22,53,42,.16);font:500 16px/1.35 var(--f-body);color:var(--ink);text-align:left;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.opts li:first-child .opt{border-top-color:rgba(22,53,42,.3)}
+.opt svg{flex:none;opacity:0;transform:translateX(-4px);transition:opacity .2s var(--ease),transform .25s var(--ease)}
+.opt:hover,.opt:focus-visible,.opt[aria-pressed="true"]{background:var(--cloth);color:var(--chalk)}
+.opt:hover svg,.opt:focus-visible svg,.opt[aria-pressed="true"] svg{opacity:1;transform:none;color:var(--gold)}
+.fit-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;font-size:14px;color:var(--ink-2)}
+.fit-foot button{background:none;border:0;padding:8px 0;font:600 14px var(--f-body);color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:.3em}
+.fit-foot button[hidden]{display:none}
+.fit-foot a{color:var(--ink);font-weight:600}
+.fit-panel{animation:none}
+.js .fit-panel.enter{animation:slideIn .45s var(--ease)}
+@keyframes slideIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+/* result cut sheet */
+.cut h3{font-size:25px;line-height:1.15;margin:4px 0 0}
+.cut .chalkline{display:block;width:170px;height:8px;margin:2px 0 8px;color:var(--cloth)}
+.cut .for{font-size:14px;color:var(--ink-2);margin-bottom:8px}
+.cut ol{list-style:none;margin:0 0 14px;padding:0}
+.cut li{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:6px 0;border-top:1px dashed var(--seam);font-size:14.5px;line-height:1.4}
+.cut .btn{min-height:48px}
+.cut li .measure{font-size:12.5px;color:var(--gold-ink);padding-top:2px}
+.cut li b{display:block;font-weight:600}
+.cut .btn{width:100%;justify-content:center}
+.cut .note{margin-top:10px;font-size:13px;color:var(--ink-2)}
+/* portrait ticket */
+.chalk-mk{position:absolute;width:34px;height:34px;color:var(--chalk);opacity:.9;pointer-events:none}
+.chalk-mk path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chalk-mk.tl{left:-34px;top:-30px}.ticket{position:absolute;left:-186px;bottom:-26px;width:156px;padding:9px 9px 11px;background:var(--paper);color:var(--ink);transform:rotate(-4deg);box-shadow:0 24px 40px -16px rgba(0,0,0,.7);z-index:2}
+.ticket img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.ticket p{font-size:12.5px;line-height:1.35;margin-top:8px;white-space:nowrap}
+.ticket p b{display:block;font:400 14px/1.3 var(--f-display);letter-spacing:-.005em}
+/* tape */
+.tape{position:absolute;left:0;right:0;bottom:clamp(64px,9vh,90px);height:66px;background:var(--gold);color:var(--cloth);box-shadow:0 14px 28px -16px rgba(0,0,0,.6)}
+.tape::before,.tape::after{content:"";position:absolute;left:var(--gut);right:var(--gut);top:0;pointer-events:none}
+.tape::before{height:14px;background:linear-gradient(90deg,rgba(22,53,42,.85) 1px,transparent 1px) 0 0/calc(100%/90) 100% repeat-x}
+.tape::after{height:26px;background:linear-gradient(90deg,var(--cloth) 2px,transparent 2px) 0 0/calc(100%*7/90) 100% repeat-x}
+.tape-in{position:absolute;left:var(--gut);right:var(--gut);top:0;bottom:0}
+.tape-in>span{position:absolute;bottom:9px;padding-left:7px;font-size:13.5px;line-height:1;white-space:nowrap}
+.tape-in>span.d90{padding-left:0;transform:translateX(-100%)}
+.tape-in b{font-family:var(--f-body);font-weight:700}
+.chalk-x{position:absolute;top:28px;left:var(--gut);width:15px;height:15px;margin-left:-7px;color:var(--cloth);transform:translateX(var(--x,0px));transition:transform .7s var(--ease);z-index:1}
+.chalk-x path{stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+
+/* hero portrait: the coach pinned to the cloth, the lead image of the page */
+.hero-photo{position:relative;justify-self:end;margin:0}
+.hero-photo .frame{background:var(--paper);padding:12px 12px 14px;transform:rotate(1.4deg);box-shadow:0 44px 80px -34px rgba(0,0,0,.8),0 2px 0 rgba(0,0,0,.1)}
+.hero-photo img{display:block;height:clamp(420px,calc(100svh - 300px),580px);width:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
+.hero-photo .pin{top:-8px;z-index:3}
+.hero-photo .chalk-mk.tl{left:-38px;top:-32px}
+.hero-photo .label{left:-72px;right:auto;bottom:54px;width:262px;transform:rotate(-2.5deg);z-index:2}
+
+/* the fitting, in its own section */
+.fit-sec{padding:clamp(88px,11vw,150px) 0}
+.fit-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);align-items:center}
+.fit-intro h2{font-size:clamp(36px,3.9vw,56px);line-height:1.06}
+.fit-intro>p{margin-top:22px;color:var(--chalk-2);font-size:18.5px;max-width:30em}
+.lines{list-style:none;margin:30px 0 0;padding:0;border-top:1px dashed rgba(239,232,218,.3);max-width:32em}
+.lines li{position:relative;padding:16px 0 16px 30px;border-bottom:1px dashed rgba(239,232,218,.3);font:400 21px/1.35 var(--f-display);color:var(--chalk)}
+.lines li::before{content:"";position:absolute;left:3px;top:26px;width:9px;height:9px;border:1.5px solid var(--gold);transform:rotate(45deg)}
+.fit-intro .nudge{margin-top:26px;font-size:17px;color:var(--chalk)}
+
+/* who */
+.who{padding:clamp(88px,11vw,150px) 0}
+.who-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);align-items:start}
+.who-head{position:sticky;top:120px}
+.who h2{font-size:clamp(36px,3.9vw,56px);line-height:1.06}
+.who-head p{margin-top:22px;color:var(--chalk-2);font-size:18.5px;max-width:28em}
+.who-head .btn{margin-top:30px}
+.book{list-style:none;margin:0;padding:0;border-top:1px dashed rgba(239,232,218,.3)}
+.book li{border-bottom:1px dashed rgba(239,232,218,.3)}
+.fitme{width:100%;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px 28px;align-items:center;padding:28px 14px 28px 0;background:none;border:0;color:inherit;text-align:left;font:inherit;cursor:pointer;transition:padding .35s var(--ease),background-color .3s var(--ease)}
+.fitme .t{display:block;font:400 clamp(24px,2.2vw,30px)/1.15 var(--f-display);letter-spacing:-.012em;color:var(--chalk)}
+.fitme .d{display:block;margin-top:8px;color:var(--chalk-2);font-size:16.5px;max-width:34em}
+.fitme .go{grid-column:2;grid-row:1;display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(195,154,69,.45);border-radius:50%;color:var(--chalk-2);transition:background-color .25s var(--ease),border-color .25s var(--ease),color .25s var(--ease)}
+.fitme:hover,.fitme:focus-visible{padding-left:14px;background:rgba(239,232,218,.04)}
+.fitme:hover .go,.fitme:focus-visible .go{background:var(--gold);border-color:var(--gold);color:var(--cloth)}
+.book .hint{display:block;margin-top:14px;font-size:14.5px;color:var(--chalk-2)}
+
+/* program */
+.program{padding:clamp(88px,11vw,150px) 0 clamp(80px,10vw,130px)}
+.program h2{font-size:clamp(38px,4.4vw,64px);line-height:1.04;max-width:13em}
+.program .intro{margin-top:22px;font-size:19px;color:var(--ink-2);max-width:36em}
+.runway{position:relative;margin-top:clamp(56px,7vw,88px)}
+.rule{position:relative;height:54px;background:var(--paper);border:1.5px solid var(--cloth);border-radius:2px}
+.rule::before{content:"";position:absolute;inset:0 0 auto;height:12px;background:linear-gradient(90deg,rgba(22,53,42,.6) 1px,transparent 1px) 0 0/calc(100%/90) 100% repeat-x}
+.rule::after{content:"";position:absolute;inset:0 0 auto;height:22px;background:linear-gradient(90deg,var(--cloth) 1.5px,transparent 1.5px) 0 0/calc(100%*7/90) 100% repeat-x}
+.rule-stitch{position:absolute;left:0;right:0;bottom:12px;height:4px;color:var(--gold-ink)}
+.rule-stitch line{stroke:currentColor;stroke-width:3;stroke-dasharray:12 8;stroke-linecap:round}
+.js .rule-stitch{clip-path:inset(0 calc((1 - var(--p,0)) * 100%) 0 0)}
+/* phases sit at their true day positions on a 90-column grid, alternating above and below the rule */
+.runway{display:grid;grid-template-columns:repeat(90,minmax(0,1fr));grid-template-rows:auto 54px auto}
+.runway .rule{grid-row:2;grid-column:1/-1}
+.phases{display:contents;list-style:none;margin:0;padding:0}
+.phase{position:relative;padding:0 18px 26px 20px;border-left:1.5px solid var(--cloth);align-self:end}
+.phase.p1{grid-row:1;grid-column:1/span 30}.phase.p3{grid-row:1;grid-column:36/span 30}
+.phase.p2{grid-row:3;grid-column:15/span 30;padding:26px 18px 0 20px;align-self:start}.phase.p4{grid-row:3;grid-column:57/span 34;padding:26px 18px 0 20px;align-self:start}
+.phase::before{content:"";position:absolute;left:-7px;bottom:-7px;width:12px;height:12px;background:var(--gold);transform:rotate(45deg);border:1.5px solid var(--cloth)}
+.phase.p2::before,.phase.p4::before{bottom:auto;top:-7px}
+.phase .measure{display:block;font-size:13.5px;color:var(--gold-ink)}
+.phase h3{font-size:clamp(24px,2.1vw,30px);margin:6px 0 10px}
+.phase p{font-size:15.5px;line-height:1.5;color:var(--ink-2);max-width:30em}
+.day{font-size:13.5px;color:var(--gold-ink);white-space:nowrap}
+.day.d0{grid-row:3;grid-column:1/span 12;padding-top:14px}
+.day.d90{grid-row:1;grid-column:70/-1;justify-self:end;align-self:end;padding-bottom:14px}
+.included{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(64px,8vw,100px);border-top:1.5px solid var(--cloth)}
+.included div{padding:24px 24px 0 0}
+.included div+div{padding-left:24px;border-left:1px dashed var(--seam)}
+.included b{display:block;font:400 22px/1.2 var(--f-display);margin-bottom:6px}
+.included p{font-size:15.5px;color:var(--ink-2)}
+.program-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:56px}
+.program-cta .btn-gold{background:var(--cloth);color:var(--chalk)}
+.program-cta .btn-gold:hover{background:#1e4536}
+
+/* about */
+.about{padding:clamp(88px,11vw,150px) 0}
+.about-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,6.5vw,104px);align-items:center}
+.photo{position:relative;max-width:500px}
+.photo .frame{background:var(--paper);padding:12px 12px 14px;transform:rotate(-1.6deg);box-shadow:0 40px 70px -30px rgba(0,0,0,.75)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
+.photo .pin{top:-10px}
+.label{position:absolute;right:-34px;bottom:46px;width:258px;padding:16px 18px;background:var(--lining);color:var(--chalk);border:1px solid rgba(195,154,69,.55);outline:1px dashed rgba(195,154,69,.55);outline-offset:-7px;transform:rotate(2deg);box-shadow:0 18px 30px -14px rgba(0,0,0,.6)}
+.label b{display:block;font:400 19px/1.15 var(--f-display);color:var(--gold);margin-bottom:6px}
+.label span{display:block;font-size:13.5px;line-height:1.45;color:var(--chalk-2)}
+.about h2{font-size:clamp(36px,3.9vw,56px);line-height:1.06}
+.about .photo img{object-position:50% 30%}
+.about .photo .pin{z-index:3}
+.about .story{margin-top:26px;display:grid;gap:18px;font-size:18px;color:#ddd5c4;max-width:36em}
+.about .sig{margin-top:30px;font:400 24px/1.2 var(--f-display);color:var(--chalk)}
+.about .sig span{display:block;margin-top:4px;font:400 14.5px var(--f-body);color:var(--chalk-2)}
+
+/* proof */
+.proof{padding:clamp(88px,11vw,150px) 0}
+.quotes{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,5vw,80px);align-items:start}
+.quote blockquote{margin:0;font:400 clamp(26px,2.6vw,38px)/1.22 var(--f-display);letter-spacing:-.01em;text-wrap:pretty}
+.quote.small blockquote{font-size:clamp(21px,1.8vw,25px);line-height:1.32}
+.quote figcaption{margin-top:20px;font-size:15px;color:var(--ink-2)}
+.quote figcaption b{color:var(--ink);font-weight:600}
+.quote.small{padding-top:12px;border-top:1.5px solid var(--cloth)}
+.quote.big{position:relative;padding-left:clamp(0px,3vw,44px)}
+.quote.big svg{position:absolute;left:-8px;top:-18px;width:44px;height:44px;color:var(--gold-ink)}
+.measures{margin-top:clamp(80px,9vw,120px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(36px,5vw,80px)}
+.measures h2{font-size:clamp(34px,3.4vw,50px);line-height:1.08}
+.measures .side p{margin-top:18px;color:var(--ink-2);font-size:17px}
+/* each finding read off its own tape: label, then the tape filled to the reading */
+.mrows{list-style:none;margin:0;padding:0}
+.mrow{padding:22px 0 18px;border-top:1px solid rgba(22,53,42,.2)}
+.mrow:last-child{border-bottom:1px solid rgba(22,53,42,.2)}
+.mrow p{font-size:17px;margin-bottom:30px}
+.bar{position:relative;display:block;height:16px;border:1px solid rgba(22,53,42,.55);background:linear-gradient(90deg,rgba(22,53,42,.55) 1px,transparent 1px) 0 0/10% 7px repeat-x,linear-gradient(90deg,rgba(22,53,42,.3) 1px,transparent 1px) 0 0/2% 4px repeat-x,rgba(22,53,42,.04)}
+.bar i{position:absolute;inset:0 auto 0 0;width:var(--v);background:var(--cloth)}
+.bar b{position:absolute;bottom:calc(100% + 6px);left:var(--v);transform:translateX(-50%);font:400 15px/1 var(--f-measure);font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.bar b::after{content:"";position:absolute;left:50%;top:calc(100% + 2px);width:1.5px;height:7px;background:var(--ink)}
+.js .bar i{transform-origin:left;transform:scaleX(0);transition:transform 1.2s var(--ease)}
+.js .in .bar i{transform:scaleX(1)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gallup{margin-top:26px;font-size:16.5px;color:var(--ink);max-width:44em}
+.src{margin-top:14px;font-size:13.5px;color:var(--ink-2)}
+
+/* investment */
+.invest{padding:clamp(88px,11vw,150px) 0}
+.invest-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);align-items:center}
+.invest h2{font-size:clamp(36px,3.9vw,56px);line-height:1.06}
+.invest .copy>p{margin-top:22px;font-size:18px;color:#ddd5c4;max-width:34em}
+.employer{margin-top:34px;padding:22px 24px;border:1px dashed rgba(239,232,218,.38);max-width:34em}
+.employer b{display:block;font:400 21px/1.2 var(--f-display);margin-bottom:6px}
+.employer p{font-size:16px;color:var(--chalk-2)}
+.tag-wrap{position:relative;justify-self:center;width:100%;max-width:400px;padding-top:70px}
+.string{position:absolute;left:50%;top:0;width:2px;height:96px;background:var(--chalk-2);transform:rotate(8deg);transform-origin:top}
+.tag{position:relative;padding:58px 36px 34px;text-align:center;transform:rotate(3deg);clip-path:polygon(18% 0,82% 0,100% 12%,100% 100%,0 100%,0 12%);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.tag::before{content:"";position:absolute;left:50%;top:22px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--cloth);box-shadow:inset 0 0 0 3px var(--gold)}
+.tag::after{content:"";position:absolute;inset:10px;border:1px dashed var(--seam);clip-path:polygon(18% 0,82% 0,100% 12%,100% 100%,0 100%,0 12%);pointer-events:none}
+.tag .from{font-size:15px;color:var(--ink-2)}
+.tag .price{font:400 76px/1 var(--f-display);letter-spacing:-.02em;margin:6px 0 4px}
+.tag .price span{display:block;font:500 15px/1.4 var(--f-body);letter-spacing:0;color:var(--ink-2)}
+.tag .plan{font-size:15px;color:var(--ink-2)}
+.tag ul{list-style:none;margin:24px 0 26px;padding:0;text-align:left;font-size:15.5px}
+.tag li{display:flex;gap:10px;padding:8px 0;border-top:1px dashed var(--seam)}
+.tag li svg{flex:none;margin-top:4px;color:var(--gold-ink)}
+.tag .btn{width:100%;justify-content:center;background:var(--cloth);color:var(--chalk)}
+.tag .btn:hover{background:#1e4536}
+
+/* faq */
+.faq{padding:clamp(88px,11vw,140px) 0}
+.faq-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(36px,5vw,80px)}
+.faq h2{font-size:clamp(34px,3.4vw,50px);line-height:1.08}
+.faq .side p{margin-top:18px;color:var(--ink-2);font-size:17px}
+.faq .side a{color:var(--ink);font-weight:600}
+.qa{border-top:1.5px solid var(--cloth)}
+.qa details{border-bottom:1px solid rgba(22,53,42,.2)}
+.qa summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;font:400 clamp(20px,1.7vw,24px)/1.25 var(--f-display)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary svg{flex:none;transition:transform .3s var(--ease);color:var(--gold-ink)}
+.qa details[open] summary svg{transform:rotate(45deg)}
+.qa details p{padding:0 0 24px;font-size:17px;color:var(--ink-2);max-width:42em}
+
+/* close */
+.close{position:relative;padding:clamp(100px,13vw,170px) 0;text-align:center;overflow:hidden}
+.close img.mark{width:84px;height:84px;margin:0 auto 26px}
+.close h2{font-size:clamp(40px,5.4vw,80px);line-height:1.02;max-width:12em;margin:0 auto}
+.close p{margin:24px auto 0;font-size:19px;color:#ddd5c4;max-width:33em}
+.close .acts{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 30px;margin-top:38px}
+.close .small{margin-top:30px;font-size:15px;color:var(--chalk-2)}
+.close .small a{color:var(--chalk)}
+.close .stitch{margin:34px auto 0;width:min(320px,60%)}
+
+/* footer */
+.foot{padding:56px 0 120px;font-size:14.5px;color:var(--chalk-2)}
+.foot-grid{display:grid;grid-template-columns:minmax(0,5fr) repeat(2,minmax(0,2fr));gap:36px}
+.foot p{max-width:30em;margin-top:16px}
+.foot h3{font:600 14.5px var(--f-body);color:var(--chalk);margin-bottom:12px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.foot a{text-decoration:none}.foot a:hover{color:var(--chalk);text-decoration:underline}
+.legal{margin-top:44px;padding-top:22px;border-top:1px solid rgba(239,232,218,.14);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13.5px}
+.social{display:flex;gap:10px;margin-top:18px}
+.social a{display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(239,232,218,.25);border-radius:2px;color:var(--chalk)}
+.social a:hover{border-color:var(--gold);color:var(--gold)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-height:860px) and (min-width:1025px){
+  .hero-grid{padding-top:6px}
+  .hero h1{font-size:clamp(40px,4.3vw,62px)}
+  .stitch{margin:20px 0 18px}
+  .hero-acts{margin-top:24px}.creds{margin-top:20px}
+  .fitting{padding:24px 30px 18px}
+  .fitting h2{font-size:28px}
+  .ticks{margin:10px 0 2px}
+  .fit-q{margin:6px 0 10px;font-size:15px}
+  .opt{min-height:40px;padding:7px 12px;font-size:15.5px}
+  .fit-foot{margin-top:8px}
+}
+@media (max-width:1360px){
+  .ticket{left:-172px;width:138px;bottom:-18px}
+  .ticket p b{font-size:12.5px}
+  .ticket p{font-size:12px}
+}
+@media (max-width:1180px){
+  .ticket{left:-122px;width:124px;bottom:-4px}
+  .ticket p{white-space:normal}
+  .nav{gap:22px}
+}
+@media (max-width:1024px){
+  .nav{display:none}
+  .hero{min-height:auto}
+  .hero-grid{grid-template-columns:1fr;gap:56px;padding-top:40px;padding-bottom:150px}
+  .fit-grid{grid-template-columns:1fr}
+  .hero-photo{justify-self:start;width:100%;max-width:460px}
+  .hero-photo img{height:auto;width:100%}
+  .hero-photo .label{left:-14px}
+  .fit-wrap{justify-self:start;max-width:560px;display:flex;flex-direction:column}
+  .ticket{order:-1;position:relative;left:auto;bottom:auto;align-self:flex-end;width:132px;margin:0 8px -18px 0;transform:rotate(4deg)}
+  .who-grid,.about-grid,.invest-grid,.quotes,.measures,.faq-grid{grid-template-columns:1fr}
+  .who-head{position:static}
+  .photo{max-width:440px}
+  .label{right:-10px}
+  .included{grid-template-columns:1fr 1fr}
+  .included div:nth-child(3){padding-left:0;border-left:0}
+  .tag-wrap{justify-self:start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-grid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:760px){
+  body{font-size:16.5px}
+  .head-in{min-height:68px}
+  .brand img{width:38px;height:38px}.brand b{font-size:22px}
+  .head .btn .long{display:none}
+  .hero{padding-top:68px}
+  .hero-grid{padding-top:28px;gap:40px;padding-bottom:132px}
+  .hero-acts .btn{width:100%;justify-content:center}
+  .fitting{padding:28px 22px 22px;transform:none}
+  .chalk-mk{display:none}
+  .quote.big{padding-left:0;padding-top:40px}
+  .quote.big svg{left:-4px;top:0;width:34px;height:34px}
+  /* phones: the portrait follows the headline so she is in the first screen */
+  .hero-grid{gap:0}
+  .hero-grid>div:first-child{display:contents}
+  .hero h1{order:1}
+  .hero-photo{order:2;margin:26px 0 6px}
+  .hero .stitch{order:3}.lede{order:4}.hero-acts{order:5}.creds{order:6}
+  .hero-photo .frame{transform:rotate(1deg)}
+  .hero-photo .label{position:relative;left:auto;bottom:auto;margin:-38px 0 0 auto;width:min(262px,82%)}
+  .lines li{font-size:19px}
+  .fitting h2{font-size:28px}
+  .ticket{width:124px}
+  .tape-in>span{font-size:12px;padding-left:5px}
+  .tape-in .wk,.tape-in .d90{display:none}
+  .fitme{gap:8px 16px;padding:24px 0}
+  .fitme:hover,.fitme:focus-visible{padding-left:0}
+  .runway{display:block}
+  .rule,.day{display:none}
+  .phases{display:grid;grid-template-columns:1fr;position:relative;padding-left:22px}
+  .phases::before{content:"";position:absolute;left:4px;top:0;bottom:0;border-left:3px dashed var(--gold-ink)}
+  .phase,.phase.p1,.phase.p2,.phase.p3,.phase.p4{grid-column:auto;grid-row:auto;border-left:0;padding:0 0 30px 18px}
+  .phase::before,.phase.p2::before,.phase.p4::before{left:-24px;top:4px;bottom:auto}
+  .included{grid-template-columns:1fr}
+  .included div,.included div+div{padding:20px 0 0;border-left:0}
+  .label{position:relative;right:auto;bottom:auto;margin:-36px 0 0 auto;width:min(258px,80%)}
+  .tag .price{font-size:64px}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .hero .stitch{animation:none;clip-path:none}
+  .js .rule-stitch{clip-path:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .js .bar i{transform:none;transition:none}
+  .chalk-x,.fitme,.fitme .go,.opt svg{transition:none}
+  .js .fit-panel.enter{animation:none}
+  .btn,.btn svg{transition:none}
+}
+
+/* preview dock + audit (designer tooling, not part of the redesign) */
+.pk-dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 18px;background:#121212;color:#f3f3f3;border-radius:999px;box-shadow:0 12px 40px -10px rgba(0,0,0,.45);font:500 14px/1.2 var(--f-body),sans-serif;max-width:calc(100vw - 24px)}
+.pk-dock .pk-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:8px}
+.pk-dock .pk-t a{color:#fff}
+.pk-dock .pk-t span{color:#a6a6a6}
+.pk-b{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 15px;border-radius:999px;border:0;font:600 14px/1 var(--f-body),sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.pk-b.light{background:#fff;color:#111}.pk-b.dim{background:#2a2a2a;color:#eee}
+.pk-b:hover{filter:brightness(1.08)}
+.pk-score{display:inline-grid;place-items:center;min-width:26px;height:22px;padding:0 6px;border-radius:999px;font-size:12px;background:#111;color:#fff}
+.pk-scrim{position:fixed;inset:0;background:rgba(10,10,10,.42);z-index:94;opacity:0;pointer-events:none;transition:opacity .25s}
+.pk-scrim.on{opacity:1;pointer-events:auto}
+.pk-audit{position:fixed;top:0;right:0;bottom:0;width:min(520px,100vw);z-index:95;background:#fff;color:#161616;transform:translateX(100%);visibility:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility 0s .35s;display:flex;flex-direction:column;font:400 15px/1.55 var(--f-body),sans-serif}
+.pk-audit.on{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:-20px 0 60px -20px rgba(0,0,0,.35)}
+.pk-audit h2,.pk-audit h3,.pk-audit h4{font-family:var(--f-body),sans-serif;letter-spacing:-.01em;line-height:1.25}
+.pk-audit ::selection{background:#c39a45;color:#111}
+.a-head{display:flex;justify-content:space-between;gap:16px;padding:24px 24px 18px;border-bottom:1px solid #ececec}
+.a-head h2{font-size:20px;font-weight:650;margin:0 0 4px}.a-head p{margin:0;color:#666;font-size:14px}
+.a-x{flex:none;width:40px;height:40px;border-radius:999px;border:1px solid #e3e3e3;background:#fff;display:grid;place-items:center;cursor:pointer;color:#222}
+.a-body{overflow-y:auto;padding:22px 24px 40px;overscroll-behavior:contain}
+.a-score{display:flex;align-items:center;gap:18px;padding:18px;border-radius:14px;background:#f6f6f4;margin-bottom:22px}
+.a-num{font:700 40px/1 var(--f-body),sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.a-num small{font-size:16px;color:#888;font-weight:500}
+.a-score p{margin:0;font-size:14px;color:#555}.a-score b{display:block;color:#161616;font-size:16px;margin-bottom:2px}
+.a-shots{display:grid;grid-template-columns:2.6fr 1fr;gap:10px;margin:0 0 8px}
+.a-shots a{display:block;border-radius:10px;overflow:hidden;border:1px solid #e6e6e6;background:#f3f3f3}
+.a-shots img{width:100%;height:150px;object-fit:cover;object-position:top}
+.a-cap{font-size:12.5px;color:#777;margin:0 0 24px}
+.a-group{margin-bottom:20px}
+.a-group h3{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:650;margin:0 0 10px;color:#333}
+.a-count{color:#999;font-weight:500}
+.sev{width:9px;height:9px;border-radius:50%}.sev.major{background:#e8910c}.sev.minor{background:#9aa0a6}
+.finding{padding:14px 16px;border:1px solid #ececec;border-radius:12px;margin-bottom:10px}
+.finding h4{margin:0 0 6px;font-size:15.5px;font-weight:650}
+.finding p{margin:0 0 8px;color:#555;font-size:14.5px}
+.finding .fix{margin:0;padding:10px 12px;background:#f3f8f4;border-radius:8px;color:#24452c;font-size:14px}
+.finding .fix b{display:block;font-size:12px;color:#2f6b3c;margin-bottom:2px}
+.a-foot{margin-top:26px;padding:20px;border-radius:14px;background:#121212;color:#eee}
+.a-foot p{margin:0 0 14px;font-size:14.5px}
+.a-foot b{color:#fff}
+@media (max-width:600px){
+  .pk-dock{left:auto;right:12px;bottom:12px;transform:none;padding:5px}
+  .pk-dock .pk-t,.pk-hide-m{display:none}
+  .a-shots img{height:110px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head" id="head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="Eminent Coaching, home">
+      <img src="/preview/eminent-coaching/emblem.png" alt="" width="44" height="44">
+      <span><b>Eminent</b><small>COACHING</small></span>
+    </a>
+    <nav aria-label="Main"><ul class="nav">
+      <li><a href="#who">Who it's for</a></li>
+      <li><a href="#program">The 90 days</a></li>
+      <li><a href="#about">About Chandler</a></li>
+      <li><a href="#investment">Investment</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul></nav>
+    <a class="btn btn-gold" href="https://eminent-coaching.com/call" target="_blank" rel="noopener"><span>Book a <span class="long">free </span>call</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero twill" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="hero-title"><span>Leave work at work.</span><span>Lead with confidence.</span><span>Be present at home.</span></h1>
+      <svg class="stitch" viewBox="0 0 460 10" preserveAspectRatio="none" aria-hidden="true"><line x1="2" y1="5" x2="458" y2="5"/></svg>
+      <p class="lede">90 days of one-on-one coaching for senior managers and directors who carry the office home. Set boundaries, handle the hard conversations, and walk in the door present.</p>
+      <div class="hero-acts">
+        <a class="btn btn-gold" href="https://eminent-coaching.com/call" target="_blank" rel="noopener">Book your free 20-minute call <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link" href="#fitting" id="startFit">Start your fitting</a>
+      </div>
+      <p class="creds"><span>ICF ACC credentialed coach</span><span>Trained at Rice University (CoachRICE)</span><span>1:1 on Zoom from Houston</span></p>
+    </div>
+
+    <figure class="hero-photo">
+      <svg class="chalk-mk tl" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 31.5C3.4 21 3.1 11.5 3.6 3.4 13 3 22.4 3.3 31 3.1M9 9.2l7.6 7.4M16.4 9l-7.3 7.8"/></svg>
+      <span class="pin" aria-hidden="true"></span>
+      <div class="frame"><img src="/preview/eminent-coaching/chandler-1046.jpg" alt="Chandler Getzinger, executive and leadership coach" width="1046" height="1306" fetchpriority="high"></div>
+      <figcaption class="label"><b>Chandler Getzinger</b><span>Executive &amp; leadership coach · Founder, Eminent Coaching</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="tape" role="img" aria-label="The 90-day program: Clarity in weeks 1 to 2, Mindset and confidence in weeks 3 to 5, Strategy in weeks 6 to 8, Action and accountability in weeks 9 to 12.">
+    <div class="tape-in measure" aria-hidden="true">
+      <span style="left:0"><b>Clarity</b> <span class="wk">wk 1–2</span></span>
+      <span style="left:15.56%"><b>Mindset</b> <span class="wk">wk 3–5</span></span>
+      <span style="left:38.89%"><b>Strategy</b> <span class="wk">wk 6–8</span></span>
+      <span style="left:62.22%"><b>Action</b> <span class="wk">wk 9–12</span></span>
+      <span class="d90" style="left:100%"><b>Day 90</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="fit-sec lining" id="who" aria-labelledby="who-title">
+  <div class="wrap fit-grid">
+    <div class="fit-intro reveal">
+      <h2 id="who-title">You're good at what you do. It isn't a lack of talent.</h2>
+      <p>You've just never had a plan, or someone in your corner. In 90 days, we'll change that. Does any of this sound like you?</p>
+      <ul class="lines">
+        <li>Emails at dinner, your mind still at the office, and nothing left when you walk in the door.</li>
+        <li>You say yes when you mean no, and replay hard conversations at 2 a.m.</li>
+        <li>Great at the job, now leading a team with no playbook, maybe even your former peers.</li>
+      </ul>
+      <p class="nudge">Take the fitting: four questions, about 30 seconds, and you'll see what your 90 days would focus on.</p>
+    </div>
+    <div class="fit-wrap" id="fitting">
+      <div class="fitting paper" role="region" aria-labelledby="fit-title">
+        <span class="pin" aria-hidden="true"></span>
+        <svg class="notch l" viewBox="0 0 14 12" aria-hidden="true"><path d="M0 0 14 6 0 12z" fill="currentColor"/></svg>
+        <svg class="notch r" viewBox="0 0 14 12" aria-hidden="true"><path d="M0 0 14 6 0 12z" fill="currentColor"/></svg>
+        <div class="fit-top"><h2 id="fit-title">Your fitting</h2><span class="fit-step measure" id="fitStep">Measurement 1 of 4</span></div>
+        <div class="ticks" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <div id="fitBody" aria-live="polite">
+          <div class="fit-panel">
+            <p class="fit-q"><strong>What brings you here today?</strong>Four quick questions, about 30 seconds. See what your 90 days would focus on.</p>
+            <ul class="opts">
+              <li><button class="opt" type="button" data-q="0" data-v="home">Leaving work at work, being present at home<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>
+              <li><button class="opt" type="button" data-q="0" data-v="no">Saying no, setting boundaries, handling conflict<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>
+              <li><button class="opt" type="button" data-q="0" data-v="role">Stepping into a new leadership role<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>
+              <li><button class="opt" type="button" data-q="0" data-v="goal">Reaching a goal, with accountability<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>
+              <li><button class="opt" type="button" data-q="0" data-v="pip">Working through a performance plan (PIP)<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>
+              <li><button class="opt" type="button" data-q="0" data-v="change">Unhappy at work, exploring what's next<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>
+              <li><button class="opt" type="button" data-q="0" data-v="unsure">Something else, or not sure yet<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>
+            </ul>
+          </div>
+        </div>
+        <div class="fit-foot"><button type="button" id="fitBack" hidden>Back</button><span id="fitDirect">Rather talk it through? <a href="https://eminent-coaching.com/call" target="_blank" rel="noopener">Book directly</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="program pattern-paper" id="program" aria-labelledby="program-title">
+  <div class="wrap">
+    <h2 id="program-title" class="reveal">The Eminent Advancement Program: ninety days, cut to fit.</h2>
+    <p class="intro reveal">Six one-on-one Zoom sessions, short weekly lessons, worksheets and real accountability, measured out in four phases. You leave with a plan to stay steady after the program, not just a good quarter.</p>
+    <div class="runway" id="runway">
+      <div class="rule" aria-hidden="true"><svg class="rule-stitch" viewBox="0 0 1000 4" preserveAspectRatio="none"><line x1="2" y1="2" x2="998" y2="2"/></svg></div>
+      <ol class="phases">
+        <li class="phase p1 reveal"><span class="measure">Weeks 1–2</span><h3>Clarity</h3><p>Name your values and priorities with a personality assessment and values sort. Define what leading well looks like at work and at home.</p></li>
+        <li class="phase p2 reveal"><span class="measure">Weeks 3–5</span><h3>Mindset &amp; confidence</h3><p>Uncover the beliefs behind people-pleasing and guilt, and build the self-trust to speak up and say no.</p></li>
+        <li class="phase p3 reveal"><span class="measure">Weeks 6–8</span><h3>Strategy</h3><p>Design your work–home leadership plan: the boundaries, routines and key conversations that fit your life.</p></li>
+        <li class="phase p4 reveal"><span class="measure">Weeks 9–12</span><h3>Action &amp; accountability</h3><p>Have the hard conversations, hold your boundaries, and leave with a plan to stay steady after the program.</p></li>
+      </ol>
+      <span class="day d0 measure" aria-hidden="true">Day 0</span>
+      <span class="day d90 measure" aria-hidden="true">Day 90</span>
+    </div>
+    <div class="included">
+      <div class="reveal"><b>Six 1:1 sessions</b><p>Private coaching on Zoom, scheduled around your calendar.</p></div>
+      <div class="reveal"><b>Short weekly lessons</b><p>Bite-sized, so the work fits a full week, not on top of it.</p></div>
+      <div class="reveal"><b>Worksheets &amp; assessments</b><p>A personality assessment and values sort to ground every decision.</p></div>
+      <div class="reveal"><b>Real accountability</b><p>Someone in your corner between sessions, keeping you on track.</p></div>
+    </div>
+    <div class="program-cta">
+      <a class="btn btn-gold" href="#fitting">Start your fitting <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+      <a class="link" href="https://eminent-coaching.com/call" target="_blank" rel="noopener">Or book your free call</a>
+    </div>
+  </div>
+</section>
+
+<section class="about twill" id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div class="photo reveal">
+      <span class="pin" aria-hidden="true"></span>
+      <div class="frame"><img src="/preview/eminent-coaching/chandler-garden.jpg" alt="Chandler Getzinger laughing in a flowering garden" width="864" height="1080" loading="lazy"></div>
+      <div class="label"><b>Eminent Coaching</b><span>ICF ACC credentialed · CoachRICE, Rice University · 100+ client coaching hours</span></div>
+    </div>
+    <div class="reveal">
+      <h2 id="about-title">Hi, I'm Chandler. I've seen what work carried home costs.</h2>
+      <div class="story">
+        <p>After building my moving company, Next Chapter Movers, I was asked to coach small business owners. To do it right, I enrolled in the CoachRICE program at Rice University, and experiencing coaching firsthand changed the trajectory of my life.</p>
+        <p>I've also watched someone I love carry work home as a manager: the late calls, the stress at dinner, the weight he couldn't set down. That's why helping leaders leave work at work matters so much to me.</p>
+        <p>Today I'm a wife, a mom, a Psychology student at UHD, and an ICF ACC credentialed coach. Life is too short to let fear decide how you live it. I'm here to help you take your next step.</p>
+      </div>
+      <p class="sig">Chandler Getzinger<span>Founder, Eminent Coaching · Houston, Texas</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="proof paper" aria-labelledby="proof-title">
+  <div class="wrap">
+    <h2 id="proof-title" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">What clients and research say</h2>
+    <div class="quotes">
+      <figure class="quote big reveal">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 7H6.5A2.5 2.5 0 0 0 4 9.5V13h4v4h2zm10 0h-3.5A2.5 2.5 0 0 0 14 9.5V13h4v4h2z" opacity=".9"/></svg>
+        <blockquote>Her nonjudgmental approach created a safe space where I could open up honestly about the challenges I was facing in both my job and personal life.</blockquote>
+        <figcaption><b>Lizett Araiza</b> · Google review, career coaching</figcaption>
+      </figure>
+      <figure class="quote small reveal">
+        <blockquote>Working with Chandler really helped me identify how my values lined up with decisions I wanted to make in my personal and professional life. Her calming presence made me feel like I could move forward when I was stuck.</blockquote>
+        <figcaption><b>Kathrin Eliot</b> · Coaching client</figcaption>
+      </figure>
+    </div>
+
+    <div class="measures">
+      <div class="side reveal">
+        <h2>Does coaching actually work?</h2>
+        <p>The research says yes. Here's what coaching delivers at work, measured.</p>
+      </div>
+      <div class="reveal" id="mrows">
+        <ul class="mrows">
+          <li class="mrow"><p>Coaching clients who improved their job performance: <span class="sr">70%</span></p><span class="bar" aria-hidden="true" style="--v:70%"><i></i><b>70%</b></span></li>
+          <li class="mrow"><p>Improved their time management: <span class="sr">57%</span></p><span class="bar" aria-hidden="true" style="--v:57%"><i></i><b>57%</b></span></li>
+          <li class="mrow"><p>Improved their team's effectiveness: <span class="sr">51%</span></p><span class="bar" aria-hidden="true" style="--v:51%"><i></i><b>51%</b></span></li>
+          <li class="mrow"><p>Companies that made back their coaching investment: <span class="sr">86%</span></p><span class="bar" aria-hidden="true" style="--v:86%"><i></i><b>86%</b></span></li>
+        </ul>
+        <p class="gallup">Why it matters beyond you: Gallup finds managers account for 70% of the difference in how engaged their teams are. When you grow as a leader, your whole team feels it.</p>
+        <p class="src">Sources: ICF Global Coaching Client Study; Gallup, State of the American Manager.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="invest lining" id="investment" aria-labelledby="invest-title">
+  <div class="wrap invest-grid">
+    <div class="copy reveal">
+      <h2 id="invest-title">An investment in the leader you're becoming, and the evenings you get back.</h2>
+      <p>One program, one price range, no surprises. We'll walk through the right package for you on your free call, with no obligation and no pressure to sign up.</p>
+      <div class="employer">
+        <b>Ask your employer first.</b>
+        <p>Many companies have a professional development or coaching budget, and most employees never think to ask. It may cover some or all of your program. I can provide an invoice or receipt for reimbursement.</p>
+      </div>
+    </div>
+    <div class="tag-wrap reveal">
+      <span class="string" aria-hidden="true"></span>
+      <div class="tag paper">
+        <p class="from">The Eminent Advancement Program</p>
+        <p class="price"><span>from</span>$3,500</p>
+        <p class="plan">Payment plans available</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>90 days of 1:1 coaching</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Six private sessions on Zoom</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Weekly lessons, worksheets, assessments</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Accountability between sessions</li>
+        </ul>
+        <a class="btn" href="https://eminent-coaching.com/call" target="_blank" rel="noopener">Book your free 20-minute call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq paper" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="side reveal">
+      <h2 id="faq-title">Questions leaders ask first</h2>
+      <p>Something else on your mind? <a href="mailto:chandler@eminentcoaching.net">Email Chandler a question</a>.</p>
+    </div>
+    <div class="qa reveal">
+      <details open><summary>What happens on the free call, and do I have to commit?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>It's a focused 20-minute conversation about where you feel most stretched and what you'd like to change. Not sure what you need help with yet? That's what the call is for. We'll find your focus together, with no obligation and no pressure to sign up.</p></details>
+      <details><summary>How much does it cost?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Coaching packages start at $3,500, and payment plans are available. We'll go over your options on your free call.</p></details>
+      <details><summary>Can my employer pay for this?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Often, yes. Many companies offer professional development or coaching budgets. Check with your manager or HR before our call. I can provide an invoice or receipt for reimbursement.</p></details>
+      <details><summary>Where do sessions happen?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>All sessions are one-on-one on Zoom. I'm based in Houston, Texas, and work with leaders wherever they are.</p></details>
+      <details><summary>Is coaching the same as therapy?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. Coaching is not therapy. Our work is focused on your goals, your boundaries and how you lead, at work and at home.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close twill" aria-labelledby="close-title">
+  <div class="wrap">
+    <img class="mark" src="/preview/eminent-coaching/emblem.png" alt="" width="84" height="84" loading="lazy">
+    <h2 id="close-title">Take the first step. Your evenings are waiting.</h2>
+    <p>Answer four quick questions, then pick a time for your free 20-minute call.</p>
+    <div class="acts">
+      <a class="btn btn-gold" href="https://eminent-coaching.com/call" target="_blank" rel="noopener">Book your free call <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="link" href="mailto:chandler@eminentcoaching.net"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m4 7 8 6 8-6"/></svg>chandler@eminentcoaching.net</a>
+    </div>
+    <p class="small">Not ready for a call? <a href="https://www.eminent-coaching.com/free-playbooks" target="_blank" rel="noopener">Get a free leadership playbook</a>, no strings attached.</p>
+    <svg class="stitch" viewBox="0 0 320 10" preserveAspectRatio="none" aria-hidden="true"><line x1="2" y1="5" x2="318" y2="5"/></svg>
+  </div>
+</section>
+</main>
+
+<footer class="foot lining">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Eminent Coaching, back to top"><img src="/preview/eminent-coaching/emblem.png" alt="" width="44" height="44" loading="lazy"><span><b>Eminent</b><small>COACHING</small></span></a>
+        <p>Leadership coaching for managers who want to lead with confidence at work and be fully present at home.</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/thechandlergetzinger" target="_blank" rel="noopener" aria-label="Chandler on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="https://www.instagram.com/coachchandlergetzinger/" target="_blank" rel="noopener" aria-label="Chandler on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.5 6.5h.01"/></svg></a>
+        </div>
+      </div>
+      <div><h3>Explore</h3><ul><li><a href="#who">Who it's for</a></li><li><a href="#program">The 90 days</a></li><li><a href="#about">About Chandler</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h3>Connect</h3><ul><li>Houston, Texas</li><li>1:1 sessions on Zoom</li><li><a href="mailto:chandler@eminentcoaching.net">Email Chandler</a></li><li><a href="https://eminent-coaching.com/call" target="_blank" rel="noopener">Book a free call</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2024–2026 Eminent Coaching</span><span>ICF ACC Credentialed Coach</span><span>Coaching is not therapy</span><a href="https://www.eminent-coaching.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></div>
+  </div>
+</footer>
+
+<!-- Designer preview dock -->
+<div class="pk-dock" role="complementary" aria-label="Redesign preview">
+  <span class="pk-t"><b>Redesign preview</b><span> for Eminent Coaching · by <a href="https://miskathossain.net" target="_blank" rel="noopener">Miskat Hossain</a></span></span>
+  <a class="pk-b dim pk-hide-m" href="https://www.eminent-coaching.com/" target="_blank" rel="noopener">Current site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  <button class="pk-b light" type="button" id="pkOpen" aria-controls="pkAudit" aria-expanded="false">Site audit <span class="pk-score">69</span></button>
+</div>
+<div class="pk-scrim" id="pkScrim"></div>
+<aside class="pk-audit" id="pkAudit" role="dialog" aria-modal="true" aria-labelledby="pkTitle" aria-hidden="true">
+  <div class="a-head">
+    <div><h2 id="pkTitle">Site audit: eminent-coaching.com</h2><p>What's holding the current site back, and what this redesign changes.</p></div>
+    <button class="a-x" type="button" id="pkClose" aria-label="Close site audit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="a-body">
+    <div class="a-score"><div class="a-num">69<small>/100</small></div><p><b>Room to grow</b>0 critical, 3 major and 1 minor issues found on the home page.</p></div>
+    <div class="a-shots">
+      <a href="/preview/eminent-coaching/before-desktop.jpg" target="_blank" rel="noopener"><img src="/preview/eminent-coaching/before-desktop.jpg" alt="Current home page on desktop" loading="lazy"></a>
+      <a href="/preview/eminent-coaching/before-mobile.jpg" target="_blank" rel="noopener"><img src="/preview/eminent-coaching/before-mobile.jpg" alt="Current home page on mobile" loading="lazy"></a>
+    </div>
+    <p class="a-cap">Your current home page as visitors see it on a laptop and on a phone (Nov 30, 2026).</p>
+    <div class="a-group"><h3><span class="sev major" aria-hidden="true"></span>Major <span class="a-count">3</span></h3>
+      <div class="finding"><h4>Hard to contact</h4><p>No phone link, email link or contact form was found on the home page.</p><p class="fix"><b>In this redesign</b>Your email sits beside the booking button in the closing section, in the FAQ and in the footer.</p></div>
+      <div class="finding"><h4>Low-contrast text</h4><p>Paragraph text has a contrast ratio of 1.17:1, below the 4.5:1 accessibility minimum, so it washes out on phones in daylight.</p><p class="fix"><b>In this redesign</b>All text meets WCAG AA contrast.</p></div>
+      <div class="finding"><h4>Main content takes 4.0s to appear</h4><p>Google's &quot;good&quot; threshold is 2.5s (Largest Contentful Paint). Slow first paint costs visitors and search rankings.</p><p class="fix"><b>In this redesign</b>A lightweight static page with sized, compressed images. Main content paints in well under 2.5s.</p></div>
+    </div>
+    <div class="a-group"><h3><span class="sev minor" aria-hidden="true"></span>Minor <span class="a-count">1</span></h3>
+      <div class="finding"><h4>2 competing main headlines</h4><p>The page has 2 H1 tags (&quot;FOR SENIOR MANAGERS &amp; DIRECTORS READY FOR THE NEXT STEP&quot;, &quot;Leave Work at Work. Lead With Confidence. Be Present at Home.&quot;), which weakens the main message for both visitors and search engines.</p><p class="fix"><b>In this redesign</b>A single H1 with supporting sub-headings.</p></div>
+    </div>
+    <div class="a-foot"><p><b>Your full home page, redesigned</b> from your own words, photo, logo and colours. Your booking quiz now starts right on the page, your pricing and employer-reimbursement story are up front, and every claim comes from your current site.</p><a class="pk-b light" href="https://miskathossain.net" target="_blank" rel="noopener">Work with Miskat <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;root.classList.add('js');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* header */
+  var head=d.getElementById('head');
+  function onScroll(){head.classList.toggle('solid',scrollY>24);sew()}
+  addEventListener('scroll',onScroll,{passive:true});
+
+  /* reveals */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  } else d.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
+
+  /* the 90-day stitch sews itself as the program scrolls through */
+  var runway=d.getElementById('runway'),stitch=runway.querySelector('.rule-stitch');
+  function sew(){
+    if(reduce)return;
+    var r=runway.getBoundingClientRect(),vh=innerHeight;
+    var p=Math.min(1,Math.max(0,(vh*0.92-r.top)/(vh*0.6)));
+    stitch.style.setProperty('--p',p.toFixed(3));
+  }
+  sew();
+
+  /* the fitting */
+  var Q=[
+    {k:'focus',t:'What brings you here today?',h:'Four quick questions, about 30 seconds. See what your 90 days would focus on.'},
+    {k:'role',t:'Where are you in your career?',h:'So the plan fits the team you lead.',o:[['mgr','Manager or team lead'],['senior','Senior manager'],['dir','Director or head of department'],['exec','Executive or business owner']]},
+    {k:'home',t:'How often does work follow you home?',h:'Calls, email, or just the replay in your head.',o:[['most','Most evenings'],['few','A few nights a week'],['wknd','Mostly weekends'],['rare','Rarely. Something else is the issue']]},
+    {k:'when',t:'When would you like to start?',h:'No commitment. It helps us plan the call.',o:[['now','As soon as possible'],['soon','In the next month or two'],['explore','Just exploring for now']]}
+  ];
+  var CUT={
+    home:{t:'Leaving work at work',p:['Name what matters, and where the line slips.','Unhook from the guilt behind email at dinner.','Design a shutdown routine your team respects.','Hold the line, and walk in the door present.']},
+    no:{t:'Saying no, holding boundaries',p:['Decide what your yes should protect.','Uncover the beliefs behind the 2 a.m. replays.','Script the hard conversations you’ve put off.','Have them, with support between sessions.']},
+    role:{t:'Leading in a new role',p:['Define what leading well looks like here.','Build the self-trust to lead, even former peers.','Plan first conversations and team rhythms.','Lead them, with a plan to stay steady.']},
+    goal:{t:'A goal, with accountability',p:['Name the goal and why it matters to you now.','Clear the beliefs that have stalled it before.','Break it into a plan you can actually live.','Weekly accountability until it’s done.']},
+    pip:{t:'Turning a PIP around',p:['Get clear on what success looks like.','Steady the confidence a PIP shakes.','Build a structured turnaround plan.','Execute it with support and accountability.']},
+    change:{t:'Finding what’s next',p:['Name your values and what isn’t working.','Quiet the fear of starting over.','Map a path that fits who you are.','Take the first real steps toward it.']},
+    unsure:{t:'Finding your focus',p:['Get clear on where you feel most stretched.','Find the beliefs holding you back.','Build a plan around what matters most.','Act on it, with someone in your corner.']}
+  };
+  var PH=[['Wk 1–2','Clarity'],['Wk 3–5','Mindset'],['Wk 6–8','Strategy'],['Wk 9–12','Action']];
+  var LBL={mgr:'a manager',senior:'a senior manager',dir:'a director',exec:'an executive'};
+  var ARROW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  var ans={},step=0;
+  function markTape(){}
+  var body=d.getElementById('fitBody'),stepEl=d.getElementById('fitStep'),back=d.getElementById('fitBack'),ticks=d.querySelectorAll('.ticks i');
+  var q0=body.innerHTML;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function render(focusFirst){
+    ticks.forEach(function(t,i){t.classList.toggle('on',i<=Math.min(step,3))});
+    back.hidden=step===0;d.getElementById('fitDirect').hidden=step===4;
+    var html;
+    if(step===0){html=q0}
+    else if(step<4){
+      var q=Q[step];stepEl.textContent='Measurement '+(step+1)+' of 4';
+      html='<div class="fit-panel enter"><p class="fit-q"><strong>'+esc(q.t)+'</strong>'+esc(q.h)+'</p><ul class="opts">'+
+        q.o.map(function(o){return '<li><button class="opt" type="button" data-q="'+step+'" data-v="'+o[0]+'" aria-pressed="'+(ans[q.k]===o[0])+'">'+esc(o[1])+ARROW+'</button></li>'}).join('')+'</ul></div>';
+    } else {
+      var c=CUT[ans.focus]||CUT.unsure;stepEl.textContent='Your cut';
+      html='<div class="fit-panel enter cut"><h3>'+esc(c.t)+'</h3><svg class="chalkline" viewBox="0 0 170 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5.2C30 3.6 58 6.4 86 4.6S142 3.2 168 4.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><p class="for">A first sketch of your 90 days'+(LBL[ans.role]?' as '+LBL[ans.role]:'')+'. We tailor it together on the call.</p><ol>'+
+        c.p.map(function(p,i){return '<li><span class="measure">'+PH[i][0]+'</span><span><b>'+PH[i][1]+'</b>'+esc(p)+'</span></li>'}).join('')+
+        '</ol><a class="btn btn-gold" href="https://eminent-coaching.com/call" target="_blank" rel="noopener">Book your free 20-minute call</a><p class="note">Free, 20 minutes, no obligation. '+(ans.when==='explore'?'Exploring is a fine reason to talk.':'We’ll find a time that works.')+'</p></div>';
+    }
+    if(step===0)stepEl.textContent='Measurement 1 of 4';
+    body.innerHTML=html;
+    markTape();
+    if(step===0&&ans.focus){var sel=body.querySelector('[data-v="'+ans.focus+'"]');if(sel)sel.setAttribute('aria-pressed','true')}
+    if(focusFirst){var f=body.querySelector('.opt,.btn');if(f)f.focus({preventScroll:true})}
+  }
+  body.addEventListener('click',function(e){
+    var b=e.target.closest('.opt');if(!b)return;
+    var qi=+b.dataset.q;ans[Q[qi].k]=b.dataset.v;
+    b.setAttribute('aria-pressed','true');
+    setTimeout(function(){step=qi+1;render(true)},reduce?0:160);
+  });
+  back.addEventListener('click',function(){step=Math.max(0,step-1);render(true)});
+  markTape();
+  d.getElementById('startFit').addEventListener('click',function(e){
+    e.preventDefault();
+    d.getElementById('fitting').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+    setTimeout(function(){var f=body.querySelector('.opt,.btn');if(f)f.focus({preventScroll:true})},reduce?0:450);
+  });
+  d.querySelectorAll('[data-fit]').forEach(function(b){b.addEventListener('click',function(){
+    ans={focus:b.dataset.fit};step=1;render(false);
+    d.getElementById('fitting').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+    setTimeout(function(){var f=body.querySelector('.opt');if(f)f.focus({preventScroll:true})},reduce?0:600);
+  })});
+
+  /* audit drawer */
+  var panel=d.getElementById('pkAudit'),scrim=d.getElementById('pkScrim'),openB=d.getElementById('pkOpen'),closeB=d.getElementById('pkClose');
+  function set(on){panel.classList.toggle('on',on);scrim.classList.toggle('on',on);panel.setAttribute('aria-hidden',!on);openB.setAttribute('aria-expanded',on);
+    if(on){closeB.focus()}else{openB.focus()}}
+  openB.addEventListener('click',function(){set(true)});closeB.addEventListener('click',function(){set(false)});scrim.addEventListener('click',function(){set(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('on'))set(false)});
+  if(/[?&]audit\b/.test(location.search))setTimeout(function(){set(true)},400);
+})();
+</script>
+</body>
+</html>
