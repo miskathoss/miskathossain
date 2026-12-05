@@ -1,0 +1,133 @@
+/* ============================================================================
+ * Natural Talent — Three-Layer Design Token System
+ * Layer 1: Primitive Tokens (Authentic Brand DNA: Deep Royal Navy, Sky Blue,
+ *          Royal Indigo, Emerald Accent & Architectural Surfaces)
+ * Layer 2: Semantic Tokens (Purpose-based high-contrast aliases, WCAG AA/AAA)
+ * Layer 3: Component Tokens (Buttons, Cards, Inputs, Focus Rings, Selection)
+ * ========================================================================== */
+
+.nt-theme {
+  --font-nt-display: "Montserrat", var(--font-inter), "Segoe UI", system-ui, sans-serif;
+  --font-nt-body: var(--font-inter), "Segoe UI", system-ui, sans-serif;
+
+  /* ── Layer 1: Primitive Tokens ─────────────────────────────────────────── */
+  --nt-navy-950: #00092e;
+  --nt-navy-900: #000e46; /* Official Natural Talent Primary */
+  --nt-navy-800: #0b1f66;
+  --nt-navy-700: #163288;
+
+  --nt-sky-500: #8ad4f9;  /* Official Natural Talent Sky Blue */
+  --nt-sky-300: #98d1f4;
+  --nt-sky-200: #c5e8fc;
+  --nt-sky-100: #ebf7ff;
+
+  --nt-indigo-700: #3d28a6;
+  --nt-indigo-600: #4c34be; /* Accessible contrast variant of brand violet */
+  --nt-indigo-100: #eef0ff;
+
+  --nt-emerald-700: #046c4e;
+  --nt-emerald-600: #057a55; /* Paired with Jill Maidment's signature emerald */
+  --nt-emerald-100: #e6f6f0;
+
+  --nt-slate-950: #0b132b;
+  --nt-slate-800: #1e293b;
+  --nt-slate-600: #475569;
+  --nt-slate-500: #64748b;
+  --nt-slate-200: #e2e8f0;
+  --nt-slate-100: #f1f5f9;
+
+  --nt-white: #ffffff;
+  --nt-canvas: #fafbfd;
+
+  /* ── Layer 2: Semantic Tokens ──────────────────────────────────────────── */
+  --nt-bg-canvas: var(--nt-canvas);
+  --nt-bg-surface: var(--nt-white);
+  --nt-bg-navy: var(--nt-navy-900);
+  --nt-bg-navy-deep: var(--nt-navy-950);
+  --nt-bg-sky-tint: var(--nt-sky-100);
+
+  --nt-fg-primary: var(--nt-navy-900);
+  --nt-fg-body: var(--nt-slate-800);
+  --nt-fg-muted: var(--nt-slate-600);
+  --nt-fg-on-navy: var(--nt-white);
+  --nt-fg-on-navy-muted: #cbe4fb; /* > 10:1 contrast on #000E46 */
+
+  --nt-accent-primary: var(--nt-navy-900);
+  --nt-accent-cta: var(--nt-emerald-600);
+  --nt-accent-cta-hover: var(--nt-emerald-700);
+  --nt-accent-indigo: var(--nt-indigo-600);
+  --nt-accent-sky: var(--nt-sky-500);
+
+  --nt-border-subtle: var(--nt-slate-200);
+  --nt-border-navy: rgba(138, 212, 249, 0.22);
+
+  /* ── Layer 3: Component Tokens ─────────────────────────────────────────── */
+  --nt-btn-cta-bg: var(--nt-accent-cta);
+  --nt-btn-cta-fg: var(--nt-white);
+  --nt-btn-cta-hover: var(--nt-accent-cta-hover);
+
+  --nt-btn-navy-bg: var(--nt-navy-900);
+  --nt-btn-navy-fg: var(--nt-white);
+  --nt-btn-navy-hover: var(--nt-navy-800);
+
+  --nt-card-bg: var(--nt-bg-surface);
+  --nt-card-border: var(--nt-border-subtle);
+  --nt-card-radius: 1rem;
+  --nt-card-shadow: 0 10px 30px -12px rgba(0, 14, 70, 0.08);
+
+  --nt-input-bg: var(--nt-white);
+  --nt-input-border: #cbd5e1;
+  --nt-input-focus: var(--nt-sky-500);
+
+  --nt-focus-ring: 0 0 0 3px rgba(138, 212, 249, 0.55);
+}
+
+/* Themed browser selection inside Natural Talent experience */
+.nt-theme ::selection {
+  background-color: var(--nt-sky-500);
+  color: var(--nt-navy-950);
+}
+
+/* Subtle wireframe cube architectural grid honoring Natural Talent's cube mark */
+.nt-cube-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(0, 14, 70, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 14, 70, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.nt-cube-grid-navy {
+  background-image:
+    linear-gradient(to right, rgba(138, 212, 249, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(138, 212, 249, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Logo marquee animation with reduced-motion safeguard */
+@keyframes nt-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.nt-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: nt-marquee 42s linear infinite;
+}
+
+.nt-marquee-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nt-marquee-track {
+    animation: none !important;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+}

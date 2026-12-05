@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natural Talent | Executive Coaching, Leadership Training &amp; Talent Consultancy</title>
+  <meta
+    name="description"
+    content="Executive Coaching, Leadership Development, and Organisational Transformation led by multi-award-winning coach Jill Maidment. 23+ years expertise, 12,000+ coaching hours, and 100% client satisfaction."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Montserrat"', "system-ui", "sans-serif"],
+            sans: ['"Inter"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --nt-navy-950: #00092e;
+      --nt-navy-900: #000e46;
+      --nt-navy-800: #0b1f66;
+      --nt-sky-500: #8ad4f9;
+      --nt-sky-100: #eef7fe;
+      --nt-emerald-600: #057a55;
+      --nt-emerald-700: #046c4e;
+      --nt-indigo-600: #4c34be;
+      --nt-canvas: #ffffff;
+    }
+
+    body {
+      background-color: var(--nt-canvas);
+      color: #0b132b;
+      font-family: "Inter", system-ui, sans-serif;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: "Montserrat", system-ui, sans-serif;
+    }
+
+    ::selection {
+      background-color: var(--nt-sky-500);
+      color: var(--nt-navy-950);
+    }
+
+    @keyframes nt-marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .nt-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: nt-marquee 44s linear infinite;
+    }
+
+    .nt-marquee-track[data-paused="true"] {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .nt-marquee-track {
+        animation: none !important;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased bg-white text-[#0B132B]">
+
+  <!-- ── NATURAL TALENT BLUE HEADER + STANDARD MENU BAR ───────────────── -->
+  <header class="sticky top-0 z-40 bg-[#000E46] border-b border-white/10 text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-6">
+      <!-- Official Natural Talent SVG Logo -->
+      <a href="#top" class="shrink-0 flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8AD4F9] rounded-lg" aria-label="Natural Talent Home">
+        <img
+          src="../../assets/natural-talent/logo-natural-talent.svg"
+          alt="Natural Talent — Realizing your true potential"
+          width="196"
+          height="48"
+          class="h-10 sm:h-11 w-auto object-contain"
+        />
+      </a>
+
+      <!-- Standard Horizontal Menu Bar (exact Natural Talent menu items) -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-[#E2F1FE]">
+        <a href="#top" class="whitespace-nowrap text-[#8AD4F9] hover:text-white transition-colors py-2">Home</a>
+        <a href="#impact" class="whitespace-nowrap hover:text-[#8AD4F9] transition-colors py-2">About</a>
+        <a href="#meet-jill" class="whitespace-nowrap hover:text-[#8AD4F9] transition-colors py-2">Meet Jill</a>
+        <a href="#services" data-select-pillar="coaching" class="menu-service-link whitespace-nowrap hover:text-[#8AD4F9] transition-colors py-2">Coaching</a>
+        <a href="#services" data-select-pillar="training" class="menu-service-link whitespace-nowrap hover:text-[#8AD4F9] transition-colors py-2">Training</a>
+        <a href="#services" data-select-pillar="consultancy" class="menu-service-link whitespace-nowrap hover:text-[#8AD4F9] transition-colors py-2">Consultancy</a>
+        <a href="#knowledge" class="whitespace-nowrap hover:text-[#8AD4F9] transition-colors py-2">Insights</a>
+        <a href="#partner-form" class="whitespace-nowrap px-5 py-2 rounded-full bg-[#8AD4F9] hover:bg-white text-[#00092E] font-bold transition-colors">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+        class="cursor-pointer lg:hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-white/20 text-white hover:bg-white/10 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8AD4F9]"
+      >
+        <span id="menu-btn-label">Menu</span>
+        <i data-lucide="menu" id="mobile-menu-icon" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#00092E] border-t border-white/10 px-5 py-5">
+      <nav aria-label="Mobile navigation" class="flex flex-col space-y-1 text-base font-medium text-white">
+        <a href="#top" class="mobile-nav-link px-3 py-2.5 rounded-xl text-[#8AD4F9] hover:bg-white/10">Home</a>
+        <a href="#impact" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10">About</a>
+        <a href="#meet-jill" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10">Meet Jill</a>
+        <a href="#services" data-select-pillar="coaching" class="mobile-nav-link menu-service-link px-3 py-2.5 rounded-xl hover:bg-white/10">Coaching</a>
+        <a href="#services" data-select-pillar="training" class="mobile-nav-link menu-service-link px-3 py-2.5 rounded-xl hover:bg-white/10">Training</a>
+        <a href="#services" data-select-pillar="consultancy" class="mobile-nav-link menu-service-link px-3 py-2.5 rounded-xl hover:bg-white/10">Consultancy</a>
+        <a href="#knowledge" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10">Insights</a>
+        <a href="#partner-form" class="mobile-nav-link mt-2 px-4 py-3 rounded-xl bg-[#8AD4F9] hover:bg-white text-[#00092E] text-center font-bold transition-colors">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ── SECTION 1: CLEAN, BREATHABLE HERO (Ref-inspired Minimal Split) ───── -->
+    <section class="bg-white pt-10 pb-14 lg:pt-14 lg:pb-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+
+          <!-- Left Column: Spacious Headline + Concise Subtext + Clean CTAs + Quiet Proof -->
+          <div class="lg:col-span-6 space-y-7">
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-[#000E46] tracking-tight leading-[1.08]">
+              Create Exceptional Leaders &amp; Aligned Teams.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              Executive coaching, leadership development, and talent consultancy led by
+              multi-award-winning coach <strong class="font-semibold text-[#000E46]">Jill Maidment</strong>—helping
+              global organisations turn leadership potential into measurable commercial performance.
+            </p>
+
+            <!-- Clean Dual CTA Row -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a
+                href="#partner-form"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#057A55] hover:bg-[#046C4E] text-white font-semibold text-sm sm:text-base shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#057A55] focus-visible:ring-offset-2"
+              >
+                <span>Book a Discovery Call</span>
+                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+
+              <a
+                href="#services"
+                class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-slate-50 text-[#000E46] font-semibold text-sm sm:text-base border border-slate-200 transition-colors"
+              >
+                <span>Explore Services</span>
+              </a>
+            </div>
+
+            <!-- Clean Unboxed Trust Metrics (Cardo / Minimalizm / David Rios rhythm) -->
+            <div class="pt-6 border-t border-slate-100 grid grid-cols-3 gap-6 max-w-lg">
+              <div>
+                <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#000E46]">23+</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Years expertise</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#000E46]">12,000+</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Coaching hours</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#057A55]">100%</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Client satisfaction</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Single Clean Rounded Portrait + 2 Subtle Floating Accents -->
+          <div class="lg:col-span-6">
+            <div class="relative max-w-xl mx-auto lg:ml-auto">
+              <!-- Main Portrait Frame (SurveyMonkey / Minimalizm clean card) -->
+              <div class="relative rounded-3xl overflow-hidden bg-[#000E46] aspect-[4/4.2] sm:aspect-[5/4.7] shadow-[0_24px_60px_-24px_rgba(0,14,70,0.25)]">
+                <!-- Subtle geometric motif -->
+                <div class="absolute -top-16 -right-16 w-64 h-64 rounded-full border border-white/10" aria-hidden="true"></div>
+                <div class="absolute -bottom-20 -left-20 w-72 h-72 rounded-full border border-[#8AD4F9]/15" aria-hidden="true"></div>
+
+                <img
+                  src="../../assets/natural-talent/jill-cutout.png"
+                  alt="Jill Maidment — Founder and CEO of Natural Talent"
+                  class="relative z-10 w-full h-full object-contain object-bottom pt-6 px-4"
+                />
+
+                <!-- Subtle bottom gradient for clean name legibility -->
+                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#00092E] via-[#00092E]/70 to-transparent z-20" aria-hidden="true"></div>
+
+                <div class="absolute bottom-5 left-6 z-30 text-white">
+                  <p class="font-display text-lg font-bold leading-tight">Jill Maidment</p>
+                  <p class="text-xs text-[#CBE4FB] mt-0.5">Founder &amp; CEO • Bristol, UK &amp; Global</p>
+                </div>
+              </div>
+
+              <!-- Floating Card 1 (Bottom Right: Minimalizm "Watch Story" pattern) -->
+              <button
+                type="button"
+                id="hero-watch-btn"
+                class="cursor-pointer sm:absolute sm:-bottom-5 sm:right-5 mt-4 sm:mt-0 z-30 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(0,14,70,0.18)] flex items-center gap-3 hover:border-[#000E46]/30 transition-colors w-full sm:w-auto"
+              >
+                <span class="w-10 h-10 rounded-full bg-[#000E46] text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5" aria-hidden="true"></i>
+                </span>
+                <span class="text-left">
+                  <span class="block text-sm font-bold text-[#000E46]">Watch Jill&apos;s Welcome</span>
+                  <span class="block text-xs text-slate-500">Executive overview film</span>
+                </span>
+              </button>
+
+              <!-- Floating Card 2 (Top Left: SurveyMonkey / Willow crisp social proof pill) -->
+              <div class="hidden sm:flex absolute top-5 -left-6 z-30 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(0,14,70,0.16)] items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#E6F6F0] text-[#057A55] flex items-center justify-center shrink-0">
+                  <i data-lucide="award" class="w-5 h-5" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <p class="text-xs font-bold text-[#000E46]">IAOTP Top Executive Coach</p>
+                  <p class="text-[11px] text-slate-500">2025 &amp; LiveWire 2025/26 Winner</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: CLEAN TRUSTED LOGOS STRIP ───────────────────────────── -->
+    <section aria-label="Trusted enterprise and public sector partners" class="bg-[#FAFBFD] border-y border-slate-100 py-10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <p class="text-sm font-semibold text-slate-600">
+            Trusted by 100+ global brands, universities, and public sector teams
+          </p>
+          <button
+            type="button"
+            id="roster-toggle-btn"
+            aria-expanded="false"
+            class="cursor-pointer self-start sm:self-auto inline-flex items-center gap-1.5 text-xs font-semibold text-[#000E46] hover:text-[#4C34BE] transition-colors"
+          >
+            <span id="roster-toggle-label">Browse all 27+ partners by sector</span>
+            <i data-lucide="chevron-down" id="roster-chevron" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- Clean Marquee Strip -->
+        <div id="marquee-view" class="relative overflow-hidden py-1">
+          <div id="marquee-track" class="nt-marquee-track gap-4" data-paused="false"></div>
+        </div>
+
+        <!-- Expandable Sector Directory -->
+        <div id="roster-view" class="hidden space-y-5 pt-2">
+          <div id="sector-filters" class="flex flex-wrap gap-2"></div>
+          <div id="sector-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-7 gap-3"></div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed pt-1">
+            <strong class="text-[#000E46]">Additional clients since 2003:</strong>
+            Virgin • Dell • Procter &amp; Gamble • Zurich • RAC • Cunard • Department for Education • Public Health Wales • Gloucestershire Police • Bristol Water • Taylor Wimpey • Springer Nature • Howard Kennedy LLP • Hoare Lea LLP • Odgers • Business West • ESET • NetApp • SNC-Lavalin
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: CLEAN 3-PILLAR SERVICES + OPTIONAL DETAILS ─────────── -->
+    <section id="services" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#000E46] tracking-tight">
+            Three ways we help leaders and teams thrive
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Tailored programs built around your business objectives—select a practice below to view
+            modules or request a program brief.
+          </p>
+        </div>
+
+        <!-- Clean 3-Card Row -->
+        <div id="service-cards" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+
+        <!-- Clean Single-Focus Detail Panel -->
+        <div id="service-detail" class="mt-8 rounded-3xl bg-[#FAFBFD] border border-slate-200/80 p-6 sm:p-10"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: MEASURABLE OUTCOMES (DEEP NAVY CONTRAST BAND) ────────── -->
+    <section id="impact" class="bg-[#000E46] text-white py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Results backed by 23 years of measurable impact
+          </h2>
+          <p class="mt-3 text-base text-[#CBE4FB] leading-relaxed">
+            Every engagement combines commercial boardroom fluency with validated psychometrics and
+            practical execution—without academic fluff.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <p class="font-display text-3xl sm:text-4xl font-extrabold text-[#8AD4F9]">12,000+</p>
+            <p class="text-sm sm:text-base font-bold text-white mt-2">Coaching Hours Delivered</p>
+            <p class="text-xs sm:text-sm text-[#CBE4FB] mt-1.5 leading-relaxed">Executive, leadership, career transition, and outplacement coaching.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <p class="font-display text-3xl sm:text-4xl font-extrabold text-[#8AD4F9]">Up to 7,000%</p>
+            <p class="text-sm sm:text-base font-bold text-white mt-2">Client ROI Achieved</p>
+            <p class="text-xs sm:text-sm text-[#CBE4FB] mt-1.5 leading-relaxed">Measurable lift in commercial performance, engagement, and retention.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <p class="font-display text-3xl sm:text-4xl font-extrabold text-[#8AD4F9]">100%</p>
+            <p class="text-sm sm:text-base font-bold text-white mt-2">Client Satisfaction</p>
+            <p class="text-xs sm:text-sm text-[#CBE4FB] mt-1.5 leading-relaxed">Multi-award-winning customer service and business excellence.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <p class="font-display text-3xl sm:text-4xl font-extrabold text-[#8AD4F9]">97%</p>
+            <p class="text-sm sm:text-base font-bold text-white mt-2">Promotion Rate</p>
+            <p class="text-xs sm:text-sm text-[#CBE4FB] mt-1.5 leading-relaxed">Individual coaching clients promoted or advancing into senior scope.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <p class="font-display text-3xl sm:text-4xl font-extrabold text-[#8AD4F9]">98%</p>
+            <p class="text-sm sm:text-base font-bold text-white mt-2">Change Effectiveness</p>
+            <p class="text-xs sm:text-sm text-[#CBE4FB] mt-1.5 leading-relaxed">Rated highly effective at creating lasting individual and cultural change.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <p class="font-display text-3xl sm:text-4xl font-extrabold text-[#8AD4F9]">30</p>
+            <p class="text-sm sm:text-base font-bold text-white mt-2">Leadership Modules</p>
+            <p class="text-xs sm:text-sm text-[#CBE4FB] mt-1.5 leading-relaxed">Dynamic management development topics tailored to your team.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: MEET JILL MAIDMENT & VIDEO ──────────────────────────── -->
+    <section id="meet-jill" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div>
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#000E46] tracking-tight">
+                Meet Jill Maidment
+              </h2>
+              <p class="mt-2 text-base font-medium text-slate-600">
+                Founder &amp; CEO • 15+ years commercial leadership before founding Natural Talent in 2003
+              </p>
+            </div>
+
+            <div id="jill-tabs" class="inline-flex flex-wrap gap-1.5 p-1 rounded-full bg-slate-100" role="tablist" aria-label="Jill Maidment profile tabs"></div>
+            <div id="jill-tab-content"></div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                type="button"
+                id="jill-book-btn"
+                class="cursor-pointer inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#000E46] hover:bg-[#0B1F66] text-white text-sm font-semibold transition-colors"
+              >
+                <span>Speak with Jill</span>
+                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+              </button>
+              <a
+                href="https://www.linkedin.com/in/jillmaidmentatnaturaltalent/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-slate-200 hover:bg-slate-50 text-sm font-semibold text-[#000E46] transition-colors"
+              >
+                <svg class="w-4 h-4 text-[#0A66C2]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-3xl border border-slate-200 bg-[#000E46] overflow-hidden shadow-[0_20px_50px_-24px_rgba(0,14,70,0.22)]">
+              <div id="video-poster" class="relative aspect-video group bg-[#000E46]">
+                <img
+                  src="../../assets/natural-talent/video-thumb-jill.jpg"
+                  alt="Jill Maidment presenting Natural Talent Executive and Career Coaching overview video"
+                  class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                />
+                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#00092E]/90 via-[#000E46]/45 to-transparent" aria-hidden="true"></div>
+                <div class="absolute top-4 left-4">
+                  <span class="px-3 py-1 rounded-full bg-[#000E46]/85 backdrop-blur-sm text-xs font-semibold text-white border border-white/15">
+                    1:21 Overview
+                  </span>
+                </div>
+                <div class="absolute inset-0 p-5 sm:p-6 flex flex-col justify-end text-white">
+                  <div class="flex items-center gap-4">
+                    <button
+                      type="button"
+                      id="play-video-btn"
+                      aria-label="Play welcome video from Jill Maidment"
+                      class="cursor-pointer w-14 h-14 rounded-full bg-[#8AD4F9] hover:bg-white text-[#00092E] flex items-center justify-center shadow-lg transition-all hover:scale-105 shrink-0"
+                    >
+                      <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5" aria-hidden="true"></i>
+                    </button>
+                    <div>
+                      <p class="font-display text-base sm:text-lg font-bold leading-snug">CEO Welcome Film</p>
+                      <p class="text-xs sm:text-sm text-[#E2F1FE]">Watch Jill Maidment introduce Natural Talent</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="video-frame-wrap" class="hidden relative aspect-video bg-black"></div>
+              <div id="video-bar" class="hidden px-6 py-3 bg-[#00092E] flex items-center justify-between text-xs text-[#CBE4FB]">
+                <span>Natural Talent — Jill Maidment</span>
+                <button type="button" id="close-video-btn" class="cursor-pointer text-[#8AD4F9] hover:text-white font-semibold">Close Video</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6: CLIENT VOICES (SOFT ICE BLUE) ──────────────────────── -->
+    <section id="testimonials" class="py-16 lg:py-24 bg-[#EEF7FE] border-y border-[#D5ECFC]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#000E46] tracking-tight">
+              Client Voices
+            </h2>
+            <p class="mt-2 text-base text-slate-700">
+              Verified feedback from CEOs, HR Directors, and senior leaders.
+            </p>
+          </div>
+          <div id="testimonial-filters" class="flex flex-wrap md:flex-nowrap md:shrink-0 gap-2" role="group" aria-label="Filter testimonials by category"></div>
+        </div>
+
+        <div id="testimonial-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 7: KNOWLEDGE ON DEMAND (BOOKBOON) ─────────────────────── -->
+    <section id="knowledge" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="rounded-3xl bg-[#000E46] text-white overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 p-8 sm:p-12 space-y-6">
+              <span class="inline-flex items-center gap-2 text-xs font-semibold text-[#8AD4F9]">
+                <i data-lucide="headphones" class="w-4 h-4" aria-hidden="true"></i>
+                <span>Published Author on Bookboon</span>
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
+                Knowledge on Demand — Audio Talks &amp; E-Books
+              </h2>
+              <p class="text-base text-[#CBE4FB] leading-relaxed max-w-xl">
+                Practical audio talks and e-books covering Leading through Change, Hybrid
+                Leadership, Stakeholder Management, Strategy Alignment, and Remote Team Management.
+              </p>
+              <div class="pt-1">
+                <a
+                  href="https://bookboon.com/en/author/a02a5a5c-44d2-4e57-9bf6-58611970cde2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#8AD4F9] hover:bg-white text-[#00092E] font-bold text-sm transition-colors"
+                >
+                  <span>Explore Bookboon Library</span>
+                  <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-5 flex justify-center lg:justify-end px-6 pt-4 lg:pt-8 self-end">
+              <img
+                src="../../assets/natural-talent/jill-cutout.png"
+                alt="Jill Maidment, Bookboon Author"
+                class="w-64 sm:w-72 lg:w-80 h-auto object-contain object-bottom"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 8: CLEAN PARTNERSHIP FORM ─────────────────────────────── -->
+    <section id="partner-form" class="py-16 lg:py-24 bg-[#FAFBFD] border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#000E46] tracking-tight">
+                Let&apos;s Partner
+              </h2>
+              <p class="mt-3 text-base text-slate-600 leading-relaxed">
+                Start a confidential conversation with Jill Maidment about Executive Coaching,
+                Leadership Development, 360° Assessments, or Organisational Transformation.
+              </p>
+            </div>
+
+            <div class="space-y-4 text-sm text-slate-700 pt-2">
+              <div class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="w-4 h-4 text-[#000E46] shrink-0 mt-1" aria-hidden="true"></i>
+                <span>Boyce&apos;s Building, Regent Street, Clifton, Bristol BS8 4HU, UK</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i data-lucide="mail" class="w-4 h-4 text-[#000E46] shrink-0" aria-hidden="true"></i>
+                <a href="mailto:info@natural-talent.com" class="font-medium hover:text-[#4C34BE]">info@natural-talent.com</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <i data-lucide="phone" class="w-4 h-4 text-[#000E46] shrink-0" aria-hidden="true"></i>
+                <a href="tel:+448444968196" class="font-medium hover:text-[#4C34BE]">+44 (0) 844 496 8196</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-10 shadow-[0_20px_50px_-24px_rgba(0,14,70,0.1)]">
+              <form id="discovery-form" novalidate class="space-y-5">
+                <div id="form-error-box" role="alert" class="hidden rounded-xl bg-red-50 border border-red-200 p-4 text-sm text-red-900 space-y-1">
+                  <p class="font-bold">Please complete the required fields:</p>
+                  <ul id="form-error-list" class="list-disc pl-5 text-xs space-y-0.5"></ul>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="nt-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                    <input id="nt-name" type="text" required placeholder="Sarah Jenkins" class="w-full rounded-xl bg-[#FAFBFD] text-[#0B132B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#000E46] focus:bg-white" />
+                  </div>
+                  <div>
+                    <label for="nt-company" class="block text-xs font-semibold text-slate-700 mb-1.5">Company *</label>
+                    <input id="nt-company" type="text" required placeholder="Acme UK Ltd" class="w-full rounded-xl bg-[#FAFBFD] text-[#0B132B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#000E46] focus:bg-white" />
+                  </div>
+                  <div>
+                    <label for="nt-position" class="block text-xs font-semibold text-slate-700 mb-1.5">Role / Position *</label>
+                    <input id="nt-position" type="text" required placeholder="HR Director / CEO" class="w-full rounded-xl bg-[#FAFBFD] text-[#0B132B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#000E46] focus:bg-white" />
+                  </div>
+                  <div>
+                    <label for="nt-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Work Email *</label>
+                    <input id="nt-email" type="email" required placeholder="name@company.com" class="w-full rounded-xl bg-[#FAFBFD] text-[#0B132B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#000E46] focus:bg-white" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="nt-service" class="block text-xs font-semibold text-slate-700 mb-1.5">Area of Interest</label>
+                  <select id="nt-service" class="w-full rounded-xl bg-[#FAFBFD] text-[#0B132B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#000E46] focus:bg-white">
+                    <option value="Executive Coaching & Mentoring">Executive Coaching &amp; Mentoring</option>
+                    <option value="Leadership & Management Training">Leadership &amp; Management Training</option>
+                    <option value="Talent Assessments & 360° Feedback">Talent Assessments &amp; 360° Feedback</option>
+                    <option value="Career Transition & Outplacement">Career Transition &amp; Outplacement</option>
+                    <option value="Organisational Transformation & M&A">Organisational Transformation &amp; M&amp;A</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="nt-notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Notes (Optional)</label>
+                  <textarea id="nt-notes" rows="3" placeholder="Briefly share your goals or timeline..." class="w-full rounded-xl bg-[#FAFBFD] text-[#0B132B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#000E46] focus:bg-white"></textarea>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <input id="nt-privacy" type="checkbox" class="mt-1 w-4 h-4 rounded border-slate-300 text-[#057A55] focus:ring-[#057A55]" />
+                  <label for="nt-privacy" class="text-xs text-slate-600 leading-relaxed cursor-pointer">
+                    I accept the Natural Talent
+                    <a href="https://www.natural-talent.com/privacy-and-cookie-notice" target="_blank" rel="noopener noreferrer" class="underline text-[#000E46]">
+                      Privacy and Cookie Notice
+                    </a>. *
+                  </label>
+                </div>
+
+                <button
+                  type="submit"
+                  class="cursor-pointer inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#057A55] hover:bg-[#046C4E] text-white font-semibold text-sm sm:text-base transition-colors shadow-sm"
+                >
+                  <span>Request Discovery Call</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                </button>
+              </form>
+
+              <div id="form-success-box" class="hidden py-8 text-center space-y-4">
+                <div class="w-14 h-14 rounded-full bg-[#E6F6F0] text-[#057A55] flex items-center justify-center mx-auto">
+                  <i data-lucide="check-circle-2" class="w-7 h-7" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display text-2xl font-bold text-[#000E46]">Discovery Request Prepared</h3>
+                <p id="form-success-msg" class="text-sm sm:text-base text-slate-600 max-w-md mx-auto leading-relaxed"></p>
+                <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+                  <a id="form-mailto-link" href="mailto:info@natural-talent.com" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#000E46] hover:bg-[#0B1F66] text-white font-semibold text-sm transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4" aria-hidden="true"></i>
+                    <span>Send to info@natural-talent.com</span>
+                  </a>
+                  <button type="button" id="form-reset-btn" class="cursor-pointer px-5 py-3 rounded-full border border-slate-200 hover:bg-slate-50 text-sm font-semibold text-[#000E46]">
+                    Send Another
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── CLEAN FOOTER ───────────────────────────────────────────────────── -->
+  <footer class="bg-[#00092E] text-[#CBE4FB] py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+      <div>
+        <img src="../../assets/natural-talent/logo-natural-talent.svg" alt="Natural Talent" width="180" height="44" class="h-10 w-auto object-contain" />
+        <p class="text-xs text-slate-400 mt-2">Boyce&apos;s Building, Regent Street, Clifton, Bristol BS8 4HU, UK</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-5 text-xs font-medium">
+        <a href="https://www.linkedin.com/in/jillmaidmentatnaturaltalent/" target="_blank" rel="noopener noreferrer" class="hover:text-[#8AD4F9]">LinkedIn</a>
+        <a href="https://www.instagram.com/naturaltalent___/" target="_blank" rel="noopener noreferrer" class="hover:text-[#8AD4F9]">Instagram</a>
+        <a href="https://twitter.com/naturaltalent1" target="_blank" rel="noopener noreferrer" class="hover:text-[#8AD4F9]">X</a>
+        <a href="https://www.facebook.com/profile.php?id=100072261577661" target="_blank" rel="noopener noreferrer" class="hover:text-[#8AD4F9]">Facebook</a>
+        <a href="https://www.natural-talent.com/privacy-and-cookie-notice" target="_blank" rel="noopener noreferrer" class="hover:text-[#8AD4F9]">Privacy Notice</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <span>© 2003–2026 Natural Talent.</span>
+      <div class="flex items-center gap-4">
+        <button type="button" id="footer-audit-btn" class="cursor-pointer text-[#8AD4F9] hover:underline">
+          View Redesign Audit Notes
+        </button>
+        <span>•</span>
+        <span>Demo concept by <a href="https://miskathossain.net" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">Miskat Hossain</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── MODAL: SITE AUDIT & REDESIGN NOTES ────────────────────────────── -->
+  <div id="audit-modal" role="dialog" aria-modal="true" aria-labelledby="audit-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+    <div class="bg-white text-[#0B132B] rounded-2xl border border-slate-200 max-w-3xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-[#000E46] text-white px-6 py-4 flex items-center justify-between gap-4">
+        <div>
+          <h3 id="audit-modal-title" class="font-display text-lg font-bold">Natural Talent — Site Audit &amp; Redesign Notes</h3>
+          <p class="text-xs text-[#8AD4F9]">Prepared by Miskat Hossain based on natural-talent.com</p>
+        </div>
+        <button type="button" id="close-audit-btn" aria-label="Close site audit modal" class="cursor-pointer p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div id="audit-modal-body" class="p-6 space-y-4"></div>
+    </div>
+  </div>
+
+  <script>
+    const PARTNER_LOGOS = [
+      { name: "Amazon Advertising", src: "../../assets/natural-talent/logos/amazon.jpg", sector: "Tech & Digital" },
+      { name: "HashiCorp", src: "../../assets/natural-talent/logos/hashicorp.jpg", sector: "Tech & Digital" },
+      { name: "Just Eat", src: "../../assets/natural-talent/logos/just-eat.jpg", sector: "Tech & Digital" },
+      { name: "X", src: "../../assets/natural-talent/logos/x.jpg", sector: "Tech & Digital" },
+      { name: "Legal & General", src: "../../assets/natural-talent/logos/legal-general.png", sector: "Finance & Professional" },
+      { name: "AXA", src: "../../assets/natural-talent/logos/axa.jpg", sector: "Finance & Professional" },
+      { name: "Aon", src: "../../assets/natural-talent/logos/aon.jpg", sector: "Finance & Professional" },
+      { name: "Aldermore", src: "../../assets/natural-talent/logos/aldermore.jpg", sector: "Finance & Professional" },
+      { name: "Liontrust", src: "../../assets/natural-talent/logos/liontrust.svg", sector: "Finance & Professional" },
+      { name: "The Royal Mint", src: "../../assets/natural-talent/logos/royal-mint.png", sector: "Public & Higher Ed" },
+      { name: "NHS", src: "../../assets/natural-talent/logos/nhs.jpg", sector: "Public & Higher Ed" },
+      { name: "University of Bristol", src: "../../assets/natural-talent/logos/bristol-uni.jpg", sector: "Public & Higher Ed" },
+      { name: "University of Exeter", src: "../../assets/natural-talent/logos/exeter.jpg", sector: "Public & Higher Ed" },
+      { name: "University of the West of England", src: "../../assets/natural-talent/logos/uwe.svg", sector: "Public & Higher Ed" },
+      { name: "Watford Borough Council", src: "../../assets/natural-talent/logos/watford.svg", sector: "Public & Higher Ed" },
+      { name: "Hitachi Rail", src: "../../assets/natural-talent/logos/hitachi.png", sector: "Energy & Transport" },
+      { name: "SSE", src: "../../assets/natural-talent/logos/sse.png", sector: "Energy & Transport" },
+      { name: "Bechtel", src: "../../assets/natural-talent/logos/bechtel.svg", sector: "Energy & Transport" },
+      { name: "Cheniere", src: "../../assets/natural-talent/logos/cheniere.jpg", sector: "Energy & Transport" },
+      { name: "Bristol Airport", src: "../../assets/natural-talent/logos/bristol-airport.jpg", sector: "Energy & Transport" },
+      { name: "Go-Ahead Group", src: "../../assets/natural-talent/logos/go-ahead.png", sector: "Energy & Transport" },
+      { name: "Langdons", src: "../../assets/natural-talent/logos/langdons.jpg", sector: "Energy & Transport" },
+      { name: "Tesco", src: "../../assets/natural-talent/logos/tesco.png", sector: "Consumer & Industry" },
+      { name: "OCS", src: "../../assets/natural-talent/logos/ocs.jpg", sector: "Consumer & Industry" },
+      { name: "James Walker", src: "../../assets/natural-talent/logos/james-walker.jpg", sector: "Consumer & Industry" },
+      { name: "MSA Safety", src: "../../assets/natural-talent/logos/msa.jpg", sector: "Consumer & Industry" },
+      { name: "San Francisco Bay Coffee", src: "../../assets/natural-talent/logos/sf-coffee.png", sector: "Consumer & Industry" },
+    ];
+
+    const SERVICE_PILLARS = [
+      {
+        id: "coaching",
+        number: "01",
+        icon: "compass",
+        shortTitle: "Coaching & Mentoring",
+        title: "Executive, Leadership, Career & Resilience Coaching",
+        summary: "Practical 1-to-1 coaching giving leaders actionable tools to execute strategy, step up quickly, and sustain peak resilience.",
+        highlights: [
+          "Executive & C-Suite Business Coaching",
+          "Career Transition & Outplacement (roles within 6 mos)",
+          "Resilience, Stress & Start-Up Founder Coaching",
+        ],
+        outcomes: [
+          "97% individual coaching client promotion rate",
+          "Rapid first-90-day impact in expanded leadership roles",
+          "Stronger boardroom presence, delegation, and focus",
+        ],
+        formOption: "Executive Coaching & Mentoring",
+      },
+      {
+        id: "training",
+        number: "02",
+        icon: "users",
+        shortTitle: "Training & Facilitation",
+        title: "Leadership & Management Training, Team Facilitation & Offsites",
+        summary: "30 dynamic management modules, group cohorts, and facilitated strategic offsites aligned to live commercial priorities.",
+        highlights: [
+          "30 Practical Leadership & Management Programs",
+          "Facilitated Away Days & Strategic Offsites",
+          "Hybrid & Remote Team Performance Mastery",
+        ],
+        outcomes: [
+          "9.8/10 feedback rating from enterprise HR Directors",
+          "Higher cross-functional alignment and employee retention",
+          "Zero generic theory—tailored to your exact team KPIs",
+        ],
+        formOption: "Leadership & Management Training",
+      },
+      {
+        id: "consultancy",
+        number: "03",
+        icon: "layers",
+        shortTitle: "Consultancy & Assessments",
+        title: "Talent Assessments, 360° Feedback & Change Consultancy",
+        summary: "Evidence-based psychometrics, succession talent grids, and pre/post-M&A organisational transformation programs.",
+        highlights: [
+          "Face-to-Face & Online 360° Feedback + Psychometrics",
+          "Pre & Post-M&A / Restructure Change Leadership",
+          "Succession Planning & Governance Alignment",
+        ],
+        outcomes: [
+          "98% client-rated effectiveness in driving major change",
+          "Objective hiring and promotion decisions via psychometrics",
+          "Protected culture and retention during restructures",
+        ],
+        formOption: "Talent Assessments & 360° Feedback",
+      },
+    ];
+
+    const TESTIMONIALS = [
+      {
+        quote: "Jill Maidment is an excellent executive coach who has worked in our company on a number of coaching assignments. She is very effective in identifying the key areas of development and in providing practical support through a change process.",
+        author: "Chief Executive Officer",
+        context: "Enterprise Coaching Assignment",
+        category: "Executive",
+      },
+      {
+        quote: "The feedback from the leadership course has been excellent with an overall rating of 9.8/10. The team is re-energized and aligned, thank you!",
+        author: "HR Director",
+        context: "Leadership Development Program",
+        category: "Leadership",
+        badge: "9.8 / 10 Rating",
+      },
+      {
+        quote: "Jill Maidment and Natural Talent have been invaluable to me and my organizations and are perfectly skilled to help businesses not only cope, but also to thrive through uncertain times and major transformation.",
+        author: "Chief Executive Officer",
+        context: "Organisational Transformation Partner",
+        category: "Transformation",
+      },
+      {
+        quote: "Incredible Coach; candid, no nonsense, engaging, inspiring.",
+        author: "Senior Manager, Technology",
+        context: "1-to-1 Executive & Leadership Coaching",
+        category: "Executive",
+      },
+    ];
+
+    const AUDIT_COMPARISON = [
+      {
+        area: "Clean Hero & Conversion Focus",
+        beforeIssue: "24-word keyword-stuffed H1 over a generic stock photo with zero CTA buttons, zero Jill Maidment presence, and 13-line text wrapping on mobile.",
+        afterSolution: "Spacious, distraction-free split hero pairing a crisp 6-word headline, dual pill CTAs, unboxed proof metrics, and Jill's clean portrait with video & award accents.",
+      },
+      {
+        area: "Broken Images & Invisible Form Button",
+        beforeIssue: "Relative Cloudinary paths returning HTTP 404 on /about and /the-team/jill-maidment, CSP errors, black Turnstile box, and invisible dark-on-dark Submit button.",
+        afterSolution: "Locally verified assets, zero broken paths, and a clean accessible discovery form with clear labels, inline validation, and confirmation handoff.",
+      },
+      {
+        area: "WCAG Contrast & Page Simplification",
+        beforeIssue: "Purple-on-navy and purple-on-sky-blue contrast failures, ~9,963px bloated page length, and 3 giant ~735px stacked service cards.",
+        afterSolution: "Calm white canvas paired with #000E46 Deep Navy & #057A55 Emerald accents (≥4.5:1 contrast), scannable 3-pillar service cards, and clean visual rhythm.",
+      },
+    ];
+
+    let activePillarId = SERVICE_PILLARS[0].id;
+    let activeSector = "All";
+    let activeJillTab = "story";
+    let activeTestimonialFilter = "All";
+    let showFullRoster = false;
+
+    function scrollToFormWithService(serviceName) {
+      const sel = document.getElementById("nt-service");
+      if (sel) sel.value = serviceName;
+      document.getElementById("partner-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function renderPartners() {
+      const track = document.getElementById("marquee-track");
+      track.innerHTML = [...PARTNER_LOGOS, ...PARTNER_LOGOS]
+        .map(
+          (logo) => `<div class="shrink-0 w-36 h-16 rounded-xl bg-white border border-slate-200/80 px-3 py-2 flex items-center justify-center" title="${logo.name}">
+            <img src="${logo.src}" alt="${logo.name}" class="max-h-9 max-w-[110px] w-auto object-contain mix-blend-multiply ${logo.name === "Just Eat" ? "brightness-125 contrast-150" : ""}" />
+          </div>`
+        )
+        .join("");
+
+      const sectors = ["All", "Tech & Digital", "Finance & Professional", "Energy & Transport", "Public & Higher Ed", "Consumer & Industry"];
+      const filterEl = document.getElementById("sector-filters");
+      filterEl.innerHTML = sectors
+        .map(
+          (s) => `<button type="button" data-sector="${s}" class="cursor-pointer px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+            activeSector === s ? "bg-[#000E46] text-white border-[#000E46]" : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+          }">${s}</button>`
+        )
+        .join("");
+
+      const filtered = activeSector === "All" ? PARTNER_LOGOS : PARTNER_LOGOS.filter((l) => l.sector === activeSector);
+      document.getElementById("sector-grid").innerHTML = filtered
+        .map(
+          (logo) => `<div class="rounded-xl bg-white border border-slate-200 p-3 h-16 flex items-center justify-center" title="${logo.name}">
+            <img src="${logo.src}" alt="${logo.name}" class="max-h-9 max-w-full w-auto object-contain mix-blend-multiply ${logo.name === "Just Eat" ? "brightness-125 contrast-150" : ""}" />
+          </div>`
+        )
+        .join("");
+
+      filterEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeSector = btn.dataset.sector;
+          renderPartners();
+        });
+      });
+    }
+
+    function renderServices() {
+      const cardsEl = document.getElementById("service-cards");
+      const detailEl = document.getElementById("service-detail");
+      const current = SERVICE_PILLARS.find((p) => p.id === activePillarId) || SERVICE_PILLARS[0];
+
+      cardsEl.innerHTML = SERVICE_PILLARS.map((pillar) => {
+        const isSelected = pillar.id === current.id;
+        return `<button type="button" data-pillar="${pillar.id}" class="cursor-pointer text-left rounded-3xl p-7 transition-all border flex flex-col justify-between ${
+          isSelected
+            ? "bg-[#000E46] text-white border-[#000E46] shadow-[0_18px_40px_-16px_rgba(0,14,70,0.3)]"
+            : "bg-[#FAFBFD] text-[#000E46] border-slate-200/80 hover:border-slate-300 hover:bg-white"
+        }">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 rounded-2xl inline-flex items-center justify-center ${isSelected ? "bg-[#8AD4F9] text-[#000E46]" : "bg-white border border-slate-200 text-[#000E46]"}">
+                <i data-lucide="${pillar.icon}" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <span class="text-xs font-bold ${isSelected ? "text-[#8AD4F9]" : "text-slate-400"}">${pillar.number}</span>
+            </div>
+            <h3 class="font-display text-xl font-bold">${pillar.shortTitle}</h3>
+            <p class="mt-2.5 text-sm leading-relaxed ${isSelected ? "text-[#CBE4FB]" : "text-slate-600"}">${pillar.summary}</p>
+          </div>
+          <div class="mt-6 pt-4 border-t flex items-center justify-between text-xs font-semibold ${isSelected ? "border-white/15 text-white" : "border-slate-200/80 text-[#000E46]"}">
+            <span>${isSelected ? "Selected practice" : "View modules"}</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </div>
+        </button>`;
+      }).join("");
+
+      detailEl.innerHTML = `<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <h3 class="font-display text-2xl font-bold text-[#000E46]">${current.title}</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+            ${current.highlights
+              .map(
+                (h) => `<div class="rounded-2xl bg-white border border-slate-200/80 p-4 text-sm font-medium text-[#000E46] leading-snug">${h}</div>`
+              )
+              .join("")}
+          </div>
+        </div>
+        <div class="lg:col-span-5 space-y-4 lg:border-l lg:border-slate-200 lg:pl-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Key Outcomes</p>
+          <ul class="space-y-2.5">
+            ${current.outcomes
+              .map(
+                (o) => `<li class="flex items-start gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#057A55] shrink-0 mt-0.5" aria-hidden="true"></i><span>${o}</span></li>`
+              )
+              .join("")}
+          </ul>
+          <button type="button" id="service-detail-cta" class="cursor-pointer mt-2 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#057A55] hover:bg-[#046C4E] text-white text-sm font-semibold transition-colors">
+            <span>Request ${current.shortTitle} Brief</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>`;
+
+      cardsEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activePillarId = btn.dataset.pillar;
+          renderServices();
+        });
+      });
+
+      document.getElementById("service-detail-cta").onclick = () => scrollToFormWithService(current.formOption);
+      lucide.createIcons();
+    }
+
+    function renderJillTabs() {
+      const tabs = [
+        { id: "story", label: "Story" },
+        { id: "credentials", label: "Awards & Pedigree" },
+        { id: "speaking", label: "Speaking" },
+      ];
+
+      const tabsEl = document.getElementById("jill-tabs");
+      tabsEl.innerHTML = tabs
+        .map(
+          (t) => `<button type="button" role="tab" aria-selected="${activeJillTab === t.id}" data-jilltab="${t.id}"
+          class="cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors ${
+            activeJillTab === t.id ? "bg-[#000E46] text-white" : "text-slate-600 hover:text-[#000E46]"
+          }">${t.label}</button>`
+        )
+        .join("");
+
+      const contentEl = document.getElementById("jill-tab-content");
+      if (activeJillTab === "story") {
+        contentEl.innerHTML = `<p class="text-base text-slate-600 leading-relaxed">“I started Natural Talent in 2003 to enable leaders, managers, and their teams to realize their true potential. Today, supported by experienced Associate Consultants, we partner with global brands and public institutions to deliver lasting performance improvement.”</p>`;
+      } else if (activeJillTab === "credentials") {
+        contentEl.innerHTML = `<div class="space-y-3 text-sm text-slate-700">
+          <p><strong class="text-[#000E46]">Awards:</strong> IAOTP Top Executive Business Coach 2025 • LiveWire Global Career Coach of the Year 2025/26.</p>
+          <p><strong class="text-[#000E46]">Prior Senior Roles:</strong> BBC, Air France, KLM, SHL, and The Lego Group.</p>
+        </div>`;
+      } else {
+        contentEl.innerHTML = `<p class="text-sm sm:text-base text-slate-600 leading-relaxed">Keynote speaker across Bristol, London, Salisbury, San Francisco, Stockholm, and Sydney on Leading Through Change, Hybrid Leadership, Executive Resilience, and High-Performing Teams.</p>`;
+      }
+
+      tabsEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeJillTab = btn.dataset.jilltab;
+          renderJillTabs();
+        });
+      });
+    }
+
+    function renderTestimonials() {
+      const filters = ["All", "Executive", "Leadership", "Transformation"];
+      const filterEl = document.getElementById("testimonial-filters");
+      filterEl.innerHTML = filters
+        .map(
+          (cat) => `<button type="button" data-cat="${cat}" class="cursor-pointer px-4 py-2 rounded-full text-xs font-semibold border transition-colors ${
+            activeTestimonialFilter === cat ? "bg-[#000E46] text-white border-[#000E46]" : "bg-white text-[#000E46] border-slate-200 hover:bg-slate-50"
+          }">${cat}</button>`
+        )
+        .join("");
+
+      const list = activeTestimonialFilter === "All" ? TESTIMONIALS : TESTIMONIALS.filter((t) => t.category === activeTestimonialFilter);
+      document.getElementById("testimonial-grid").innerHTML = list
+        .map(
+          (item) => `<article class="bg-white rounded-3xl border border-[#D5ECFC] p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <i data-lucide="quote" class="w-5 h-5 text-[#4C34BE]" aria-hidden="true"></i>
+                ${item.badge ? `<span class="px-3 py-1 rounded-full bg-[#E6F6F0] text-[#057A55] text-xs font-bold">${item.badge}</span>` : ""}
+              </div>
+              <blockquote class="text-base text-[#0B132B] font-medium leading-relaxed">“${item.quote}”</blockquote>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100">
+              <p class="text-sm font-bold text-[#000E46]">${item.author}</p>
+              <p class="text-xs text-slate-500">${item.context}</p>
+            </div>
+          </article>`
+        )
+        .join("");
+
+      filterEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTestimonialFilter = btn.dataset.cat;
+          renderTestimonials();
+        });
+      });
+      lucide.createIcons();
+    }
+
+    function renderAuditModal() {
+      document.getElementById("audit-modal-body").innerHTML = AUDIT_COMPARISON.map(
+        (row) => `<div class="rounded-xl border border-slate-200 bg-[#FAFBFD] p-4 space-y-2.5">
+          <p class="text-sm font-bold text-[#000E46]">${row.area}</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+            <div class="rounded-lg bg-red-50 border border-red-200/70 p-3 text-red-950">
+              <span class="block font-bold text-red-800 mb-1">Before</span>
+              <p class="leading-relaxed">${row.beforeIssue}</p>
+            </div>
+            <div class="rounded-lg bg-[#E6F6F0] border border-[#057A55]/25 p-3 text-emerald-950">
+              <span class="block font-bold text-[#046C4E] mb-1">After (Redesigned)</span>
+              <p class="leading-relaxed">${row.afterSolution}</p>
+            </div>
+          </div>
+        </div>`
+      ).join("");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderPartners();
+      renderServices();
+      renderJillTabs();
+      renderTestimonials();
+      renderAuditModal();
+      lucide.createIcons();
+
+      // Roster toggle
+      const rosterBtn = document.getElementById("roster-toggle-btn");
+      rosterBtn.addEventListener("click", () => {
+        showFullRoster = !showFullRoster;
+        document.getElementById("marquee-view").classList.toggle("hidden", showFullRoster);
+        document.getElementById("roster-view").classList.toggle("hidden", !showFullRoster);
+        rosterBtn.setAttribute("aria-expanded", String(showFullRoster));
+        document.getElementById("roster-toggle-label").textContent = showFullRoster
+          ? "Back to compact strip"
+          : "Browse all 27+ partners by sector";
+      });
+
+      // Menu drawer toggle (matches natural-talent.com Menu / Close behavior)
+      const menuBtn = document.getElementById("mobile-menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const menuLabel = document.getElementById("menu-btn-label");
+      const setMenuState = (open) => {
+        mobileMenu.classList.toggle("hidden", !open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+        menuBtn.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+        if (menuLabel) menuLabel.textContent = open ? "Close" : "Menu";
+        document.getElementById("mobile-menu-icon").setAttribute("data-lucide", open ? "x" : "menu");
+        lucide.createIcons();
+      };
+      menuBtn.addEventListener("click", () => {
+        const isClosed = mobileMenu.classList.contains("hidden");
+        setMenuState(isClosed);
+      });
+      document.querySelectorAll(".menu-service-link").forEach((l) => {
+        l.addEventListener("click", () => {
+          if (l.dataset.selectPillar) {
+            activePillarId = l.dataset.selectPillar;
+            renderServices();
+          }
+          setMenuState(false);
+        });
+      });
+      document.querySelectorAll(".mobile-nav-link:not(.menu-service-link)").forEach((l) => {
+        l.addEventListener("click", () => setMenuState(false));
+      });
+
+      // Video controls (shared from hero floating card + Meet Jill video card)
+      const poster = document.getElementById("video-poster");
+      const frameWrap = document.getElementById("video-frame-wrap");
+      const videoBar = document.getElementById("video-bar");
+      const startVideo = () => {
+        poster.classList.add("hidden");
+        frameWrap.classList.remove("hidden");
+        videoBar.classList.remove("hidden");
+        frameWrap.innerHTML = `<iframe src="https://www.youtube.com/embed/EzQnAe-_3FE?autoplay=1&rel=0" title="Natural Talent CEO Welcome Film" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="w-full h-full border-0"></iframe>`;
+      };
+      document.getElementById("play-video-btn").addEventListener("click", startVideo);
+      document.getElementById("hero-watch-btn").addEventListener("click", () => {
+        document.getElementById("meet-jill")?.scrollIntoView({ behavior: "smooth", block: "center" });
+        startVideo();
+      });
+      document.getElementById("close-video-btn").addEventListener("click", () => {
+        frameWrap.innerHTML = "";
+        frameWrap.classList.add("hidden");
+        videoBar.classList.add("hidden");
+        poster.classList.remove("hidden");
+      });
+      document.getElementById("jill-book-btn").onclick = () => scrollToFormWithService("Executive Coaching & Mentoring");
+
+      // Audit modal
+      const auditModal = document.getElementById("audit-modal");
+      document.getElementById("open-audit-btn")?.addEventListener("click", () => auditModal.classList.remove("hidden"));
+      document.getElementById("footer-audit-btn")?.addEventListener("click", () => auditModal.classList.remove("hidden"));
+      document.getElementById("close-audit-btn")?.addEventListener("click", () => auditModal.classList.add("hidden"));
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          auditModal.classList.add("hidden");
+          setMenuState(false);
+        }
+      });
+
+      // Form validation & submission
+      const form = document.getElementById("discovery-form");
+      const errBox = document.getElementById("form-error-box");
+      const errList = document.getElementById("form-error-list");
+      const successBox = document.getElementById("form-success-box");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("nt-name").value.trim();
+        const company = document.getElementById("nt-company").value.trim();
+        const position = document.getElementById("nt-position").value.trim();
+        const email = document.getElementById("nt-email").value.trim();
+        const service = document.getElementById("nt-service").value;
+        const notes = document.getElementById("nt-notes").value.trim();
+        const accepted = document.getElementById("nt-privacy").checked;
+
+        const errors = [];
+        if (!name) errors.push("Please enter your full name.");
+        if (!company) errors.push("Please enter your company.");
+        if (!position) errors.push("Please enter your role or position.");
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.push("Please enter a valid work email.");
+        if (!accepted) errors.push("Please accept the privacy notice.");
+
+        if (errors.length > 0) {
+          errList.innerHTML = errors.map((err) => `<li>${err}</li>`).join("");
+          errBox.classList.remove("hidden");
+          return;
+        }
+
+        errBox.classList.add("hidden");
+        form.classList.add("hidden");
+        successBox.classList.remove("hidden");
+        document.getElementById("form-success-msg").innerHTML =
+          `Thank you, <strong class="text-[#000E46]">${name}</strong>. Your enquiry for <strong>${service}</strong> is ready to send.`;
+        document.getElementById("form-mailto-link").href =
+          `mailto:info@natural-talent.com?subject=${encodeURIComponent(`Natural Talent Enquiry: ${service} — ${company}`)}&body=${encodeURIComponent(`Name: ${name}\nRole: ${position}\nCompany: ${company}\n\nNotes:\n${notes}`)}`;
+      });
+
+      document.getElementById("form-reset-btn").addEventListener("click", () => {
+        form.reset();
+        successBox.classList.add("hidden");
+        form.classList.remove("hidden");
+      });
+    });
+  </script>
+</body>
+</html>

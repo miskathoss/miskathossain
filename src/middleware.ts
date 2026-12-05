@@ -73,6 +73,23 @@ export function middleware(request: NextRequest) {
     }
   }
 
+  // Subdomain rewriting for Natural Talent
+  if (
+    hostname.startsWith("natural-talent.") ||
+    hostname.startsWith("naturaltalent.")
+  ) {
+    if (
+      !pathname.startsWith("/_next") &&
+      !pathname.startsWith("/assets") &&
+      !pathname.startsWith("/api") &&
+      !pathname.startsWith("/natural-talent")
+    ) {
+      const url = request.nextUrl.clone();
+      url.pathname = `/natural-talent${pathname === "/" ? "" : pathname}`;
+      return NextResponse.rewrite(url);
+    }
+  }
+
   // Legacy route redirection
   if (pathname === "/INVESTMENT" || pathname === "/Investment") {
     const url = request.nextUrl.clone();

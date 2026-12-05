@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 452 168">
+  <defs>
+    <mask id="mask" x="146.79" y=".94" width="165.07" height="163.75" maskUnits="userSpaceOnUse">
+      <g id="mask-2">
+        <polygon id="path-1" points="146.79 164.68 311.86 164.68 311.86 .94 146.79 .94 146.79 164.68" fill="#fff" fill-rule="evenodd" stroke-width="0"/>
+      </g>
+    </mask>
+    <mask id="mask-1" x="146.79" y=".94" width="165.07" height="163.75" maskUnits="userSpaceOnUse">
+      <g id="mask-2-2" data-name="mask-2">
+        <polygon id="path-1-2" data-name="path-1" points="146.79 164.68 311.86 164.68 311.86 .94 146.79 .94 146.79 164.68" fill="#fff" fill-rule="evenodd" stroke-width="0"/>
+      </g>
+    </mask>
+    <mask id="mask-2-3" data-name="mask-2" x="146.79" y=".94" width="165.07" height="163.75" maskUnits="userSpaceOnUse">
+      <g id="mask-2-4" data-name="mask-2">
+        <polygon id="path-1-3" data-name="path-1" points="146.79 164.68 311.86 164.68 311.86 .94 146.79 .94 146.79 164.68" fill="#fff" fill-rule="evenodd" stroke-width="0"/>
+      </g>
+    </mask>
+    <mask id="mask-3" x="146.79" y=".94" width="165.07" height="163.75" maskUnits="userSpaceOnUse">
+      <g id="mask-2-5" data-name="mask-2">
+        <polygon id="path-1-4" data-name="path-1" points="146.79 164.68 311.86 164.68 311.86 .94 146.79 .94 146.79 164.68" fill="#fff" fill-rule="evenodd" stroke-width="0"/>
+      </g>
+    </mask>
+    <mask id="mask-4" x="146.79" y=".94" width="165.07" height="163.75" maskUnits="userSpaceOnUse">
+      <g id="mask-2-6" data-name="mask-2">
+        <polygon id="path-1-5" data-name="path-1" points="146.79 164.68 311.86 164.68 311.86 .94 146.79 .94 146.79 164.68" fill="#fff" fill-rule="evenodd" stroke-width="0"/>
+      </g>
+    </mask>
+    <mask id="mask-5" x="146.79" y=".94" width="165.07" height="163.75" maskUnits="userSpaceOnUse">
+      <g id="mask-2-7" data-name="mask-2">
+        <polygon id="path-1-6" data-name="path-1" points="146.79 164.68 311.86 164.68 311.86 .94 146.79 .94 146.79 164.68" fill="#fff" fill-rule="evenodd" stroke-width="0"/>
+      </g>
+    </mask>
+  </defs>
+  <g id="Library-_Symbols_" data-name="Library-(Symbols)">
+    <g id="UWE-logo-avatar">
+      <g id="Group-19">
+        <g id="Group-18">
+          <polygon id="Fill-1" points="146.79 166.01 310.79 166.01 310.79 2.01 146.79 2.01 146.79 166.01" fill="#ff0611" fill-rule="evenodd" stroke-width="0"/>
+          <g id="Group-17">
+            <path id="Fill-2" d="M163.41,98.21v-18.59h9.04v18.2c0,4.42,1.1,6.56,4.94,6.56s4.94-2.01,4.94-6.69v-18.07h9.13v18.46c0,9.1-5.38,13.34-14.07,13.34s-13.98-4.46-13.98-13.21" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            <polygon id="Fill-4" points="192.82 79.61 201.95 79.61 206.01 99.12 210.24 79.61 218.27 79.61 222.86 99.3 227.13 79.61 235.51 79.61 228.15 110.89 218.71 110.89 213.86 91.03 208.96 110.89 200.14 110.89 192.82 79.61" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            <path id="Fill-6" d="M176.63,141.62c2.87,0,4.19-1.31,4.19-3.63v-.18c0-2.36-1.28-3.59-4.45-3.59h-3.48v7.39h3.75ZM176.32,128.76c2.82,0,3.88-.96,3.88-3.19v-.18c0-2.14-1.15-3.11-3.88-3.11h-3.44v6.47h3.44ZM164.06,116.34h14.07c7.45,0,10.63,3.33,10.63,8.18v.18c0,3.5-1.81,5.82-5.34,6.74,3.88.66,6.31,2.98,6.31,7.31v.18c0,5.6-3.66,8.71-11.47,8.71h-14.2v-31.28Z" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            <path id="Fill-8" d="M192.15,124.74h7.89v4.55c1.46-3.41,3.88-4.9,7.45-4.86v7.31c-4.81-.13-7.45,1.36-7.45,5.03v10.85h-7.89v-22.88Z" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            <g mask="url(#mask)">
+              <path id="Fill-10" d="M209.91,147.62h7.89v-22.88h-7.89v22.88ZM209.52,118.53c0-2.32,1.85-4.07,4.32-4.07s4.37,1.75,4.37,4.07-1.9,4.03-4.37,4.03-4.32-1.71-4.32-4.03h0Z" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            </g>
+            <g mask="url(#mask-1)">
+              <path id="Fill-12" d="M220.27,140.36h7.28c.26,1.66,1.01,2.58,3.26,2.58,1.94,0,2.82-.74,2.82-1.88s-1.1-1.62-4.28-2.06c-6.17-.79-8.78-2.58-8.78-7.35,0-5.08,4.54-7.53,9.88-7.53,5.69,0,9.66,1.93,10.19,7.39h-7.14c-.31-1.53-1.15-2.27-2.95-2.27s-2.6.74-2.6,1.79,1.06,1.53,3.88,1.88c6.39.79,9.48,2.45,9.48,7.35,0,5.42-4.06,7.87-10.45,7.87s-10.41-2.71-10.58-7.79" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            </g>
+            <g mask="url(#mask-2-3)">
+              <path id="Fill-13" d="M245.04,140.27v-10.19h-2.78v-5.34h2.78v-4.77h7.89v4.77h4.54v5.34h-4.54v9.45c0,1.66.84,2.41,2.34,2.41.88,0,1.54-.13,2.25-.39v5.95c-1.01.26-2.51.66-4.36.66-5.21,0-8.12-2.49-8.12-7.88" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            </g>
+            <g mask="url(#mask-3)">
+              <path id="Fill-14" d="M276.03,136.33v-.35c0-3.85-1.54-5.99-4.54-5.99s-4.59,2.06-4.59,5.91v.35c0,3.94,1.54,6.08,4.59,6.08s4.54-2.19,4.54-5.99M258.83,136.46v-.35c0-7.35,5.51-11.99,12.66-11.99s12.57,4.51,12.57,11.77v.35c0,7.44-5.51,11.9-12.61,11.9s-12.61-4.29-12.61-11.68" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            </g>
+            <g mask="url(#mask-4)">
+              <polygon id="Fill-15" points="286.73 147.62 294.58 147.62 294.58 116.33 286.73 116.33 286.73 147.62" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            </g>
+            <g mask="url(#mask-5)">
+              <polygon id="Fill-16" points="245.86 103.98 245.86 98.29 253.98 98.29 256.04 98.29 256.04 91.91 253.98 91.91 245.86 91.91 245.86 86.53 258.65 86.53 258.65 79.61 236.86 79.61 236.86 110.89 259.35 110.89 259.35 103.98 245.86 103.98" fill="#fdfdfd" fill-rule="evenodd" stroke-width="0"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
