@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The 21st CLC | Chris Whiteley — Executive Coaching &amp; Leading Healthy Teams</title>
+  <meta
+    name="description"
+    content="1-to-1 Executive &amp; Lonely Leader Coaching, Leading Healthy Teams 12-module programme, and SDI Relationship Intelligence led by Chris Whiteley (Warrington, UK)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Work+Sans:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Montserrat"', "system-ui", "sans-serif"],
+            sans: ['"Inter"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --clc-navy-950: #0e0e2c;
+      --clc-navy-900: #16163f;
+      --clc-violet-600: #5b2399;
+      --clc-lilac-300: #d8c7ff;
+      --clc-lilac-100: #f5eeff;
+      --clc-canvas: #ffffff;
+    }
+
+    body {
+      background-color: var(--clc-canvas);
+      color: #0f1024;
+      font-family: "Inter", system-ui, sans-serif;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: "Montserrat", system-ui, sans-serif;
+    }
+
+    ::selection {
+      background-color: var(--clc-lilac-300);
+      color: var(--clc-navy-950);
+    }
+  </style>
+</head>
+<body class="bg-white text-[#0F1024] antialiased">
+
+  <!-- ── DEEP NAVY HEADER + STANDARD VISIBLE MENU BAR ───────────────────── -->
+  <header class="sticky top-0 z-40 bg-[#16163F] border-b border-white/10 text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="shrink-0 flex flex-col justify-center rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D8C7FF]" aria-label="The 21st Century Leadership Company Home">
+        <span class="text-[22px] sm:text-2xl font-semibold tracking-[-0.02em] text-white leading-none" style="font-family: 'Work Sans', sans-serif;">
+          The 21st CLC
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-[#E2DBFF]">
+        <a href="#top" class="whitespace-nowrap text-[#D8C7FF] hover:text-white transition-colors py-2">Home</a>
+        <a href="#services" data-nav-pillar="lonely-leader" class="whitespace-nowrap hover:text-[#D8C7FF] transition-colors py-2">Coaching</a>
+        <a href="#services" data-nav-pillar="lht-programme" class="whitespace-nowrap hover:text-[#D8C7FF] transition-colors py-2">LHT Programme</a>
+        <a href="#case-studies" class="whitespace-nowrap hover:text-[#D8C7FF] transition-colors py-2">Case Studies</a>
+        <a href="#meet-chris" class="whitespace-nowrap hover:text-[#D8C7FF] transition-colors py-2">Meet Chris</a>
+        <a href="#testimonials" class="whitespace-nowrap hover:text-[#D8C7FF] transition-colors py-2">Testimonials</a>
+        <a href="#insights" class="whitespace-nowrap hover:text-[#D8C7FF] transition-colors py-2">Insights</a>
+        <a href="#contact-form" class="whitespace-nowrap px-5 py-2 rounded-full bg-[#D8C7FF] hover:bg-white text-[#0E0E2C] font-bold transition-colors">
+          Contact
+        </a>
+      </nav>
+
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+        class="cursor-pointer lg:hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-white/20 text-white hover:bg-white/10 text-sm font-medium transition-colors"
+      >
+        <span id="menu-btn-label">Menu</span>
+        <i id="menu-btn-icon" data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="hidden lg:hidden bg-[#0E0E2C] border-t border-white/10 px-5 py-5">
+      <nav aria-label="Mobile navigation" class="flex flex-col space-y-1 text-base font-medium text-white">
+        <a href="#top" class="drawer-link px-3 py-2.5 rounded-xl text-[#D8C7FF] hover:bg-white/10">Home</a>
+        <a href="#services" data-nav-pillar="lonely-leader" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Lonely Leader Coaching</a>
+        <a href="#services" data-nav-pillar="lht-programme" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Leading Healthy Teams</a>
+        <a href="#services" data-nav-pillar="sdi-workshops" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Relationship Intelligence (SDI)</a>
+        <a href="#case-studies" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Case Studies</a>
+        <a href="#meet-chris" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Meet Chris Whiteley</a>
+        <a href="#testimonials" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Testimonials</a>
+        <a href="#insights" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">LHT Toolkit &amp; Insights</a>
+        <a href="#contact-form" class="drawer-link mt-2 px-4 py-3 rounded-xl bg-[#D8C7FF] hover:bg-white text-[#0E0E2C] text-center font-bold">
+          Book a Discovery Call
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ── SECTION 1: CLEAN, BREATHABLE HERO ─────────────────────────────── -->
+    <section class="bg-white pt-10 pb-14 lg:pt-14 lg:pb-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+          <div class="lg:col-span-6 space-y-7">
+            <h1 class="text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-[#16163F] tracking-tight leading-[1.08]">
+              Confident Leaders. Healthy, Aligned Teams.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              1-to-1 executive coaching for <strong class="font-semibold text-[#16163F]">Lonely Leaders</strong> and
+              the proven <strong class="font-semibold text-[#16163F]">Leading Healthy Teams</strong> programme — led by
+              <strong class="font-semibold text-[#16163F]">Chris Whiteley</strong>, former Siemens Major Projects Financial Director.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a
+                href="#contact-form"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#16163F] hover:bg-[#5B2399] text-white font-semibold text-sm sm:text-base shadow-sm transition-colors"
+              >
+                <span>Book a Discovery Call</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#services"
+                data-nav-pillar="lht-programme"
+                class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-[#FAF8FF] text-[#16163F] font-semibold text-sm sm:text-base border border-slate-200 transition-colors"
+              >
+                <span>Explore LHT Programme</span>
+              </a>
+            </div>
+
+            <div class="pt-6 border-t border-slate-100 grid grid-cols-3 gap-6 max-w-lg">
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#16163F] font-display">21 Yrs</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Siemens pedigree</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#16163F] font-display">2007</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Coaching since</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#5B2399] font-display">+12.3%</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Engagement lift</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative max-w-xl mx-auto lg:ml-auto">
+              <div class="relative rounded-3xl overflow-hidden bg-[#16163F] aspect-[4/4] sm:aspect-[5/4.4] shadow-[0_24px_60px_-24px_rgba(22,22,63,0.28)]">
+                <img
+                  src="../../assets/the21stclc/chris-bio.jpg"
+                  alt="Chris Whiteley facilitating a Leading Healthy Teams leadership workshop"
+                  class="w-full h-full object-cover object-[58%_25%]"
+                />
+
+                <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0E0E2C]/95 via-[#0E0E2C]/60 to-transparent z-20" aria-hidden="true"></div>
+
+                <div class="absolute bottom-5 left-6 z-30 text-white max-w-[52%]">
+                  <p class="text-lg font-bold leading-tight font-display">Chris Whiteley</p>
+                  <p class="text-xs text-[#E2DBFF] mt-0.5">Managing Director • Warrington, UK</p>
+                </div>
+              </div>
+
+              <button
+                id="hero-watch-btn"
+                type="button"
+                class="cursor-pointer sm:absolute sm:-bottom-5 sm:right-5 mt-4 sm:mt-0 z-30 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(22,22,63,0.18)] flex items-center gap-3 hover:border-[#16163F]/30 transition-colors w-full sm:w-auto"
+              >
+                <span class="w-10 h-10 rounded-full bg-[#16163F] text-[#D8C7FF] flex items-center justify-center shrink-0">
+                  <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5"></i>
+                </span>
+                <span class="text-left">
+                  <span class="block text-sm font-bold text-[#16163F]">Watch Chris's Interview</span>
+                  <span class="block text-xs text-slate-500">Leading People in an AI Era</span>
+                </span>
+              </button>
+
+              <div class="hidden sm:flex absolute top-5 -left-6 z-30 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(22,22,63,0.16)] items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#F5EEFF] text-[#5B2399] flex items-center justify-center shrink-0">
+                  <i data-lucide="award" class="w-5 h-5"></i>
+                </span>
+                <div>
+                  <p class="text-xs font-bold text-[#16163F]">Lonely Leader Specialist</p>
+                  <p class="text-[11px] text-slate-500">SDI Certified • Ex-Siemens FD</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: CLEAN TRUSTED LOGOS & CASE STUDIES ──────────────────── -->
+    <section id="case-studies" aria-label="Enterprise clients and case studies" class="bg-[#FAF9FD] border-y border-slate-100 py-12">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-7">
+          <p class="text-sm font-semibold text-slate-700">
+            Trusted by leaders across engineering, infrastructure, finance, and manufacturing
+          </p>
+          <button
+            id="toggle-cases-btn"
+            type="button"
+            aria-expanded="true"
+            class="cursor-pointer self-start sm:self-auto inline-flex items-center gap-1.5 text-xs font-semibold text-[#16163F] hover:text-[#5B2399] transition-colors"
+          >
+            <span id="toggle-cases-label">Show compact logo bar</span>
+            <i id="toggle-cases-chevron" data-lucide="chevron-down" class="w-4 h-4 rotate-180 transition-transform"></i>
+          </button>
+        </div>
+
+        <div id="partner-logos-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-6"></div>
+        <div id="case-studies-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 pt-2"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: CLEAN 3-PILLAR PRACTICE EXPLORER ─────────────────────── -->
+    <section id="services" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#16163F] tracking-tight">
+            Developing your people &amp; growing your business
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
+            From confidential 1-to-1 support for isolated senior leaders to structured 12-module
+            team rollouts—select a practice area below.
+          </p>
+        </div>
+
+        <div id="pillar-cards" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        <div id="pillar-detail-panel" class="mt-8 rounded-3xl bg-[#FAF9FD] border border-slate-200/80 p-6 sm:p-10"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: MEASURABLE OUTCOMES (NAVY BAND) ──────────────────────── -->
+    <section id="impact" class="bg-[#16163F] text-white py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Commercial realism meets behavioural psychology
+          </h2>
+          <p class="mt-3 text-base text-[#E2DBFF] leading-relaxed">
+            Grounded in 21 years inside Siemens Major Projects before launching The 21st CLC in
+            2007—no abstract corporate theory, just measurable leadership and team shifts.
+          </p>
+        </div>
+
+        <div id="impact-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: MEET CHRIS WHITELEY & VIDEO INTERVIEW ────────────────── -->
+    <section id="meet-chris" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-[#16163F] tracking-tight">Meet Chris Whiteley</h2>
+              <p class="mt-2 text-base font-medium text-slate-600">
+                Managing Director &amp; Lonely Leader Coach • Coaching Senior Leaders Since 2007
+              </p>
+            </div>
+
+            <div class="inline-flex flex-wrap gap-1.5 p-1 rounded-full bg-slate-100" role="tablist" aria-label="Chris Whiteley background tabs">
+              <button type="button" data-chris-tab="story" class="chris-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#16163F] text-white transition-colors">Why I Coach</button>
+              <button type="button" data-chris-tab="pedigree" class="chris-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#16163F] transition-colors">Siemens &amp; Pedigree</button>
+              <button type="button" data-chris-tab="lonely-leader" class="chris-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#16163F] transition-colors">Lonely Leaders</button>
+            </div>
+
+            <div id="chris-tab-content" class="text-base text-slate-600 leading-relaxed min-h-[104px]"></div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                id="chris-book-btn"
+                type="button"
+                class="cursor-pointer inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#16163F] hover:bg-[#5B2399] text-white text-sm font-semibold transition-colors"
+              >
+                <span>Speak with Chris</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <a
+                href="https://www.linkedin.com/in/chriswhiteleyleadershipcoach/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-slate-200 hover:bg-slate-50 text-sm font-semibold text-[#16163F] transition-colors"
+              >
+                <i data-lucide="linkedin" class="w-4 h-4 text-[#0A66C2]"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-3xl border border-slate-200 bg-[#16163F] overflow-hidden shadow-[0_20px_50px_-24px_rgba(22,22,63,0.25)]">
+              <div id="video-poster" class="relative aspect-video group bg-[#16163F]">
+                <img
+                  src="../../assets/the21stclc/video-thumb-chris.jpg"
+                  alt="Chris Whiteley — Leading People Is Becoming A Dying Art interview thumbnail"
+                  class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                />
+                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0E0E2C]/95 via-[#16163F]/55 to-transparent" aria-hidden="true"></div>
+                <div class="absolute top-4 left-4">
+                  <span class="px-3 py-1 rounded-full bg-[#16163F]/90 backdrop-blur-sm text-xs font-semibold text-[#D8C7FF] border border-white/15">
+                    Podcast Feature
+                  </span>
+                </div>
+                <div class="absolute inset-0 p-5 sm:p-6 flex flex-col justify-end text-white">
+                  <div class="flex items-center gap-4">
+                    <button
+                      id="play-video-btn"
+                      type="button"
+                      aria-label="Play interview: Leading People Is Becoming A Dying Art with Chris Whiteley"
+                      class="cursor-pointer w-14 h-14 rounded-full bg-[#D8C7FF] hover:bg-white text-[#0E0E2C] flex items-center justify-center shadow-lg transition-all hover:scale-105 shrink-0"
+                    >
+                      <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5"></i>
+                    </button>
+                    <div>
+                      <p class="text-base sm:text-lg font-bold leading-snug font-display">Leading People Is Becoming A Dying Art</p>
+                      <p class="text-xs sm:text-sm text-[#E2DBFF]">Chris Whiteley on Lonely Leaders, Siemens &amp; Human Leadership</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="video-frame-wrap" class="hidden relative aspect-video bg-black"></div>
+              <div id="video-close-bar" class="hidden px-6 py-3 bg-[#0E0E2C] flex items-center justify-between text-xs text-[#E2DBFF]">
+                <span>Chris Whiteley — The 21st CLC</span>
+                <button id="close-video-btn" type="button" class="cursor-pointer text-[#D8C7FF] hover:text-white font-semibold">Close Video</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6: CLIENT VOICES (SOFT LILAC BAND) ──────────────────────── -->
+    <section id="testimonials" class="py-16 lg:py-24 bg-[#F5EEFF] border-y border-[#E6D9FC]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#16163F] tracking-tight">Client Voices</h2>
+            <p className="mt-2 text-base text-slate-700">Direct endorsements from Project Directors, MDs, and Heads of Sales.</p>
+          </div>
+          <div class="flex flex-wrap md:flex-nowrap md:shrink-0 gap-2" role="group" aria-label="Filter testimonials by focus">
+            <button type="button" data-t-filter="All" class="t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold bg-[#16163F] text-white border border-[#16163F]">All</button>
+            <button type="button" data-t-filter="Leadership & Engagement" class="t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold bg-white text-[#16163F] border border-slate-200 hover:bg-slate-50">Leadership</button>
+            <button type="button" data-t-filter="Operational Transformation" class="t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold bg-white text-[#16163F] border border-slate-200 hover:bg-slate-50">Operations &amp; ROI</button>
+          </div>
+        </div>
+
+        <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 7: LHT BRONZE TOOLKIT & INSIGHTS BANNER ─────────────────── -->
+    <section id="insights" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-8">
+        <div class="rounded-3xl bg-[#16163F] text-white overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 p-8 sm:p-12 space-y-6">
+              <span class="inline-flex items-center gap-2 text-xs font-semibold text-[#D8C7FF]">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                <span>Bronze Package • In-House Team Solution</span>
+              </span>
+              <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
+                The LHT Toolkit (£399) — Self-Paced Team Effectiveness
+              </h2>
+              <p class="text-base text-[#E2DBFF] leading-relaxed max-w-xl">
+                Designed for internal leaders ready to elevate team dynamics in-house: includes
+                12 months online Team Performance Survey access for up to 10 people, 37 activity
+                cards, and guided facilitation logs.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <button
+                  id="toolkit-enquire-btn"
+                  type="button"
+                  class="cursor-pointer inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#D8C7FF] hover:bg-white text-[#0E0E2C] font-bold text-sm transition-colors"
+                >
+                  <span>Enquire About LHT Toolkit (£399)</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+                <a
+                  href="https://www.the21stclc.com/blog"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full border border-white/25 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
+                >
+                  <span>Read Leadership Insights</span>
+                  <i data-lucide="external-link" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-5 bg-[#FAF9FD] p-6 sm:p-8 flex items-center justify-center self-stretch">
+              <img
+                src="../../assets/the21stclc/lht-graphic.png"
+                alt="The 21st Century Leadership Company's Leading Healthy Teams Activity Toolkit"
+                class="w-full max-w-xs h-auto object-contain drop-shadow-md"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div id="insights-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 8: CLEAN PARTNERSHIP & DISCOVERY FORM ───────────────────── -->
+    <section id="contact-form" class="py-16 lg:py-24 bg-[#FAF9FD] border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-[#16163F] tracking-tight">Start a confidential conversation</h2>
+              <p class="mt-3 text-base text-slate-600 leading-relaxed">
+                Speak directly with Chris Whiteley regarding 1-to-1 Lonely Leader executive
+                coaching, Leading Healthy Teams cohorts, SDI assessments, or the £399 Toolkit.
+              </p>
+            </div>
+
+            <div class="space-y-4 text-sm text-slate-700 pt-2">
+              <div class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="w-4 h-4 text-[#16163F] shrink-0 mt-1"></i>
+                <span>Chapel Lane, Stockton Heath, Warrington, Cheshire WA4 6LL, UK</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i data-lucide="mail" class="w-4 h-4 text-[#16163F] shrink-0"></i>
+                <a href="mailto:enquiries@the21stclc.com" class="font-medium hover:text-[#5B2399]">enquiries@the21stclc.com</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <i data-lucide="phone" class="w-4 h-4 text-[#16163F] shrink-0"></i>
+                <a href="tel:+447796177120" class="font-medium hover:text-[#5B2399]">+44 7796 177120</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-10 shadow-[0_20px_50px_-24px_rgba(22,22,63,0.1)]">
+              <div id="form-success-box" class="hidden py-8 text-center space-y-4">
+                <div class="w-14 h-14 rounded-full bg-[#F5EEFF] text-[#5B2399] flex items-center justify-center mx-auto">
+                  <i data-lucide="check-circle-2" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-[#16163F]">Discovery Request Prepared</h3>
+                <p id="form-success-msg" class="text-sm sm:text-base text-slate-600 max-w-md mx-auto leading-relaxed">
+                  Thank you, <strong id="success-name" class="text-[#16163F]"></strong>. Your enquiry for
+                  <strong id="success-service"></strong> is ready to send directly to Chris Whiteley.
+                </p>
+                <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+                  <a
+                    id="form-mailto-link"
+                    href="mailto:enquiries@the21stclc.com"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#16163F] hover:bg-[#5B2399] text-white font-semibold text-sm transition-colors"
+                  >
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    <span>Send to enquiries@the21stclc.com</span>
+                  </a>
+                  <button
+                    id="form-reset-btn"
+                    type="button"
+                    class="cursor-pointer px-5 py-3 rounded-full border border-slate-200 hover:bg-slate-50 text-sm font-semibold text-[#16163F]"
+                  >
+                    Send Another
+                  </button>
+                </div>
+              </div>
+
+              <form id="discovery-form" novalidate class="space-y-5">
+                <div id="form-error-box" role="alert" class="hidden rounded-xl bg-red-50 border border-red-200 p-4 text-sm text-red-900 space-y-1">
+                  <div class="flex items-center gap-2 font-bold">
+                    <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+                    <span>Please complete the required fields:</span>
+                  </div>
+                  <ul id="form-error-list" class="list-disc pl-5 text-xs space-y-0.5"></ul>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="clc-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                    <input id="clc-name" type="text" required placeholder="Graham Hill" class="w-full rounded-xl bg-[#FAF9FD] text-[#0F1024] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#16163F] focus:bg-white" />
+                  </div>
+                  <div>
+                    <label for="clc-company" class="block text-xs font-semibold text-slate-700 mb-1.5">Organisation *</label>
+                    <input id="clc-company" type="text" required placeholder="Company Name" class="w-full rounded-xl bg-[#FAF9FD] text-[#0F1024] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#16163F] focus:bg-white" />
+                  </div>
+                  <div>
+                    <label for="clc-position" class="block text-xs font-semibold text-slate-700 mb-1.5">Role / Position *</label>
+                    <input id="clc-position" type="text" required placeholder="Managing Director / HR Lead" class="w-full rounded-xl bg-[#FAF9FD] text-[#0F1024] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#16163F] focus:bg-white" />
+                  </div>
+                  <div>
+                    <label for="clc-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Work Email *</label>
+                    <input id="clc-email" type="email" required placeholder="name@company.co.uk" class="w-full rounded-xl bg-[#FAF9FD] text-[#0F1024] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#16163F] focus:bg-white" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="clc-service" class="block text-xs font-semibold text-slate-700 mb-1.5">Programme of Interest</label>
+                  <select id="clc-service" class="w-full rounded-xl bg-[#FAF9FD] text-[#0F1024] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#16163F] focus:bg-white">
+                    <option value="1-to-1 Executive & Lonely Leader Coaching">1-to-1 Executive &amp; Lonely Leader Coaching</option>
+                    <option value="Leading Healthy Teams (LHT) Programme">Leading Healthy Teams (LHT) Programme</option>
+                    <option value="Relationship Intelligence (SDI) & Workshops">Relationship Intelligence (SDI) &amp; Workshops</option>
+                    <option value="LHT Toolkit — Self-Paced Team Package (£399)">LHT Toolkit — Self-Paced Team Package (£399)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="clc-notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Context or Goals (Optional)</label>
+                  <textarea id="clc-notes" rows="3" placeholder="Share team size, leadership priorities, or preferred timing..." class="w-full rounded-xl bg-[#FAF9FD] text-[#0F1024] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#16163F] focus:bg-white"></textarea>
+                </div>
+
+                <button type="submit" class="cursor-pointer inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#16163F] hover:bg-[#5B2399] text-white font-semibold text-sm sm:text-base transition-colors shadow-sm">
+                  <span>Request Discovery Call</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── CLEAN NAVY FOOTER ──────────────────────────────────────────────── -->
+  <footer class="bg-[#0E0E2C] text-[#E2DBFF] py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+      <div>
+        <span class="text-xl font-semibold tracking-[-0.02em] text-white" style="font-family: 'Work Sans', sans-serif;">
+          The 21st CLC
+        </span>
+        <p class="text-xs text-slate-400 mt-1.5">Chapel Lane, Stockton Heath, Warrington, Cheshire WA4 6LL, UK</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-5 text-xs font-medium">
+        <a href="https://www.linkedin.com/in/chriswhiteleyleadershipcoach/" target="_blank" rel="noopener noreferrer" class="hover:text-[#D8C7FF]">LinkedIn</a>
+        <a href="https://www.the21stclc.com/blog" target="_blank" rel="noopener noreferrer" class="hover:text-[#D8C7FF]">Insights Blog</a>
+        <a href="https://www.the21stclc.com/product-page/lht-toolkit-survey" target="_blank" rel="noopener noreferrer" class="hover:text-[#D8C7FF]">LHT Toolkit (£399)</a>
+        <a href="mailto:enquiries@the21stclc.com" class="hover:text-[#D8C7FF]">enquiries@the21stclc.com</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <span>© 2007–2026 The 21st Century Leadership Company.</span>
+      <div class="flex items-center gap-4">
+        <button id="footer-audit-btn" type="button" class="cursor-pointer text-[#D8C7FF] hover:underline">
+          View Redesign Audit Notes
+        </button>
+        <span>•</span>
+        <span>Initial concept by <a href="https://miskathossain.net" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">Miskat Hossain</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── MODAL: SITE AUDIT & REDESIGN NOTES ────────────────────────────── -->
+  <div id="audit-modal" role="dialog" aria-modal="true" aria-labelledby="audit-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+    <div class="bg-white text-[#0F1024] rounded-2xl border border-slate-200 max-w-3xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-[#16163F] text-white px-6 py-4 flex items-center justify-between gap-4">
+        <div>
+          <h3 id="audit-modal-title" class="text-lg font-bold">The 21st CLC — Site Audit &amp; Redesign Notes</h3>
+          <p class="text-xs text-[#D8C7FF]">Prepared by Miskat Hossain from a live audit of the21stclc.com</p>
+        </div>
+        <button id="close-audit-btn" type="button" aria-label="Close site audit modal" class="cursor-pointer p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="audit-modal-body" class="p-6 space-y-4"></div>
+    </div>
+  </div>
+
+  <script>
+    const PARTNER_LOGOS = [
+      { name: "Siemens", src: "../../assets/the21stclc/logos/siemens.jpg" },
+      { name: "Shell", src: "../../assets/the21stclc/logos/shell.jpg" },
+      { name: "Chubb", src: "../../assets/the21stclc/logos/chubb.jpg" },
+      { name: "Ramboll", src: "../../assets/the21stclc/logos/ramboll.jpg" },
+      { name: "MoltexFLEX", src: "../../assets/the21stclc/logos/moltexflex.jpg" },
+      { name: "Co-op", src: "../../assets/the21stclc/logos/coop.png" }
+    ];
+
+    const CLIENT_CASE_STUDIES = [
+      { client: "Siemens Digital Industries", sector: "Industrial Technology", metricBadge: "Sales Leadership Alignment", summary: "Blended online and face-to-face Leading Healthy Teams cohort uniting senior sales leaders around collaboration, mentoring, and sustainability goals.", image: "../../assets/the21stclc/case-siemens.webp", liveUrl: "https://www.the21stclc.com/siemens-case-study" },
+      { client: "Chubb Fire & Security", sector: "Safety & Infrastructure", metricBadge: "26 HPC Leaders Coached", summary: "Multi-stage programme for 26 Hinkley Point C project members combining SDI Relationship Intelligence, two immersive team workshops, and the LHT Toolkit.", image: "../../assets/the21stclc/case-chubb.png", liveUrl: "https://www.the21stclc.com/chubb-case-study" },
+      { client: "Ramboll UK Finance", sector: "Engineering Consultancy", metricBadge: "+12.3% Engagement Lift", summary: "London Finance department engagement initiative that reduced staff turnover, lifted engagement by 12.3%, and created a shared language for solving team friction.", image: "../../assets/the21stclc/case-ramboll.png", liveUrl: "https://www.the21stclc.com/ramboll-case-study" },
+      { client: "Advanced Manufacturing Services", sector: "Electronics Manufacturing", metricBadge: "Scale-Up Turnaround", summary: "Practical leadership mentoring, conflict workshops, and wellbeing realignment guiding AMS from high-pressure firefighting after an overnight order surge to cohesive execution.", image: "../../assets/the21stclc/workshop-chris.jpg", liveUrl: "https://www.the21stclc.com/ams-case-study" },
+      { client: "Cortech Developments", sector: "Security Software", metricBadge: "32-Strong Team Program", summary: "Operations leadership transformation equipping a 32-person technical team with measurable bottom-line efficiency and stronger cross-team dynamics.", image: "../../assets/the21stclc/case-cortech.jpg", liveUrl: "https://www.the21stclc.com/cortech-case-study" },
+      { client: "MoltexFLEX", sector: "Clean Nuclear Energy", metricBadge: "Executive & Scientist Cohesion", summary: "Extended coaching, team surveys, and relationship intelligence aligning Warrington nuclear scientists and senior leaders around a performance mindset.", image: "../../assets/the21stclc/case-moltexflex.jpg", liveUrl: "https://www.the21stclc.com/moltexflex-case-study" }
+    ];
+
+    const PRACTICE_PILLARS = [
+      {
+        id: "lonely-leader",
+        number: "01",
+        shortTitle: "Executive Coaching",
+        title: "1-to-1 Executive & Lonely Leader Coaching",
+        icon: "compass",
+        tagline: "A confidential commercial sounding board for Managing Directors, CEOs, and senior leaders navigating high-stakes decisions alone.",
+        modules: [
+          { name: "Confidential Boardroom Sounding Board", detail: "Challenge assumptions safely away from internal board or team politics." },
+          { name: "Commercial & People Clarity", detail: "21 years of Siemens P&L realism paired with modern emotional intelligence." },
+          { name: "Resilience & Burnout Prevention", detail: "Replace relentless firefighting with sustainable strategic leadership rhythms." }
+        ],
+        outcomes: [
+          "Clarity on tough people, succession, and commercial decisions",
+          "Stronger executive presence without isolation at the top",
+          "Tailored 1-to-1 cadence online or face-to-face across the UK"
+        ],
+        formOption: "1-to-1 Executive & Lonely Leader Coaching"
+      },
+      {
+        id: "lht-programme",
+        number: "02",
+        shortTitle: "Leading Healthy Teams",
+        title: "Leading Healthy Teams (LHT) — 12-Module Programme",
+        icon: "users",
+        tagline: "Two structured 6-module tracks uniting leader mindset and team execution, backed by live diagnostic surveys.",
+        modules: [
+          { name: "Track 1: Inspirational & Effective Leadership", detail: "6 modules covering purpose & goals, performance mindset, relationships & communication, engagement, and managing performance." },
+          { name: "Track 2: Team Engagement & Performance", detail: "6 modules building wellbeing, emotional intelligence, collaboration, and sustained accountability across the team." },
+          { name: "Blended Surveys & Guided Activities", detail: "Immediate team survey diagnostics pinpoint where alignment and trust are breaking down." }
+        ],
+        outcomes: [
+          "Measurable engagement uplift (12.3% recorded in Ramboll Finance)",
+          "Reduced staff turnover and cross-department silos",
+          "Measured follow-through via leader-led activities and coach check-ins"
+        ],
+        formOption: "Leading Healthy Teams (LHT) Programme"
+      },
+      {
+        id: "sdi-workshops",
+        number: "03",
+        shortTitle: "Relationship Intelligence (SDI)",
+        title: "Relationship Intelligence (SDI) & Team Workshops",
+        icon: "layers",
+        tagline: "Evidence-based Strength Deployment Inventory assessments that decode core motives, strengths, and conflict triggers.",
+        modules: [
+          { name: "Strength Deployment Inventory (SDI)", detail: "Reveals how each leader operates when things go well—and when conflict hits." },
+          { name: "Live Conflict & Communication Labs", detail: "Interactive workshops turning friction between technical and commercial staff into trust." },
+          { name: "Shared Team Language", detail: "Gives every manager and specialist a neutral vocabulary to raise challenges openly." }
+        ],
+        outcomes: [
+          "De-escalates recurring workplace conflict before performance drops",
+          "Proven across 26-person project teams at Chubb Fire & Security",
+          "Self-paced £399 LHT Bronze Toolkit option also available for in-house rollout"
+        ],
+        formOption: "Relationship Intelligence (SDI) & Workshops"
+      }
+    ];
+
+    const IMPACT_METRICS = [
+      { value: "21 Yrs", label: "Siemens Corporate Pedigree", context: "Rose from trainee to Major Projects Financial Director before founding The 21st CLC." },
+      { value: "Since 2007", label: "Executive Coaching Practice", context: "Nearly two decades helping senior leaders step up without burning out." },
+      { value: "+12.3%", label: "Verified Engagement Lift", context: "Measurable improvement plus reduced staff turnover reported by Ramboll Finance." },
+      { value: "12 Modules", label: "Leading Healthy Teams Architecture", context: "Six leadership modules paired with six collective team performance modules." },
+      { value: "26+ Cohort", label: "Enterprise SDI Rollouts", context: "Tested in live infrastructure & manufacturing deployments including Chubb & AMS." },
+      { value: "£399", label: "Self-Paced LHT Toolkit", context: "Bronze in-house package with 12 months online survey access for 10 team members." }
+    ];
+
+    const CHRIS_TABS = {
+      story: '<p class="text-base text-slate-600 leading-relaxed">“After 21 years climbing the ladder at Siemens to Financial Director of the Major Projects Division, I realised something vital: <strong class="text-[#16163F]">people are far more interesting than spreadsheets.</strong> Since 2007 I\'ve dedicated The 21st CLC to helping leaders build self-awareness, trust, and healthy high-performing teams.”</p>',
+      pedigree: '<ul class="space-y-2.5 text-sm text-slate-700"><li class="flex items-start gap-2.5"><span class="text-[#5B2399] font-bold">✓</span><span>39+ years career journey — started as an 18-year-old apprentice while navigating dyslexia</span></li><li class="flex items-start gap-2.5"><span class="text-[#5B2399] font-bold">✓</span><span>21 years at Siemens PLC, rising to Financial Director of the Major Projects Division</span></li><li class="flex items-start gap-2.5"><span class="text-[#5B2399] font-bold">✓</span><span>Founded The 21st CLC in 2007 and launched the Leading Healthy Teams programme in 2021</span></li></ul>',
+      "lonely-leader": '<ul class="space-y-2.5 text-sm text-slate-700"><li class="flex items-start gap-2.5"><span class="text-[#5B2399] font-bold">✓</span><span>Confidential coaching space for senior leaders who feel isolated making high-stakes calls</span></li><li class="flex items-start gap-2.5"><span class="text-[#5B2399] font-bold">✓</span><span>Dismantles the myth that executives must always “tough it out” without trusted challenge</span></li><li class="flex items-start gap-2.5"><span class="text-[#5B2399] font-bold">✓</span><span>Addresses post-pandemic leadership drift as AI makes human people skills the true differentiator</span></li></ul>'
+    };
+
+    const TESTIMONIALS = [
+      { quote: "As a result of the employee engagement programme the department has managed to reduce staff turnover and increase engagement by 12.3%. It created a common language that the team could use to talk openly about challenges.", author: "Chris Scarr", role: "UK Head of Business Finance — Ramboll", category: "Leadership & Engagement", metric: "+12.3% Engagement" },
+      { quote: "There is a direct correlation between the work undertaken by The 21st CLC and the improvements in staff development, engagement, performance and customer delivery across our HPC project team.", author: "Graham Hill", role: "Project Director — Chubb Fire & Security", category: "Leadership & Engagement", metric: "HPC Project Rollout" },
+      { quote: "Our engagement with The 21st CLC has been incredibly rewarding for myself and every leader. The Leading Healthy Teams programme has built a better connection across the sales function at every level.", author: "Steve Hanslow", role: "Head of Vertical Sales — Siemens Digital Industries", category: "Leadership & Engagement", metric: "Sales Leadership" },
+      { quote: "Leading Healthy Teams and its series of interventions has been game-changing. The entire team is more connected, cohesive and happy, translating into improved productivity and performance.", author: "Richard Jones", role: "Managing Director — AMS Ltd", category: "Operational Transformation", metric: "MD Endorsement" },
+      { quote: "The 21st CLC delivered an outstanding leadership training program that has undeniably transformed my approach to leadership, with evident enhanced efficiency and bottom-line impact.", author: "John Hill", role: "Head of Operations — Cortech Developments", category: "Operational Transformation", metric: "32-Person Team ROI" },
+      { quote: "Leading Healthy Teams combination of dedicated coaching, relationship intelligence, problem-solving, surveys and assessments get to the very heart of your leadership challenges.", author: "Phil Quayle", role: "Lead Chemist — MoltexFLEX", category: "Operational Transformation" }
+    ];
+
+    const INSIGHTS = [
+      { title: "Leaders can prevent team burnout", summary: "Why practical people strategies beat reactive firefighting when workloads surge.", url: "https://www.the21stclc.com/post/leaders-can-prevent-team-burnout" },
+      { title: "Retaining top talent", summary: "Why hiring great people fails without clear growth paths, stay interviews, and 1-to-1 leadership.", url: "https://www.the21stclc.com/post/retaining-top-talent" },
+      { title: "Prioritising employee engagement", summary: "Practical steps senior managers can take to connect remote, hybrid, and technical teams.", url: "https://www.the21stclc.com/post/prioritising-employee-engagement" }
+    ];
+
+    const AUDIT = [
+      { area: "Mobile Responsiveness & Navigation", before: "Desktop 980px Wix layout rendered unbroken on 390px screens—overlapping 'The 21st CLC' logo over 'Home', clipping nav items with no mobile drawer, broken '/about' (404), and a password-walled 'Helpdesk' dead end.", after: "Fully responsive fluid grid with sticky #16163F navy header, crisp SVG crest logo, working mobile drawer, and conversion-focused links." },
+      { area: "Chris Whiteley & 'Lonely Leader' Authority", before: "Chris Whiteley's name, 21-year Siemens Financial Director pedigree, 2007 founding story, portrait, and 'Lonely Leader' focus were absent from the homepage.", after: "Positions Chris Whiteley upfront with studio portrait, Siemens-to-2007 story tabs, live AMS workshop photography, and YouTube interview embed." },
+      { area: "Broken Template Links, Typos & Lazy Blurs", before: "Case studies contained 'mailto:info@mysite.com', copy typos ('progamme', 'opitimse', 'each others back'), outdated 2024 footer, and blurred placeholders.", after: "Fixed direct contact links (+44 7796 177120 & enquiries@the21stclc.com), clean editorial copy, and fast local image assets." },
+      { area: "Proof Visibility & Offer Flow", before: "Quantified outcomes (+12.3% engagement at Ramboll, 26 coached at Chubb, 32 at Cortech, £399 LHT Toolkit) sat buried inside sliders or isolated subpages.", after: "Highlights verified metrics upfront, unifies 1-to-1 Coaching, LHT (12 modules), SDI, and £399 Toolkit into an interactive discovery funnel." }
+    ];
+
+    let activePillarId = "lonely-leader";
+    let showCases = true;
+    let activeTestimonialFilter = "All";
+
+    function renderLogosAndCases() {
+      document.getElementById("partner-logos-grid").innerHTML = PARTNER_LOGOS.map((l) => `
+        <div class="rounded-xl bg-white border border-slate-200/90 px-4 h-16 flex items-center justify-center" title="${l.name}">
+          <img src="${l.src}" alt="${l.name} logo" class="max-h-9 max-w-[120px] w-auto object-contain mix-blend-multiply" />
+        </div>
+      `).join("");
+
+      const grid = document.getElementById("case-studies-grid");
+      grid.classList.toggle("hidden", !showCases);
+      grid.innerHTML = CLIENT_CASE_STUDIES.map((cs) => `
+        <article class="rounded-2xl bg-white border border-slate-200/80 overflow-hidden shadow-[0_8px_24px_-14px_rgba(22,22,63,0.08)] flex flex-col justify-between">
+          <div>
+            <div class="relative h-40 bg-slate-100 overflow-hidden">
+              <img src="${cs.image}" alt="${cs.client}" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#16163F]/90 text-[#D8C7FF] text-[11px] font-semibold">${cs.metricBadge}</span>
+            </div>
+            <div class="p-5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-[#5B2399]">${cs.sector}</p>
+              <h3 class="text-base font-bold text-[#16163F] mt-1">${cs.client}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">${cs.summary}</p>
+            </div>
+          </div>
+          <div class="px-5 pb-4 pt-1">
+            <a href="${cs.liveUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#16163F] hover:text-[#5B2399]">
+              <span>Read full case study</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderPillars() {
+      const p = PRACTICE_PILLARS.find((x) => x.id === activePillarId) || PRACTICE_PILLARS[0];
+      document.getElementById("pillar-cards").innerHTML = PRACTICE_PILLARS.map((item) => {
+        const selected = item.id === p.id;
+        return `
+          <button type="button" data-pillar="${item.id}" class="cursor-pointer text-left rounded-3xl p-7 transition-all border flex flex-col justify-between ${selected ? "bg-[#16163F] text-white border-[#16163F] shadow-[0_18px_40px_-16px_rgba(22,22,63,0.32)]" : "bg-[#FAF9FD] text-[#16163F] border-slate-200/80 hover:border-slate-300 hover:bg-white"}">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded-2xl inline-flex items-center justify-center ${selected ? "bg-[#D8C7FF] text-[#16163F]" : "bg-white border border-slate-200 text-[#16163F]"}">
+                  <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+                </span>
+                <span class="text-xs font-bold ${selected ? "text-[#D8C7FF]" : "text-slate-400"}">${item.number}</span>
+              </div>
+              <h3 class="text-xl font-bold">${item.shortTitle}</h3>
+              <p class="mt-2.5 text-sm leading-relaxed ${selected ? "text-[#E2DBFF]" : "text-slate-600"}">${item.tagline}</p>
+            </div>
+            <div class="mt-6 pt-4 border-t flex items-center justify-between text-xs font-semibold ${selected ? "border-white/15 text-[#D8C7FF]" : "border-slate-200/80 text-[#16163F]"}">
+              <span>${selected ? "Selected practice" : "View framework"}</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("pillar-detail-panel").innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="text-2xl font-bold text-[#16163F]">${p.title}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              ${p.modules.map((m) => `
+                <div class="rounded-2xl bg-white border border-slate-200/80 p-4 space-y-1.5">
+                  <p class="text-sm font-bold text-[#16163F] leading-snug">${m.name}</p>
+                  <p class="text-xs text-slate-600 leading-relaxed">${m.detail}</p>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+          <div class="lg:col-span-5 space-y-4 lg:border-l lg:border-slate-200 lg:pl-8">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Measured Impact</p>
+            <ul class="space-y-2.5">
+              ${p.outcomes.map((o) => `<li class="flex items-start gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#5B2399] shrink-0 mt-0.5"></i><span>${o}</span></li>`).join("")}
+            </ul>
+            <button id="pillar-cta-btn" type="button" class="cursor-pointer mt-2 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#16163F] hover:bg-[#5B2399] text-white text-sm font-semibold transition-colors">
+              <span>Discuss ${p.shortTitle}</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll("[data-pillar]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activePillarId = btn.dataset.pillar;
+          renderPillars();
+        });
+      });
+      document.getElementById("pillar-cta-btn").onclick = () => scrollToFormWithService(p.formOption);
+      lucide.createIcons();
+    }
+
+    function renderImpactAndInsights() {
+      document.getElementById("impact-grid").innerHTML = IMPACT_METRICS.map((m) => `
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+          <p class="text-3xl sm:text-4xl font-extrabold text-[#D8C7FF] font-display">${m.value}</p>
+          <p class="text-sm sm:text-base font-bold text-white mt-2">${m.label}</p>
+          <p class="text-xs sm:text-sm text-[#E2DBFF] mt-1.5 leading-relaxed">${m.context}</p>
+        </div>
+      `).join("");
+
+      document.getElementById("insights-grid").innerHTML = INSIGHTS.map((post) => `
+        <a href="${post.url}" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-[#FAF9FD] border border-slate-200/80 p-6 hover:border-[#16163F]/30 hover:bg-white transition-all flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#5B2399]">Coach insight • Chris Whiteley</span>
+            <h3 class="text-lg font-bold text-[#16163F] mt-2 group-hover:text-[#5B2399] transition-colors">${post.title}</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">${post.summary}</p>
+          </div>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#16163F]">
+            <span>Read article</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </a>
+      `).join("");
+
+      document.getElementById("audit-modal-body").innerHTML = AUDIT.map((r) => `
+        <div class="rounded-xl border border-slate-200 bg-[#FAF9FD] p-4 space-y-2.5">
+          <p class="text-sm font-bold text-[#16163F]">${r.area}</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+            <div class="rounded-lg bg-red-50 border border-red-200/70 p-3 text-red-950">
+              <span class="block font-bold text-red-800 mb-1">Before (the21stclc.com)</span>
+              <p class="leading-relaxed">${r.before}</p>
+            </div>
+            <div class="rounded-lg bg-[#F5EEFF] border border-[#5B2399]/25 p-3 text-[#16163F]">
+              <span class="block font-bold text-[#5B2399] mb-1">After (Initial Direction)</span>
+              <p class="leading-relaxed">${r.after}</p>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderTestimonials() {
+      const items = activeTestimonialFilter === "All" ? TESTIMONIALS : TESTIMONIALS.filter((t) => t.category === activeTestimonialFilter);
+      document.getElementById("testimonials-grid").innerHTML = items.map((item) => `
+        <article class="bg-white rounded-3xl border border-[#E6D9FC] p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <i data-lucide="quote" class="w-5 h-5 text-[#5B2399]"></i>
+              ${item.metric ? `<span class="px-3 py-1 rounded-full bg-[#F5EEFF] text-[#5B2399] text-xs font-bold">${item.metric}</span>` : ""}
+            </div>
+            <blockquote class="text-sm sm:text-base text-[#0F1024] font-medium leading-relaxed">“${item.quote}”</blockquote>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100">
+            <p class="text-sm font-bold text-[#16163F]">${item.author}</p>
+            <p class="text-xs text-slate-600">${item.role}</p>
+          </div>
+        </article>
+      `).join("");
+      lucide.createIcons();
+    }
+
+    function scrollToFormWithService(serviceValue) {
+      const select = document.getElementById("clc-service");
+      if (select) select.value = serviceValue;
+      document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderLogosAndCases();
+      renderPillars();
+      renderImpactAndInsights();
+      renderTestimonials();
+      document.getElementById("chris-tab-content").innerHTML = CHRIS_TABS.story;
+      lucide.createIcons();
+
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const drawer = document.getElementById("mobile-drawer");
+      const menuLabel = document.getElementById("menu-btn-label");
+      const setMenuState = (open) => {
+        drawer.classList.toggle("hidden", !open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+        menuLabel.textContent = open ? "Close" : "Menu";
+      };
+      menuBtn.addEventListener("click", () => setMenuState(drawer.classList.contains("hidden")));
+
+      document.querySelectorAll("[data-nav-pillar]").forEach((el) => {
+        el.addEventListener("click", () => {
+          activePillarId = el.dataset.navPillar;
+          renderPillars();
+          setMenuState(false);
+        });
+      });
+      document.querySelectorAll(".drawer-link").forEach((el) => {
+        el.addEventListener("click", () => setMenuState(false));
+      });
+
+      document.getElementById("toggle-cases-btn").addEventListener("click", () => {
+        showCases = !showCases;
+        document.getElementById("toggle-cases-btn").setAttribute("aria-expanded", String(showCases));
+        document.getElementById("toggle-cases-label").textContent = showCases ? "Show compact logo bar" : "Explore all 6 client case studies";
+        document.getElementById("toggle-cases-chevron").classList.toggle("rotate-180", showCases);
+        renderLogosAndCases();
+        lucide.createIcons();
+      });
+
+      document.querySelectorAll(".chris-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".chris-tab-btn").forEach((b) => {
+            b.className = "chris-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#16163F] transition-colors";
+          });
+          btn.className = "chris-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#16163F] text-white transition-colors";
+          document.getElementById("chris-tab-content").innerHTML = CHRIS_TABS[btn.dataset.chrisTab];
+        });
+      });
+
+      document.querySelectorAll(".t-filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTestimonialFilter = btn.dataset.tFilter;
+          document.querySelectorAll(".t-filter-btn").forEach((b) => {
+            const active = b.dataset.tFilter === activeTestimonialFilter;
+            b.className = `t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold border transition-colors ${active ? "bg-[#16163F] text-white border-[#16163F]" : "bg-white text-[#16163F] border-slate-200 hover:bg-slate-50"}`;
+          });
+          renderTestimonials();
+        });
+      });
+
+      const poster = document.getElementById("video-poster");
+      const frameWrap = document.getElementById("video-frame-wrap");
+      const videoBar = document.getElementById("video-close-bar");
+      const startVideo = () => {
+        poster.classList.add("hidden");
+        frameWrap.classList.remove("hidden");
+        videoBar.classList.remove("hidden");
+        frameWrap.innerHTML = `<iframe src="https://www.youtube.com/embed/xX6grSR76Fc?autoplay=1&rel=0" title="Leading People Is Becoming A Dying Art — Chris Whiteley" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="w-full h-full border-0"></iframe>`;
+      };
+      document.getElementById("play-video-btn").addEventListener("click", startVideo);
+      document.getElementById("hero-watch-btn").addEventListener("click", () => {
+        document.getElementById("meet-chris")?.scrollIntoView({ behavior: "smooth", block: "center" });
+        startVideo();
+      });
+      document.getElementById("close-video-btn").addEventListener("click", () => {
+        frameWrap.innerHTML = "";
+        frameWrap.classList.add("hidden");
+        videoBar.classList.add("hidden");
+        poster.classList.remove("hidden");
+      });
+      document.getElementById("chris-book-btn").onclick = () => scrollToFormWithService("1-to-1 Executive & Lonely Leader Coaching");
+      document.getElementById("toolkit-enquire-btn").onclick = () => scrollToFormWithService("LHT Toolkit — Self-Paced Team Package (£399)");
+
+      const auditModal = document.getElementById("audit-modal");
+      document.getElementById("footer-audit-btn").addEventListener("click", () => auditModal.classList.remove("hidden"));
+      document.getElementById("close-audit-btn").addEventListener("click", () => auditModal.classList.add("hidden"));
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          auditModal.classList.add("hidden");
+          setMenuState(false);
+        }
+      });
+
+      const form = document.getElementById("discovery-form");
+      const errBox = document.getElementById("form-error-box");
+      const errList = document.getElementById("form-error-list");
+      const successBox = document.getElementById("form-success-box");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("clc-name").value.trim();
+        const company = document.getElementById("clc-company").value.trim();
+        const position = document.getElementById("clc-position").value.trim();
+        const email = document.getElementById("clc-email").value.trim();
+        const service = document.getElementById("clc-service").value;
+        const notes = document.getElementById("clc-notes").value.trim();
+
+        const errors = [];
+        if (!name) errors.push("Please enter your full name.");
+        if (!company) errors.push("Please enter your organisation.");
+        if (!position) errors.push("Please enter your role or position.");
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.push("Please enter a valid work email address.");
+
+        if (errors.length > 0) {
+          errList.innerHTML = errors.map((err) => `<li>${err}</li>`).join("");
+          errBox.classList.remove("hidden");
+          return;
+        }
+
+        errBox.classList.add("hidden");
+        form.classList.add("hidden");
+        successBox.classList.remove("hidden");
+        document.getElementById("success-name").textContent = name;
+        document.getElementById("success-service").textContent = service;
+        document.getElementById("form-mailto-link").href =
+          `mailto:enquiries@the21stclc.com?subject=${encodeURIComponent(`21st CLC Enquiry: ${service} — ${company}`)}&body=${encodeURIComponent(`Name: ${name}\nRole: ${position}\nOrganisation: ${company}\n\nNotes:\n${notes}`)}`;
+      });
+
+      document.getElementById("form-reset-btn").addEventListener("click", () => {
+        form.reset();
+        successBox.classList.add("hidden");
+        form.classList.remove("hidden");
+      });
+    });
+  </script>
+</body>
+</html>

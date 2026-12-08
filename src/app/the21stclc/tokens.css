@@ -1,0 +1,101 @@
+/* ============================================================================
+ * The 21st Century Leadership Company — Three-Layer Design Token System
+ * Layer 1: Primitive Tokens (Authentic Brand DNA: Deep Indigo Navy #16163F,
+ *          Midnight #0E0E2C, Royal Violet #5B2399, Soft Lilac #D8C7FF / #F5EEFF)
+ * Layer 2: Semantic Tokens (Purpose-based high-contrast aliases, WCAG AA/AAA)
+ * Layer 3: Component Tokens (Buttons, Cards, Inputs, Focus Rings, Selection)
+ * ========================================================================== */
+
+.clc-theme {
+  --font-clc-display: "Montserrat", var(--font-inter), "Segoe UI", system-ui, sans-serif;
+  --font-clc-body: var(--font-inter), "Segoe UI", system-ui, sans-serif;
+
+  /* ── Layer 1: Primitive Tokens ─────────────────────────────────────────── */
+  --clc-navy-950: #0e0e2c;
+  --clc-navy-900: #16163f; /* Official 21st CLC Primary */
+  --clc-navy-800: #22225a;
+  --clc-navy-700: #2f2f75;
+
+  --clc-lilac-300: #d8c7ff; /* High-contrast accent CTA on dark navy (>11:1 AAA) */
+  --clc-lilac-200: #e9dfff;
+  --clc-lilac-100: #f5eeff; /* Honors brand #F8F0FF soft lavender surface */
+
+  --clc-violet-700: #4c1d85;
+  --clc-violet-600: #5b2399; /* Accessible WCAG AA/AAA variant of brand #692AA9 */
+
+  --clc-emerald-700: #046c4e;
+  --clc-emerald-600: #057a55;
+  --clc-emerald-100: #e6f6f0;
+
+  --clc-slate-950: #0f1024;
+  --clc-slate-800: #1e223d;
+  --clc-slate-600: #474c6b;
+  --clc-slate-500: #646987;
+  --clc-slate-200: #e3e2ee;
+  --clc-slate-100: #f4f3fa;
+
+  --clc-white: #ffffff;
+  --clc-canvas: #faf9fd;
+
+  /* ── Layer 2: Semantic Tokens ──────────────────────────────────────────── */
+  --clc-bg-canvas: var(--clc-canvas);
+  --clc-bg-surface: var(--clc-white);
+  --clc-bg-navy: var(--clc-navy-900);
+  --clc-bg-navy-deep: var(--clc-navy-950);
+  --clc-bg-lilac-tint: var(--clc-lilac-100);
+
+  --clc-fg-primary: var(--clc-navy-900);
+  --clc-fg-body: var(--clc-slate-800);
+  --clc-fg-muted: var(--clc-slate-600);
+  --clc-fg-on-navy: var(--clc-white);
+  --clc-fg-on-navy-muted: #e2dbff;
+
+  --clc-accent-primary: var(--clc-navy-900);
+  --clc-accent-cta: var(--clc-navy-900);
+  --clc-accent-cta-hover: var(--clc-violet-600);
+  --clc-accent-lilac: var(--clc-lilac-300);
+
+  --clc-border-subtle: var(--clc-slate-200);
+  --clc-border-navy: rgba(216, 199, 255, 0.24);
+
+  /* ── Layer 3: Component Tokens ─────────────────────────────────────────── */
+  --clc-card-bg: var(--clc-bg-surface);
+  --clc-card-border: var(--clc-border-subtle);
+  --clc-card-radius: 1rem;
+  --clc-card-shadow: 0 12px 32px -12px rgba(22, 22, 63, 0.08);
+  --clc-focus-ring: 0 0 0 3px rgba(216, 199, 255, 0.65);
+}
+
+.clc-theme ::selection {
+  background-color: var(--clc-lilac-300);
+  color: var(--clc-navy-950);
+}
+
+/* Logo marquee animation with reduced-motion safeguard */
+@keyframes clc-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.clc-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: clc-marquee 30s linear infinite;
+}
+
+.clc-marquee-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clc-marquee-track {
+    animation: none !important;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+}

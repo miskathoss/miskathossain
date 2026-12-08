@@ -90,6 +90,23 @@ export function middleware(request: NextRequest) {
     }
   }
 
+  // Subdomain rewriting for The 21st Century Leadership Company
+  if (
+    hostname.startsWith("the21stclc.") ||
+    hostname.startsWith("chriswhiteley.")
+  ) {
+    if (
+      !pathname.startsWith("/_next") &&
+      !pathname.startsWith("/assets") &&
+      !pathname.startsWith("/api") &&
+      !pathname.startsWith("/the21stclc")
+    ) {
+      const url = request.nextUrl.clone();
+      url.pathname = `/the21stclc${pathname === "/" ? "" : pathname}`;
+      return NextResponse.rewrite(url);
+    }
+  }
+
   // Legacy route redirection
   if (pathname === "/INVESTMENT" || pathname === "/Investment") {
     const url = request.nextUrl.clone();
