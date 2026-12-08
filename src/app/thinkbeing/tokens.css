@@ -1,0 +1,71 @@
+/* ============================================================================
+ * Think Being® — Three-Layer Design Token System
+ * Layer 1: Primitive Tokens (Botanical Olive #667538, Deep Olive #2E3814,
+ *          Sage Tint #F3F5EC, High-Contrast Citron-Sage #E6ECAD)
+ * Layer 2: Semantic Tokens (WCAG AA/AAA readable combinations)
+ * Layer 3: Component Tokens
+ * ========================================================================== */
+
+.tb-theme {
+  --font-tb-display: "Mulish", var(--font-inter), "Segoe UI", system-ui, sans-serif;
+  --font-tb-body: "Mulish", var(--font-inter), "Segoe UI", system-ui, sans-serif;
+
+  /* ── Layer 1: Primitive Tokens ─────────────────────────────────────────── */
+  --tb-olive-950: #1f260c;
+  --tb-olive-900: #2e3814; /* High-contrast botanical olive surface */
+  --tb-olive-800: #465422;
+  --tb-olive-700: #667538; /* Official Think Being® Brand Olive */
+
+  --tb-citron-200: #e6ecad; /* High-contrast CTA on #2E3814 (>10:1 AAA) */
+  --tb-sage-100: #f3f5ec;
+  --tb-sage-50: #fafbf7;
+
+  --tb-ink-950: #161b0b;
+  --tb-ink-700: #464e34;
+  --tb-slate-200: #e2e6d8;
+  --tb-white: #ffffff;
+
+  /* ── Layer 2: Semantic Tokens ──────────────────────────────────────────── */
+  --tb-bg-canvas: var(--tb-white);
+  --tb-bg-tint: var(--tb-sage-50);
+  --tb-bg-section-sage: var(--tb-sage-100);
+  --tb-bg-olive-dark: var(--tb-olive-900);
+
+  --tb-fg-primary: var(--tb-olive-900);
+  --tb-fg-body: var(--tb-ink-700);
+  --tb-fg-on-dark: var(--tb-white);
+  --tb-fg-on-dark-muted: #e5ebd4;
+}
+
+.tb-theme ::selection {
+  background-color: var(--tb-citron-200);
+  color: var(--tb-olive-950);
+}
+
+@keyframes tb-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.tb-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: tb-marquee 40s linear infinite;
+}
+
+.tb-marquee-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tb-marquee-track {
+    animation: none !important;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+}

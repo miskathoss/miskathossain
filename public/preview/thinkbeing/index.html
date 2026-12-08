@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Think Being® | Kirsty Knowles — Executive Coaching &amp; Consulting</title>
+  <meta
+    name="description"
+    content="Coaching and Consulting fostering change and development with humanity. Led by Kirsty Knowles (ICF PCC, EMCC Senior Practitioner, Henley Business School Double Distinction)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Mulish:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Mulish"', "system-ui", "sans-serif"],
+            sans: ['"Mulish"', '"Inter"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --tb-olive-950: #1f260c;
+      --tb-olive-900: #2e3814;
+      --tb-olive-700: #667538;
+      --tb-citron-200: #e6ecad;
+      --tb-sage-100: #f3f5ec;
+      --tb-canvas: #ffffff;
+    }
+
+    body {
+      background-color: var(--tb-canvas);
+      color: #161b0b;
+      font-family: "Mulish", "Inter", system-ui, sans-serif;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: "Mulish", system-ui, sans-serif;
+    }
+
+    ::selection {
+      background-color: var(--tb-citron-200);
+      color: var(--tb-olive-950);
+    }
+
+    @keyframes tb-marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .tb-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: tb-marquee 40s linear infinite;
+    }
+
+    .tb-marquee-track[data-paused="true"] {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tb-marquee-track {
+        animation: none !important;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-[#161B0B] antialiased">
+
+  <!-- ── BOTANICAL OLIVE HEADER + ORIGINAL THINK BEING LOGO ──────────────── -->
+  <header class="sticky top-0 z-40 bg-[#2E3814] border-b border-white/10 text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="shrink-0 flex items-center rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E6ECAD]" aria-label="Think Being Home">
+        <img
+          src="../../assets/thinkbeing/logo-thinkbeing-white.png"
+          alt="Think Being®"
+          width="118"
+          height="46"
+          class="h-10 sm:h-11 w-auto object-contain"
+        />
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-[#E5EBD4]">
+        <a href="#top" class="whitespace-nowrap text-[#E6ECAD] hover:text-white transition-colors py-2">Home</a>
+        <a href="#services" data-nav-pillar="coaching" class="whitespace-nowrap hover:text-[#E6ECAD] transition-colors py-2">Coaching</a>
+        <a href="#services" data-nav-pillar="consulting" class="whitespace-nowrap hover:text-[#E6ECAD] transition-colors py-2">Consulting</a>
+        <a href="#partners" class="whitespace-nowrap hover:text-[#E6ECAD] transition-colors py-2">Partners</a>
+        <a href="#meet-kirsty" class="whitespace-nowrap hover:text-[#E6ECAD] transition-colors py-2">Founder</a>
+        <a href="#testimonials" class="whitespace-nowrap hover:text-[#E6ECAD] transition-colors py-2">Client Voices</a>
+        <a href="#thoughts" class="whitespace-nowrap hover:text-[#E6ECAD] transition-colors py-2">Thoughts</a>
+        <a href="#connect-form" class="whitespace-nowrap px-5 py-2 rounded-full bg-[#E6ECAD] hover:bg-white text-[#1F260C] font-bold transition-colors">
+          Connect
+        </a>
+      </nav>
+
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+        class="cursor-pointer lg:hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-white/20 text-white hover:bg-white/10 text-sm font-medium transition-colors"
+      >
+        <span id="menu-btn-label">Menu</span>
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="hidden lg:hidden bg-[#1F260C] border-t border-white/10 px-5 py-5">
+      <nav aria-label="Mobile navigation" class="flex flex-col space-y-1 text-base font-medium text-white">
+        <a href="#top" class="drawer-link px-3 py-2.5 rounded-xl text-[#E6ECAD] hover:bg-white/10">Home</a>
+        <a href="#services" data-nav-pillar="coaching" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Executive Coaching</a>
+        <a href="#services" data-nav-pillar="consulting" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Culture Consulting</a>
+        <a href="#services" data-nav-pillar="mentoring" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Mentor Coaching &amp; Education</a>
+        <a href="#partners" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Partner Organisations</a>
+        <a href="#meet-kirsty" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Meet Kirsty Knowles</a>
+        <a href="#testimonials" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Client Voices</a>
+        <a href="#thoughts" class="drawer-link px-3 py-2.5 rounded-xl hover:bg-white/10">Book &amp; Thoughts</a>
+        <a href="#connect-form" class="drawer-link mt-2 px-4 py-3 rounded-xl bg-[#E6ECAD] hover:bg-white text-[#1F260C] text-center font-bold">
+          Book 30-Min Call
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ── SECTION 1: CLEAN, BREATHABLE HERO ─────────────────────────────── -->
+    <section class="bg-white pt-10 pb-14 lg:pt-14 lg:pb-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+          <div class="lg:col-span-6 space-y-7">
+            <h1 class="text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-[#2E3814] tracking-tight leading-[1.08]">
+              Cultivate Change &amp; Development with Humanity.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              1:1 executive coaching, team facilitation, and workplace culture consulting led by
+              <strong class="font-semibold text-[#2E3814]">Kirsty Knowles</strong> (ICF PCC &amp;
+              EMCC Senior Practitioner) — helping leaders and organisations thrive in parallel.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-1">
+              <a
+                href="#connect-form"
+                class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-[#2E3814] hover:bg-[#465422] text-white font-semibold text-sm sm:text-base shadow-sm transition-colors"
+              >
+                <span>Book a 30-Min Call</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#services"
+                class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-[#FAFBF7] text-[#2E3814] font-semibold text-sm sm:text-base border border-slate-200 transition-colors"
+              >
+                <span>Explore Coaching &amp; Consulting</span>
+              </a>
+            </div>
+
+            <div class="pt-6 border-t border-slate-100 grid grid-cols-3 gap-6 max-w-lg">
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#2E3814] font-display">25 Yrs</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Headship &amp; Ed</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#2E3814] font-display">ICF PCC</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">&amp; EMCC Accredited</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#667538] font-display">+30%</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Climate uplift</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative max-w-xl mx-auto lg:ml-auto">
+              <div class="relative rounded-3xl overflow-hidden bg-[#2E3814] aspect-[4/4] sm:aspect-[5/4.4] shadow-[0_24px_60px_-24px_rgba(46,56,20,0.28)]">
+                <img
+                  src="../../assets/thinkbeing/kirsty-portrait.jpg"
+                  alt="Kirsty Knowles — Founder and Principal Coach at Think Being®"
+                  class="w-full h-full object-cover object-top"
+                />
+
+                <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#1F260C]/95 via-[#1F260C]/60 to-transparent z-20" aria-hidden="true"></div>
+
+                <div class="absolute bottom-5 left-6 z-30 text-white max-w-[50%]">
+                  <p class="text-lg font-bold leading-tight font-display">Kirsty Knowles</p>
+                  <p class="text-xs text-[#E5EBD4] mt-0.5">Founder • London, UK</p>
+                </div>
+              </div>
+
+              <button
+                id="hero-call-btn"
+                type="button"
+                class="cursor-pointer sm:absolute sm:-bottom-5 sm:right-5 mt-4 sm:mt-0 z-30 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(46,56,20,0.18)] flex items-center gap-3 hover:border-[#2E3814]/30 transition-colors w-full sm:w-auto"
+              >
+                <span class="w-10 h-10 rounded-full bg-[#2E3814] text-[#E6ECAD] flex items-center justify-center shrink-0">
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </span>
+                <span class="text-left">
+                  <span class="block text-sm font-bold text-[#2E3814]">Free 30-Min Call</span>
+                  <span class="block text-xs text-slate-500">Confidential alignment chat</span>
+                </span>
+              </button>
+
+              <div class="hidden sm:flex absolute top-5 -left-6 z-30 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(46,56,20,0.16)] items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#F3F5EC] text-[#2E3814] flex items-center justify-center shrink-0">
+                  <i data-lucide="award" class="w-5 h-5"></i>
+                </span>
+                <div>
+                  <p class="text-xs font-bold text-[#2E3814]">Henley Business School</p>
+                  <p class="text-[11px] text-slate-500">Double PG Distinction</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: CLEAN TRUSTED ORGANISATIONS STRIP ──────────────────── -->
+    <section id="partners" aria-label="Trusted partner organisations" class="bg-[#FAFBF7] border-y border-slate-100 py-10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <p class="text-sm font-semibold text-slate-700">
+            Trusted across NHS, Education Trusts, Startups, Charities &amp; Global Teams
+          </p>
+          <button
+            id="toggle-roster-btn"
+            type="button"
+            aria-expanded="false"
+            class="cursor-pointer self-start sm:self-auto inline-flex items-center gap-1.5 text-xs font-semibold text-[#2E3814] hover:text-[#667538] transition-colors"
+          >
+            <span id="toggle-roster-label">Browse all 17 partner organisations</span>
+            <i id="toggle-roster-chevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform"></i>
+          </button>
+        </div>
+
+        <div id="marquee-view" class="relative overflow-hidden py-1">
+          <div id="marquee-track" class="tb-marquee-track gap-4" data-paused="false"></div>
+        </div>
+
+        <div id="full-roster-view" class="hidden space-y-5 pt-2">
+          <div id="sector-buttons" class="flex flex-wrap gap-2"></div>
+          <div id="sector-logos-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: CLEAN 3-PILLAR PRACTICE EXPLORER ─────────────────────── -->
+    <section id="services" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#2E3814] tracking-tight">
+            Explore mindset, leadership &amp; workplace culture
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
+            With congruence, unconditional positive regard, and confidentiality, fresh possibilities
+            emerge—select how we can work together below.
+          </p>
+        </div>
+
+        <div id="pillar-cards" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        <div id="pillar-detail-panel" class="mt-8 rounded-3xl bg-[#FAFBF7] border border-slate-200/80 p-6 sm:p-10"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: EVIDENCE & CREDIBILITY BAND (DEEP OLIVE) ─────────────── -->
+    <section id="impact" class="bg-[#2E3814] text-white py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Human sustainability backed by research &amp; accreditation
+          </h2>
+          <p class="mt-3 text-base text-[#E5EBD4] leading-relaxed">
+            With 82% of employees reporting leaders feel uninspiring, Think Being® builds
+            coaching-led climates where people and business performance flourish together.
+          </p>
+        </div>
+
+        <div id="impact-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: MEET KIRSTY KNOWLES, ACCREDITATIONS & PODCAST ───────── -->
+    <section id="meet-kirsty" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-[#2E3814] tracking-tight">Meet Kirsty Knowles</h2>
+              <p class="mt-2 text-base font-medium text-slate-600">
+                Founder &amp; Accredited Executive Coach • ICF UK Board Director • Founded 2020
+              </p>
+            </div>
+
+            <div class="inline-flex flex-wrap gap-1.5 p-1 rounded-full bg-slate-100" role="tablist" aria-label="Kirsty Knowles background tabs">
+              <button type="button" data-founder-tab="story" class="founder-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#2E3814] text-white transition-colors">Story</button>
+              <button type="button" data-founder-tab="credentials" class="founder-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#2E3814] transition-colors">Henley &amp; ICF/EMCC</button>
+              <button type="button" data-founder-tab="values" class="founder-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#2E3814] transition-colors">Values &amp; IDE</button>
+            </div>
+
+            <div id="founder-tab-content" class="text-base text-slate-600 leading-relaxed min-h-[104px]"></div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                id="kirsty-book-btn"
+                type="button"
+                class="cursor-pointer inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#2E3814] hover:bg-[#465422] text-white text-sm font-semibold transition-colors"
+              >
+                <span>Speak with Kirsty</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <a
+                href="https://www.linkedin.com/in/kirsty-knowles-0404"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-slate-200 hover:bg-slate-50 text-sm font-semibold text-[#2E3814] transition-colors"
+              >
+                <span>LinkedIn</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-5">
+            <div class="relative rounded-3xl overflow-hidden bg-[#2E3814] border border-slate-200 shadow-[0_20px_50px_-24px_rgba(46,56,20,0.22)]">
+              <img
+                src="../../assets/thinkbeing/hero-leaves.jpg"
+                alt="Natural foliage framing Think Being® coaching podcast feature"
+                class="w-full h-56 object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#1F260C] via-[#1F260C]/70 to-[#1F260C]/35" aria-hidden="true"></div>
+              <div class="absolute inset-0 p-6 flex flex-col justify-between text-white">
+                <span class="self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E3814]/90 border border-white/15 text-xs font-semibold text-[#E6ECAD]">
+                  <i data-lucide="headphones" class="w-3.5 h-3.5"></i>
+                  <span>Featured Podcast Conversation</span>
+                </span>
+                <div class="space-y-3">
+                  <div>
+                    <h3 class="text-xl font-bold leading-snug">Why Coaches Coach — The Coaching Inn Podcast</h3>
+                    <p class="text-xs sm:text-sm text-[#E5EBD4] mt-1">
+                      Kirsty Knowles with Claire Pedrick on ethical integrity &amp; human &ldquo;Being-ness&rdquo;.
+                    </p>
+                  </div>
+                  <a
+                    href="https://lnkd.in/ewe8pE6m"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#E6ECAD] hover:bg-white text-[#1F260C] text-xs font-bold transition-colors"
+                  >
+                    <span>Listen to Episode</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-[#FAFBF7] border border-slate-200 p-4">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-3">
+                Professional Accreditations &amp; Ethical Standards
+              </p>
+              <div id="accreditations-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6: CLIENT VOICES (SOFT SAGE SURFACE) ───────────────────── -->
+    <section id="testimonials" class="py-16 lg:py-24 bg-[#F3F5EC] border-y border-[#E2E6D8]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#2E3814] tracking-tight">Client Voices</h2>
+            <p class="mt-2 text-base text-[#464E34]">Verified experiences from CEOs, founders, university coordinators, and 1:1 clients.</p>
+          </div>
+          <div class="flex flex-wrap md:flex-nowrap md:shrink-0 gap-2" role="group" aria-label="Filter testimonials">
+            <button type="button" data-t-filter="All" class="t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold bg-[#2E3814] text-white border border-[#2E3814]">All</button>
+            <button type="button" data-t-filter="Executive & Founders" class="t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold bg-white text-[#2E3814] border border-slate-200 hover:bg-slate-50">Executive &amp; Founders</button>
+            <button type="button" data-t-filter="1:1 Coaching" class="t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold bg-white text-[#2E3814] border border-slate-200 hover:bg-slate-50">1:1 Coaching</button>
+          </div>
+        </div>
+
+        <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 7: BESTSELLING BOOK & THOUGHT LEADERSHIP BANNER ─────────── -->
+    <section id="thoughts" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-8">
+        <div class="rounded-3xl bg-[#2E3814] text-white overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 p-8 sm:p-12 space-y-6">
+              <span class="inline-flex items-center gap-2 text-xs font-semibold text-[#E6ECAD]">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                <span>International Bestselling Co-Author</span>
+              </span>
+              <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
+                Breaking Barriers: Coaching Leadership &amp; the Power of &lsquo;Being&rsquo; over &lsquo;Doing&rsquo;
+              </h2>
+              <p class="text-base text-[#E5EBD4] leading-relaxed max-w-xl">
+                In her chapter in the international bestselling anthology <em>Breaking Barriers</em>,
+                Kirsty explores how prioritising human &ldquo;being-ness&rdquo; cultivates psychological
+                safety, relatedness, and sustainable high performance.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a
+                  href="https://lnkd.in/e2mpPqSh"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#E6ECAD] hover:bg-white text-[#1F260C] font-bold text-sm transition-colors"
+                >
+                  <span>Explore Breaking Barriers</span>
+                  <i data-lucide="external-link" class="w-4 h-4"></i>
+                </a>
+                <a
+                  href="https://www.thinkbeing.co.uk/thoughts"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full border border-white/25 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
+                >
+                  <span>Read All Thoughts</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-5 h-full">
+              <img
+                src="../../assets/thinkbeing/eucalyptus-forest.jpg"
+                alt="Misty eucalyptus forest representing Coaching Outdoors and space to think"
+                class="w-full h-72 lg:h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div id="thoughts-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 8: CLEAN 30-MIN DISCOVERY CALL FORM ───────────────────── -->
+    <section id="connect-form" class="py-16 lg:py-24 bg-[#FAFBF7] border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#2E3814] tracking-tight">Book your 30-minute discovery call</h2>
+                <p class="mt-3 text-base text-slate-600 leading-relaxed">
+                  Start with a complimentary, confidential 30-minute conversation with Kirsty Knowles
+                  to explore 1:1 coaching, group/team work, or organisational consulting.
+                </p>
+              </div>
+
+              <div class="space-y-4 text-sm text-slate-700 pt-2">
+                <div class="flex items-start gap-3">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-[#2E3814] shrink-0 mt-1"></i>
+                  <span>London, UK • Online, In-Person &amp; Outdoors</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <i data-lucide="mail" class="w-4 h-4 text-[#2E3814] shrink-0"></i>
+                  <a href="mailto:kirsty@thinkbeing.co.uk" class="font-medium hover:text-[#667538]">kirsty@thinkbeing.co.uk</a>
+                </div>
+                <div class="flex items-center gap-3">
+                  <i data-lucide="phone" class="w-4 h-4 text-[#2E3814] shrink-0"></i>
+                  <a href="tel:+447469724470" class="font-medium hover:text-[#667538]">+44 7469 724 470</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-10 shadow-[0_20px_50px_-24px_rgba(46,56,20,0.1)]">
+                <div id="form-success-box" class="hidden py-8 text-center space-y-4">
+                  <div class="w-14 h-14 rounded-full bg-[#F3F5EC] text-[#2E3814] flex items-center justify-center mx-auto">
+                    <i data-lucide="check-circle-2" class="w-7 h-7"></i>
+                  </div>
+                  <h3 class="text-2xl font-bold text-[#2E3814]">Connection Request Prepared</h3>
+                  <p class="text-sm sm:text-base text-slate-600 max-w-md mx-auto leading-relaxed">
+                    Thank you, <strong id="success-name" class="text-[#2E3814]"></strong>. Your enquiry for
+                    <strong id="success-service"></strong> is ready to send to Kirsty.
+                  </p>
+                  <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+                    <a
+                      id="form-mailto-link"
+                      href="mailto:kirsty@thinkbeing.co.uk"
+                      class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#2E3814] hover:bg-[#465422] text-white font-semibold text-sm transition-colors"
+                    >
+                      <i data-lucide="mail" class="w-4 h-4"></i>
+                      <span>Send to kirsty@thinkbeing.co.uk</span>
+                    </a>
+                    <button
+                      id="form-reset-btn"
+                      type="button"
+                      class="cursor-pointer px-5 py-3 rounded-full border border-slate-200 hover:bg-slate-50 text-sm font-semibold text-[#2E3814]"
+                    >
+                      Send Another
+                    </button>
+                  </div>
+                </div>
+
+                <form id="discovery-form" novalidate class="space-y-5">
+                  <div id="form-error-box" role="alert" class="hidden rounded-xl bg-red-50 border border-red-200 p-4 text-sm text-red-900 space-y-1">
+                    <div class="flex items-center gap-2 font-bold">
+                      <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Please complete the required fields:</span>
+                    </div>
+                    <ul id="form-error-list" class="list-disc pl-5 text-xs space-y-0.5"></ul>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="tb-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                      <input id="tb-name" type="text" required placeholder="Nadine Pfeifer" class="w-full rounded-xl bg-[#FAFBF7] text-[#161B0B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2E3814] focus:bg-white" />
+                    </div>
+                    <div>
+                      <label for="tb-company" class="block text-xs font-semibold text-slate-700 mb-1.5">Organisation / Sector *</label>
+                      <input id="tb-company" type="text" required placeholder="Organisation Name" class="w-full rounded-xl bg-[#FAFBF7] text-[#161B0B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2E3814] focus:bg-white" />
+                    </div>
+                    <div>
+                      <label for="tb-position" class="block text-xs font-semibold text-slate-700 mb-1.5">Role / Position *</label>
+                      <input id="tb-position" type="text" required placeholder="Headteacher / Founder / Director" class="w-full rounded-xl bg-[#FAFBF7] text-[#161B0B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2E3814] focus:bg-white" />
+                    </div>
+                    <div>
+                      <label for="tb-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Work Email *</label>
+                      <input id="tb-email" type="email" required placeholder="name@organisation.co.uk" class="w-full rounded-xl bg-[#FAFBF7] text-[#161B0B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2E3814] focus:bg-white" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="tb-service" class="block text-xs font-semibold text-slate-700 mb-1.5">Area of Focus</label>
+                    <select id="tb-service" class="w-full rounded-xl bg-[#FAFBF7] text-[#161B0B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2E3814] focus:bg-white">
+                      <option value="1-to-1 Executive & Leadership Coaching">1-to-1 Executive &amp; Leadership Coaching</option>
+                      <option value="Group & Team Coaching">Group &amp; Team Coaching</option>
+                      <option value="Organisational Culture Consulting">Organisational Culture Consulting</option>
+                      <option value="Coach Mentoring & ICF Supervision">Coach Mentoring &amp; ICF Supervision</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="tb-notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Context or Questions (Optional)</label>
+                    <textarea id="tb-notes" rows="3" placeholder="Share what you'd like to explore in our 30-minute conversation..." class="w-full rounded-xl bg-[#FAFBF7] text-[#161B0B] px-4 py-3 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2E3814] focus:bg-white"></textarea>
+                  </div>
+
+                  <button type="submit" class="cursor-pointer inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#2E3814] hover:bg-[#465422] text-white font-semibold text-sm sm:text-base transition-colors shadow-sm">
+                    <span>Reach Out to Connect</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── CLEAN BOTANICAL OLIVE FOOTER ───────────────────────────────────── -->
+  <footer class="bg-[#1F260C] text-[#E5EBD4] py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+      <div>
+        <img
+          src="../../assets/thinkbeing/logo-thinkbeing-white.png"
+          alt="Think Being®"
+          width="110"
+          height="42"
+          class="h-9 w-auto object-contain"
+        />
+        <p class="text-xs text-[#C7D1AC] mt-2">London, UK • Cultivating Change &amp; Development with Humanity</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-5 text-xs font-medium">
+        <a href="https://www.linkedin.com/in/kirsty-knowles-0404" target="_blank" rel="noopener noreferrer" class="hover:text-[#E6ECAD]">Kirsty LinkedIn</a>
+        <a href="https://www.linkedin.com/company/think-being/" target="_blank" rel="noopener noreferrer" class="hover:text-[#E6ECAD]">Think Being® LinkedIn</a>
+        <a href="https://www.thinkbeing.co.uk/values" target="_blank" rel="noopener noreferrer" class="hover:text-[#E6ECAD]">Values</a>
+        <a href="https://www.thinkbeing.co.uk/idestatement" target="_blank" rel="noopener noreferrer" class="hover:text-[#E6ECAD]">IDE Statement</a>
+        <a href="https://www.thinkbeing.co.uk/privacypolicy" target="_blank" rel="noopener noreferrer" class="hover:text-[#E6ECAD]">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#C7D1AC]">
+      <span>© 2020–2026 Think Being®.</span>
+      <div class="flex items-center gap-4">
+        <button id="footer-audit-btn" type="button" class="cursor-pointer text-[#E6ECAD] hover:underline">
+          View Redesign Audit Notes
+        </button>
+        <span>•</span>
+        <span>Initial concept by <a href="https://miskathossain.net" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">Miskat Hossain</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── MODAL: SITE AUDIT & REDESIGN NOTES ────────────────────────────── -->
+  <div id="audit-modal" role="dialog" aria-modal="true" aria-labelledby="audit-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+    <div class="bg-white text-[#161B0B] rounded-2xl border border-slate-200 max-w-3xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-[#2E3814] text-white px-6 py-4 flex items-center justify-between gap-4">
+        <div>
+          <h3 id="audit-modal-title" class="text-lg font-bold">Think Being® — Site Audit &amp; Redesign Notes</h3>
+          <p class="text-xs text-[#E6ECAD]">Prepared by Miskat Hossain from a live audit of thinkbeing.co.uk</p>
+        </div>
+        <button id="close-audit-btn" type="button" aria-label="Close site audit modal" class="cursor-pointer p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="audit-modal-body" class="p-6 space-y-4"></div>
+    </div>
+  </div>
+
+  <script>
+    const PARTNER_LOGOS = [
+      { name: "NHS", src: "../../assets/thinkbeing/logos/nhs.jpg", sector: "Public & Health" },
+      { name: "South Lanarkshire Council", src: "../../assets/thinkbeing/logos/slc.png", sector: "Public & Health" },
+      { name: "50 Shades Greener", src: "../../assets/thinkbeing/logos/50shades.png", sector: "Public & Health" },
+      { name: "Catalyst 2030", src: "../../assets/thinkbeing/logos/catalyst2030.jpg", sector: "Public & Health" },
+      { name: "HMC", src: "../../assets/thinkbeing/logos/hmc.jpg", sector: "Education & Heads" },
+      { name: "The Society of Heads", src: "../../assets/thinkbeing/logos/society-heads.jpg", sector: "Education & Heads" },
+      { name: "ILM Education Consultants", src: "../../assets/thinkbeing/logos/ilm.jpg", sector: "Education & Heads" },
+      { name: "DOHE", src: "../../assets/thinkbeing/logos/dohe.png", sector: "Education & Heads" },
+      { name: "Worldly Wise", src: "../../assets/thinkbeing/logos/worldly-wise.png", sector: "Education & Heads" },
+      { name: "HopStair", src: "../../assets/thinkbeing/logos/hopstair.png", sector: "Business & Impact" },
+      { name: "Focused for Business", src: "../../assets/thinkbeing/logos/focused-business.jpg", sector: "Business & Impact" },
+      { name: "NVC Awareness", src: "../../assets/thinkbeing/logos/nvc.png", sector: "Business & Impact" },
+      { name: "Rise & Thrive", src: "../../assets/thinkbeing/logos/rise-thrive.png", sector: "Business & Impact" },
+      { name: "Synergia Leadership Excellence", src: "../../assets/thinkbeing/logos/synergia.png", sector: "Business & Impact" },
+      { name: "The Coach Tribe", src: "../../assets/thinkbeing/logos/coach-tribe.png", sector: "Business & Impact" },
+      { name: "TiiQu", src: "../../assets/thinkbeing/logos/tiiqu.png", sector: "Business & Impact" },
+      { name: "itrust assurance", src: "../../assets/thinkbeing/logos/itrust.png", sector: "Business & Impact" }
+    ];
+
+    const ACCREDITATIONS = [
+      { name: "Henley Business School", src: "../../assets/thinkbeing/badge-henley.jpg" },
+      { name: "ICF Member & PCC Accredited", src: "../../assets/thinkbeing/badge-icf.png" },
+      { name: "EMCC Senior Practitioner (EIA)", src: "../../assets/thinkbeing/badge-emcc.png" },
+      { name: "EMCC Global Code of Ethics", src: "../../assets/thinkbeing/badge-ethics.jpg" }
+    ];
+
+    const PRACTICE_PILLARS = [
+      {
+        id: "coaching",
+        number: "01",
+        shortTitle: "Executive Coaching",
+        title: "1-to-1, Group & Outdoor Coaching",
+        icon: "compass",
+        tagline: "Supportive, gently challenging space to cut through complexity, prevent depletion, and align decisions with what matters.",
+        highlights: [
+          { name: "30-Min Alignment & Contracting", detail: "Complimentary confidential conversation followed by tailored outcome contracting." },
+          { name: "Neuroscience of Behavioural Change", detail: "Grounded in Henley distinction research without forcing rigid generic formulas." },
+          { name: "Online, In Person or Outdoors", detail: "Flexible formats covering leadership transitions, pressure, and stakeholder influence." }
+        ],
+        outcomes: [
+          "Clarity through senior role transitions, burnout prevention, and complex relationships",
+          "Stronger emotional and social intelligence under high-pressure leadership",
+          "Committed action rooted in authentic personal and organisational values"
+        ],
+        formOption: "1-to-1 Executive & Leadership Coaching"
+      },
+      {
+        id: "consulting",
+        number: "02",
+        shortTitle: "Culture Consulting",
+        title: "Workplace Culture & Coaching Leadership Strategy",
+        icon: "layers",
+        tagline: "Bespoke organisational consulting designed to embed Coaching Cultures, psychological safety, and Human Sustainability.",
+        highlights: [
+          { name: "Coaching Leadership Strategy", detail: "Creation and alignment of vision plus collaborative senior leadership mentoring." },
+          { name: "Appraisals, Policy & Transitions", detail: "Reworking performance reviews, induction, onboarding, and return-to-work systems." },
+          { name: "Experiential Team Facilitation", detail: "Brave-space group workshops sharpening communication clarity and shared ownership." }
+        ],
+        outcomes: [
+          "Transforms workplaces where climate and culture nurture thriving alongside results",
+          "Replaces top-down command fatigue with sustainable coaching-led leadership",
+          "Customised pace across SMEs, NHS, Education, Charities, Startups, and NFPOs"
+        ],
+        formOption: "Organisational Culture Consulting"
+      },
+      {
+        id: "mentoring",
+        number: "03",
+        shortTitle: "Mentor Coaching & Education",
+        title: "ICF Mentor Coaching & Education Leadership",
+        icon: "users",
+        tagline: "Specialist mentor coaching for credentialed practitioners alongside trusted advisory informed by 25 years in Education.",
+        highlights: [
+          { name: "ICF Mentor Coach Specialist", detail: "Ethical, progressive mentoring and Supervision for coaches pursuing ICF/EMCC rigor." },
+          { name: "Headteacher & Senior Ed Insight", detail: "Lived experience supporting Heads, Trusts, HMC schools, and The Society of Heads." },
+          { name: "IDE-Anchored Inclusive Practice", detail: "Inclusion, Diversity, and Equity embedded as core 'Cultivating the Being in Humankind'." }
+        ],
+        outcomes: [
+          "Honourable, accredited coaching standards guided by an ICF UK Board Director",
+          "Deep contextual empathy for school leaders, Trusts, and public-sector executives",
+          "Long-term capability building that extends internal CPD beyond short workshops"
+        ],
+        formOption: "Coach Mentoring & ICF Supervision"
+      }
+    ];
+
+    const IMPACT_METRICS = [
+      { value: "Up to 30%", label: "Business Performance Uplift", context: "Cited research impact when employees experience an aligned, motivating organisational climate." },
+      { value: "Up to 70%", label: "Climate Shaped by Leaders", context: "Variance in how healthy it feels to work inside an organisation comes directly from leadership behaviour." },
+      { value: "25 Yrs", label: "Education & Headteacher Service", context: "Deep frontline executive insight before specialising in behavioural change and systems consulting." },
+      { value: "2x Henley", label: "Postgraduate Distinctions", context: "Awarded Distinctions in both Coaching for Behavioural Change and Executive Coaching at Henley Business School." },
+      { value: "PCC & SP", label: "ICF & EMCC Global Accredited", context: "ICF Professional Certified Coach, EMCC Senior Practitioner, and ICF UK Board Director." },
+      { value: "30 Min", label: "Confidential Discovery Call", context: "Complimentary initial conversation to test fit and map goals before any commitment." }
+    ];
+
+    const FOUNDER_TABS = {
+      story: '<p class="text-base text-slate-600 leading-relaxed">“After 25 years in Education including serving as a Headteacher, Kirsty Knowles founded Think Being® in 2020 to champion Human Sustainability—combining compassionate curiosity with structured behavioural-change rigor so individuals and organisations thrive in parallel.”</p>',
+      credentials: '<ul class="space-y-2.5 text-sm text-slate-700"><li class="flex items-start gap-2.5"><span class="text-[#667538] font-bold">✓</span><span>Henley Business School: Distinction in PG Executive Coaching &amp; PG Coaching for Behavioural Change</span></li><li class="flex items-start gap-2.5"><span class="text-[#667538] font-bold">✓</span><span>ICF Professional Certified Coach (PCC), Mentor Coach Specialist &amp; Board Director at ICF UK</span></li><li class="flex items-start gap-2.5"><span class="text-[#667538] font-bold">✓</span><span>EMCC Global Accredited Senior Practitioner receiving ongoing Supervision</span></li><li class="flex items-start gap-2.5"><span class="text-[#667538] font-bold">✓</span><span>International Bestselling Co-Author of Breaking Barriers (2023)</span></li></ul>',
+      values: '<ul class="space-y-2.5 text-sm text-slate-700"><li class="flex items-start gap-2.5"><span class="text-[#667538] font-bold">✓</span><span>Six Core Values: Human \'Beingness\', Space to Think, Relationships &amp; Trust, Integrity, Your Values, Longevity of Learning</span></li><li class="flex items-start gap-2.5"><span class="text-[#667538] font-bold">✓</span><span>IDE Statement (Inclusion, Diversity &amp; Equity): \'Cultivating the Being in Humankind\'</span></li><li class="flex items-start gap-2.5"><span class="text-[#667538] font-bold">✓</span><span>Grounded in Carl Rogers\' core conditions: congruence, unconditional positive regard, and confidentiality</span></li></ul>'
+    };
+
+    const TESTIMONIALS = [
+      { quote: "I have always been astounded by Kirsty's capacity to work and communicate from a place of deep compassion and empathy whilst still retaining the objective, clear-minded insight that sees through even the muddiest and most complex problem.", author: "Anthea Hill", role: "Career Services Coordinator at Parsons Paris (API)", category: "Executive & Founders" },
+      { quote: "For Coaching that will develop self-assuredness for moving towards what matters with sustainable longevity, contact Kirsty. For Consultancy that brings about impactful change for humanity and businesses to fruitfully grow, Kirsty will add unique value.", author: "Nadine Pfeifer", role: "Founder & CEO of HopStair.com", category: "Executive & Founders" },
+      { quote: "Meeting with Kirsty monthly for Coaching and Consulting sessions has increased my confidence to determine effectiveness, sustainability, and impact potential—helping me commit to a sustainable growth model as I expand my business.", author: "Lynsey Fleck", role: "Owner & CEO of Underdog", category: "Executive & Founders" },
+      { quote: "Kirsty has a high emotional intelligence and a real ability to understand body language and notice any shift in energy. She evoked awareness and enabled me to generate ideas and reframe my perspectives at my own pace.", author: "Charlotte Stewart", role: "Marketing Associate at Ninety One", category: "1:1 Coaching" },
+      { quote: "Her subtle, supportive and direct approach coupled with structured frameworks enabled me to acquire more clarity and empowerment to take next steps in my personal as well as professional life.", author: "Bettina Roethlin", role: "MSc Data Science", category: "1:1 Coaching" }
+    ];
+
+    const THOUGHTS = [
+      { title: "The Competence Trap", summary: "Why relying solely on existing expertise stalls leadership adaptability when complexity rises.", url: "https://www.thinkbeing.co.uk/post/the-competence-trap" },
+      { title: "When Knowing Overreaches", summary: "How certainty crowds out curiosity—and why executive thinking spaces restore wiser judgement.", url: "https://www.thinkbeing.co.uk/post/when-knowing-overreaches" },
+      { title: "Thinking Happens Somewhere", summary: "Designing physical, relational, and outdoor environments where leaders can genuinely think.", url: "https://www.thinkbeing.co.uk/post/thinking-happens-somewhere" }
+    ];
+
+    const AUDIT = [
+      { area: "SEO Visibility & Heading Structure", before: "Every page carried a &lt;meta name='robots' content='noindex'&gt; block hiding the site from Google, zero meta descriptions, default Wix favicon, and no &lt;h1&gt; on the homepage.", after: "Restores clean semantic &lt;h1&gt; hierarchy, OpenGraph/SEO metadata, and structured architecture built for search and executive buyers." },
+      { area: "Mobile Layout & Header Navigation", before: "Fixed 980px Wix canvas overflowed 390px phone screens—clipping top nav to 'C...', cutting off hero copy, letting the cookie banner cover ~35% height, while /values & /idestatement stripped navigation.", after: "Fluid mobile-first grid preserving the original 'think being' wordmark logo inside a botanical olive header with accessible mobile menu drawer and zero overflow." },
+      { area: "WCAG Contrast & Above-the-Fold CTAs", before: "Zero CTAs above the fold (~1,680px scroll to enquire), white text unreadable on mustard #CCC14F (~1.7:1) and sage #B3BA9C (~1.9:1), and un-scrimmed testimonials over wheat.", after: "Uses deep #2E3814 olive, crisp #E6ECAD action pills (>10:1 AAA), and soft #F3F5EC cards with dual CTAs upfront for the free 30-min Discovery Call." },
+      { area: "Founder Authority & Proof Prominence", before: "Kirsty Knowles' 25 years in Education/Headship, Henley double Distinctions, ICF PCC/Board role, 'Breaking Barriers' bestseller, and podcast feature sat hidden on subpages or 2023 posts.", after: "Brings Kirsty's portrait, credentials, accreditation seals, 17 partner logos, podcast interview, bestselling book, and enquiry flow front and center." }
+    ];
+
+    let activePillarId = "coaching";
+    let showFullRoster = false;
+    let activeSector = "All";
+    let activeTestimonialFilter = "All";
+
+    function renderMarquee() {
+      const doubled = PARTNER_LOGOS.concat(PARTNER_LOGOS);
+      document.getElementById("marquee-track").innerHTML = doubled.map((l) => `
+        <div class="shrink-0 w-36 h-16 rounded-xl bg-white border border-slate-200/80 px-3 py-2 flex items-center justify-center" title="${l.name}">
+          <img src="${l.src}" alt="${l.name}" class="max-h-9 max-w-[112px] w-auto object-contain" />
+        </div>
+      `).join("");
+    }
+
+    function renderRoster() {
+      const sectors = ["All", "Public & Health", "Education & Heads", "Business & Impact"];
+      document.getElementById("sector-buttons").innerHTML = sectors.map((s) => `
+        <button type="button" data-sector="${s}" class="sector-btn cursor-pointer px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors ${activeSector === s ? "bg-[#2E3814] text-white border-[#2E3814]" : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"}">${s}</button>
+      `).join("");
+      const list = activeSector === "All" ? PARTNER_LOGOS : PARTNER_LOGOS.filter((l) => l.sector === activeSector);
+      document.getElementById("sector-logos-grid").innerHTML = list.map((l) => `
+        <div class="rounded-xl bg-white border border-slate-200 p-3 h-16 flex items-center justify-center" title="${l.name}">
+          <img src="${l.src}" alt="${l.name}" class="max-h-9 max-w-full w-auto object-contain" />
+        </div>
+      `).join("");
+      document.querySelectorAll(".sector-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeSector = btn.dataset.sector;
+          renderRoster();
+        });
+      });
+    }
+
+    function renderPillars() {
+      const p = PRACTICE_PILLARS.find((x) => x.id === activePillarId) || PRACTICE_PILLARS[0];
+      document.getElementById("pillar-cards").innerHTML = PRACTICE_PILLARS.map((item) => {
+        const selected = item.id === p.id;
+        return `
+          <button type="button" data-pillar="${item.id}" class="cursor-pointer text-left rounded-3xl p-7 transition-all border flex flex-col justify-between ${selected ? "bg-[#2E3814] text-white border-[#2E3814] shadow-[0_18px_40px_-16px_rgba(46,56,20,0.32)]" : "bg-[#FAFBF7] text-[#2E3814] border-slate-200/80 hover:border-slate-300 hover:bg-white"}">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded-2xl inline-flex items-center justify-center ${selected ? "bg-[#E6ECAD] text-[#1F260C]" : "bg-white border border-slate-200 text-[#2E3814]"}">
+                  <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+                </span>
+                <span class="text-xs font-bold ${selected ? "text-[#E6ECAD]" : "text-slate-400"}">${item.number}</span>
+              </div>
+              <h3 class="text-xl font-bold">${item.shortTitle}</h3>
+              <p class="mt-2.5 text-sm leading-relaxed ${selected ? "text-[#E5EBD4]" : "text-slate-600"}">${item.tagline}</p>
+            </div>
+            <div class="mt-6 pt-4 border-t flex items-center justify-between text-xs font-semibold ${selected ? "border-white/15 text-[#E6ECAD]" : "border-slate-200/80 text-[#2E3814]"}">
+              <span>${selected ? "Selected practice" : "View approach"}</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("pillar-detail-panel").innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="text-2xl font-bold text-[#2E3814]">${p.title}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              ${p.highlights.map((m) => `
+                <div class="rounded-2xl bg-white border border-slate-200/80 p-4 space-y-1.5">
+                  <p class="text-sm font-bold text-[#2E3814] leading-snug">${m.name}</p>
+                  <p class="text-xs text-slate-600 leading-relaxed">${m.detail}</p>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+          <div class="lg:col-span-5 space-y-4 lg:border-l lg:border-slate-200 lg:pl-8">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-500">What Changes</p>
+            <ul class="space-y-2.5">
+              ${p.outcomes.map((o) => `<li class="flex items-start gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#667538] shrink-0 mt-0.5"></i><span>${o}</span></li>`).join("")}
+            </ul>
+            <button id="pillar-cta-btn" type="button" class="cursor-pointer mt-2 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#2E3814] hover:bg-[#465422] text-white text-sm font-semibold transition-colors">
+              <span>Enquire About ${p.shortTitle}</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll("[data-pillar]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activePillarId = btn.dataset.pillar;
+          renderPillars();
+        });
+      });
+      document.getElementById("pillar-cta-btn").onclick = () => scrollToFormWithService(p.formOption);
+      lucide.createIcons();
+    }
+
+    function renderStaticBlocks() {
+      document.getElementById("impact-grid").innerHTML = IMPACT_METRICS.map((m) => `
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+          <p class="text-3xl sm:text-4xl font-extrabold text-[#E6ECAD] font-display">${m.value}</p>
+          <p class="text-sm sm:text-base font-bold text-white mt-2">${m.label}</p>
+          <p class="text-xs sm:text-sm text-[#E5EBD4] mt-1.5 leading-relaxed">${m.context}</p>
+        </div>
+      `).join("");
+
+      document.getElementById("accreditations-grid").innerHTML = ACCREDITATIONS.map((b) => `
+        <div class="rounded-xl bg-white border border-slate-200/80 p-2.5 h-16 flex items-center justify-center" title="${b.name}">
+          <img src="${b.src}" alt="${b.name}" class="max-h-11 max-w-full w-auto object-contain" />
+        </div>
+      `).join("");
+
+      document.getElementById("thoughts-grid").innerHTML = THOUGHTS.map((post) => `
+        <a href="${post.url}" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-[#FAFBF7] border border-slate-200/80 p-6 hover:border-[#2E3814]/30 hover:bg-white transition-all flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#667538]">Written reflection • Kirsty Knowles</span>
+            <h3 class="text-lg font-bold text-[#2E3814] mt-2 group-hover:text-[#667538] transition-colors">${post.title}</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">${post.summary}</p>
+          </div>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#2E3814]">
+            <span>Read reflection</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </a>
+      `).join("");
+
+      document.getElementById("audit-modal-body").innerHTML = AUDIT.map((r) => `
+        <div class="rounded-xl border border-slate-200 bg-[#FAFBF7] p-4 space-y-2.5">
+          <p class="text-sm font-bold text-[#2E3814]">${r.area}</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+            <div class="rounded-lg bg-red-50 border border-red-200/70 p-3 text-red-950">
+              <span class="block font-bold text-red-800 mb-1">Before (thinkbeing.co.uk)</span>
+              <p class="leading-relaxed">${r.before}</p>
+            </div>
+            <div class="rounded-lg bg-[#F3F5EC] border border-[#667538]/25 p-3 text-[#1F260C]">
+              <span class="block font-bold text-[#2E3814] mb-1">After (Initial Direction)</span>
+              <p class="leading-relaxed">${r.after}</p>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderTestimonials() {
+      const items = activeTestimonialFilter === "All" ? TESTIMONIALS : TESTIMONIALS.filter((t) => t.category === activeTestimonialFilter);
+      document.getElementById("testimonials-grid").innerHTML = items.map((item) => `
+        <article class="bg-white rounded-3xl border border-[#E2E6D8] p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <i data-lucide="quote" class="w-5 h-5 text-[#667538]"></i>
+              <span class="px-3 py-1 rounded-full bg-[#F3F5EC] text-[#2E3814] text-[11px] font-bold">${item.category}</span>
+            </div>
+            <blockquote class="text-sm sm:text-base text-[#161B0B] font-medium leading-relaxed">“${item.quote}”</blockquote>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100">
+            <p class="text-sm font-bold text-[#2E3814]">${item.author}</p>
+            <p class="text-xs text-slate-600">${item.role}</p>
+          </div>
+        </article>
+      `).join("");
+      lucide.createIcons();
+    }
+
+    function scrollToFormWithService(serviceValue) {
+      const select = document.getElementById("tb-service");
+      if (select) select.value = serviceValue;
+      document.getElementById("connect-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderMarquee();
+      renderRoster();
+      renderPillars();
+      renderStaticBlocks();
+      renderTestimonials();
+      document.getElementById("founder-tab-content").innerHTML = FOUNDER_TABS.story;
+      lucide.createIcons();
+
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const drawer = document.getElementById("mobile-drawer");
+      const menuLabel = document.getElementById("menu-btn-label");
+      const setMenuState = (open) => {
+        drawer.classList.toggle("hidden", !open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+        menuLabel.textContent = open ? "Close" : "Menu";
+      };
+      menuBtn.addEventListener("click", () => setMenuState(drawer.classList.contains("hidden")));
+
+      document.querySelectorAll("[data-nav-pillar]").forEach((el) => {
+        el.addEventListener("click", () => {
+          activePillarId = el.dataset.navPillar;
+          renderPillars();
+          setMenuState(false);
+        });
+      });
+      document.querySelectorAll(".drawer-link").forEach((el) => {
+        el.addEventListener("click", () => setMenuState(false));
+      });
+
+      document.getElementById("toggle-roster-btn").addEventListener("click", () => {
+        showFullRoster = !showFullRoster;
+        document.getElementById("marquee-view").classList.toggle("hidden", showFullRoster);
+        document.getElementById("full-roster-view").classList.toggle("hidden", !showFullRoster);
+        document.getElementById("toggle-roster-btn").setAttribute("aria-expanded", String(showFullRoster));
+        document.getElementById("toggle-roster-label").textContent = showFullRoster ? "Back to compact strip" : "Browse all 17 partner organisations";
+        document.getElementById("toggle-roster-chevron").classList.toggle("rotate-180", showFullRoster);
+      });
+
+      document.querySelectorAll(".founder-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".founder-tab-btn").forEach((b) => {
+            b.className = "founder-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#2E3814] transition-colors";
+          });
+          btn.className = "founder-tab-btn cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#2E3814] text-white transition-colors";
+          document.getElementById("founder-tab-content").innerHTML = FOUNDER_TABS[btn.dataset.founderTab];
+        });
+      });
+
+      document.querySelectorAll(".t-filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTestimonialFilter = btn.dataset.tFilter;
+          document.querySelectorAll(".t-filter-btn").forEach((b) => {
+            const active = b.dataset.tFilter === activeTestimonialFilter;
+            b.className = `t-filter-btn cursor-pointer px-4 py-2 rounded-full text-xs font-semibold border transition-colors ${active ? "bg-[#2E3814] text-white border-[#2E3814]" : "bg-white text-[#2E3814] border-slate-200 hover:bg-slate-50"}`;
+          });
+          renderTestimonials();
+        });
+      });
+
+      document.getElementById("hero-call-btn").onclick = () => scrollToFormWithService("1-to-1 Executive & Leadership Coaching");
+      document.getElementById("kirsty-book-btn").onclick = () => scrollToFormWithService("1-to-1 Executive & Leadership Coaching");
+
+      const auditModal = document.getElementById("audit-modal");
+      document.getElementById("footer-audit-btn").addEventListener("click", () => auditModal.classList.remove("hidden"));
+      document.getElementById("close-audit-btn").addEventListener("click", () => auditModal.classList.add("hidden"));
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          auditModal.classList.add("hidden");
+          setMenuState(false);
+        }
+      });
+
+      const form = document.getElementById("discovery-form");
+      const errBox = document.getElementById("form-error-box");
+      const errList = document.getElementById("form-error-list");
+      const successBox = document.getElementById("form-success-box");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("tb-name").value.trim();
+        const company = document.getElementById("tb-company").value.trim();
+        const position = document.getElementById("tb-position").value.trim();
+        const email = document.getElementById("tb-email").value.trim();
+        const service = document.getElementById("tb-service").value;
+        const notes = document.getElementById("tb-notes").value.trim();
+
+        const errors = [];
+        if (!name) errors.push("Please enter your full name.");
+        if (!company) errors.push("Please enter your organisation.");
+        if (!position) errors.push("Please enter your role or position.");
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.push("Please enter a valid work email address.");
+
+        if (errors.length > 0) {
+          errList.innerHTML = errors.map((err) => `<li>${err}</li>`).join("");
+          errBox.classList.remove("hidden");
+          return;
+        }
+
+        errBox.classList.add("hidden");
+        form.classList.add("hidden");
+        successBox.classList.remove("hidden");
+        document.getElementById("success-name").textContent = name;
+        document.getElementById("success-service").textContent = service;
+        document.getElementById("form-mailto-link").href =
+          `mailto:kirsty@thinkbeing.co.uk?subject=${encodeURIComponent(`Think Being® Enquiry: ${service} — ${company}`)}&body=${encodeURIComponent(`Name: ${name}\nRole: ${position}\nOrganisation: ${company}\n\nNotes:\n${notes}`)}`;
+      });
+
+      document.getElementById("form-reset-btn").addEventListener("click", () => {
+        form.reset();
+        successBox.classList.add("hidden");
+        form.classList.remove("hidden");
+      });
+    });
+  </script>
+</body>
+</html>
