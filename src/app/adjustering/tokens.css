@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Adjustering — Three-Layer Architectural Editorial Design Tokens
+ * Matched directly to the outreach hero palette:
+ * Warm Ivory Paper (#FBF8F1), Deep Charcoal Ink (#1C1A17),
+ * Heritage Brass Gold (#C99035 / Accessible Text Gold #8F6014)
+ * ========================================================================== */
+
+.adj-theme {
+  --font-adj-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-adj-body: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  /* ── Layer 1: Primitive Tokens ─────────────────────────────────────────── */
+  --adj-ivory-50: #fbf8f1;
+  --adj-ivory-100: #f4eee1;
+  --adj-ivory-200: #e7decb;
+  --adj-white: #ffffff;
+
+  --adj-gold-500: #c99035; /* Primary brand gold pill & emblem */
+  --adj-gold-600: #b37c24; /* Hover fill */
+  --adj-gold-700: #8f6014; /* High-contrast AA/AAA text on ivory/white */
+  --adj-gold-frame: #d8be89; /* Architectural hairline frame */
+
+  --adj-ink-950: #1b1917; /* Primary charcoal ink */
+  --adj-ink-800: #2e2a25;
+  --adj-ink-600: #555048; /* Body secondary */
+  --adj-ink-500: #6b645a; /* Muted labels */
+
+  /* ── Layer 2: Semantic Tokens ──────────────────────────────────────────── */
+  --adj-bg-canvas: var(--adj-ivory-50);
+  --adj-bg-band: var(--adj-ivory-100);
+  --adj-bg-surface: var(--adj-white);
+  --adj-bg-dark: var(--adj-ink-950);
+
+  --adj-fg-primary: var(--adj-ink-950);
+  --adj-fg-body: var(--adj-ink-600);
+  --adj-fg-gold: var(--adj-gold-700);
+  --adj-border-subtle: var(--adj-ivory-200);
+}
+
+.adj-theme ::selection {
+  background-color: var(--adj-gold-500);
+  color: var(--adj-white);
+}
+
+.adj-theme h1,
+.adj-theme h2,
+.adj-theme h3,
+.adj-theme .font-adj-serif {
+  font-family: var(--font-adj-display);
+}
+
+.adj-theme .adj-num {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.adj-theme :focus-visible {
+  outline: 2px solid var(--adj-gold-700);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adj-theme * {
+    scroll-behavior: auto !important;
+  }
+}

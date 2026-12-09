@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Adjustering | Public Adjusters, Roofing, Siding &amp; Restoration (PA &amp; NJ)</title>
+  <meta
+    name="description"
+    content="When damage strikes, you need someone on your side. Adjustering connects homeowners and business owners across Philadelphia, Bucks, Montgomery &amp; NJ with licensed public adjusters, roofing contractors, and restoration experts."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', "Georgia", "serif"],
+            sans: ['"Inter"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --adj-ivory-50: #fbf8f1;
+      --adj-ivory-100: #f4eee1;
+      --adj-ivory-200: #e7decb;
+      --adj-gold-500: #c99035;
+      --adj-gold-600: #b37c24;
+      --adj-gold-700: #8f6014;
+      --adj-gold-frame: #d8be89;
+      --adj-ink-950: #1b1917;
+    }
+    body {
+      background-color: var(--adj-ivory-50);
+      color: var(--adj-ink-950);
+      font-family: "Inter", system-ui, sans-serif;
+    }
+    h1, h2, h3, .font-adj-serif {
+      font-family: "Playfair Display", Georgia, serif;
+    }
+    .adj-num {
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    ::selection {
+      background-color: var(--adj-gold-500);
+      color: #ffffff;
+    }
+    :focus-visible {
+      outline: 2px solid var(--adj-gold-700);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#C99035] selection:text-white">
+  <!-- ── HEADER ─────────────────────────────────────────────────────────────── -->
+  <header
+    id="site-header"
+    class="sticky top-0 z-40 bg-[#FBF8F1]/95 backdrop-blur-md border-b border-[#E7DECB]/70 transition-shadow"
+  >
+    <div class="max-w-[1320px] mx-auto px-5 sm:px-8 h-20 lg:h-[88px] flex items-center justify-between gap-4">
+      <a href="#top" class="shrink-0 flex items-center py-1 rounded-lg" aria-label="Adjustering Home">
+        <img
+          src="/assets/adjustering/logo-adjustering.png"
+          alt="Adjustering — Link • Claim • Restore"
+          class="h-10 sm:h-11 xl:h-12 w-auto object-contain"
+        />
+      </a>
+
+      <nav aria-label="Original site menu (non-linked preview)" class="hidden lg:flex items-center gap-4 xl:gap-6 text-[11px] xl:text-[12px] font-semibold tracking-[0.07em] uppercase text-[#2E2A25]">
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">Home</span>
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">About</span>
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">Public Adjusting</span>
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">Restoration</span>
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">Roofing/Siding</span>
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">Blog</span>
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">Contact Us</span>
+        <span class="whitespace-nowrap py-2 cursor-default select-none text-[#2E2A25]/90">Areas we Serve</span>
+        <a
+          href="#consultation-form"
+          class="whitespace-nowrap normal-case tracking-normal text-xs xl:text-sm font-semibold px-5 py-2.5 xl:px-6 xl:py-3 rounded-full bg-[#C99035] hover:bg-[#B37C24] text-white shadow-[0_8px_20px_-8px_rgba(201,144,53,0.65)] transition-colors ml-1"
+        >
+          Book Free Consultation
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2 lg:hidden">
+        <a
+          href="tel:+16107078414"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-[#C99035] text-white text-xs font-semibold min-h-[44px]"
+        >
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+          <span>Call</span>
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+          class="cursor-pointer inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#D8BE89] text-[#1B1917] bg-white"
+        >
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#FBF8F1] border-t border-[#E7DECB] px-5 py-5 shadow-lg">
+      <nav aria-label="Mobile original menu (non-linked preview)" class="flex flex-col space-y-1 text-sm font-semibold text-[#1B1917]">
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">Home</span>
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">About</span>
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">Public Adjusting</span>
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">Restoration</span>
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">Roofing/Siding</span>
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">Blog</span>
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">Contact Us</span>
+        <span class="px-3.5 py-2.5 rounded-xl text-[#2E2A25] cursor-default select-none">Areas we Serve</span>
+        <a href="#consultation-form" class="mobile-close-link mt-2 px-5 py-3.5 rounded-full bg-[#C99035] text-white font-semibold text-center">Book Free Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ── SECTION 1: OUTREACH HERO ─────────────────────────────────────────── -->
+    <section class="bg-[#FBF8F1] pt-6 pb-12 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20">
+      <div class="max-w-[1260px] mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6 sm:space-y-7">
+            <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-[#D8BE89] bg-[#FBF8F1]">
+              <span class="text-[11px] sm:text-xs font-semibold tracking-[0.15em] uppercase text-[#8F6014]">
+                PUBLIC ADJUSTERS • ROOFING • RESTORATION
+              </span>
+            </div>
+
+            <h1 class="text-[2.55rem] sm:text-[3.45rem] lg:text-[3.95rem] xl:text-[4.25rem] font-bold text-[#1B1917] leading-[1.06] tracking-[-0.02em]">
+              When damage strikes, you need someone <em class="italic font-semibold text-[#C99035]">on your side.</em>
+            </h1>
+
+            <p class="text-base sm:text-[18px] text-[#4E4A44] leading-[1.65] max-w-[56ch]">
+              <strong class="font-semibold text-[#1B1917]">Adjustering</strong> connects homeowners and business owners with licensed public adjusters, roofing contractors and restoration experts — so your claim is handled properly, from first inspection to final repair.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-1">
+              <button
+                type="button"
+                data-prefill-service="Public Adjusting Services"
+                data-prefill-urgency="Standard Review (Under 24 Hours)"
+                class="cursor-pointer inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#C99035] hover:bg-[#B37C24] text-white font-semibold text-sm sm:text-[15px] shadow-[0_12px_28px_-10px_rgba(201,144,53,0.6)] transition-all min-h-[48px]"
+              >
+                <span>Help Me With My Claim</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+
+              <button
+                type="button"
+                data-prefill-service="24/7 Emergency Services & Tarping"
+                data-prefill-urgency="24/7 Emergency Dispatch (Same-Day)"
+                class="cursor-pointer inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-white hover:bg-[#F4EEE1] text-[#1B1917] font-semibold text-sm sm:text-[15px] border border-[#1B1917]/35 transition-colors min-h-[48px]"
+              >
+                <span>Emergency Services</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="pt-7 border-t border-[#E7DECB] grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-[660px]">
+              <div>
+                <p class="font-adj-serif text-[20px] sm:text-[22px] font-semibold text-[#C99035] leading-snug">Licensed adjusters</p>
+                <p class="text-xs sm:text-[13px] text-[#555048] mt-1">on your side of the claim</p>
+              </div>
+              <div>
+                <p class="font-adj-serif text-[20px] sm:text-[22px] font-semibold text-[#C99035] leading-snug">Roofing • Siding</p>
+                <p class="text-xs sm:text-[13px] text-[#555048] mt-1">plus full property restoration</p>
+              </div>
+              <div>
+                <p class="font-adj-serif text-[20px] sm:text-[22px] font-semibold text-[#C99035] leading-snug">PA &amp; NJ</p>
+                <p class="text-xs sm:text-[13px] text-[#555048] mt-1">Philadelphia to Central Jersey</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative max-w-[440px] mx-auto lg:ml-auto lg:mr-0">
+              <div class="hidden sm:block absolute -top-3.5 -right-3.5 w-full h-full rounded-[24px] border border-[#D8BE89] pointer-events-none" aria-hidden="true"></div>
+              <div class="relative z-10 rounded-[20px] overflow-hidden bg-[#E7DECB] aspect-[4/4.65] shadow-[0_28px_60px_-24px_rgba(27,25,23,0.3)]">
+                <img
+                  src="/assets/adjustering/hero-adjuster.jpg"
+                  alt="Licensed public adjuster inspecting storm-damaged roof shingles and gutters on a suburban Pennsylvania home"
+                  class="w-full h-full object-cover object-[50%_18%]"
+                />
+              </div>
+              <a
+                href="tel:+16107078414"
+                class="sm:absolute sm:bottom-6 sm:-left-10 z-20 mt-4 sm:mt-0 block bg-[#FBF8F1]/95 backdrop-blur-sm border border-[#E7DECB] rounded-2xl px-5 py-3.5 shadow-[0_18px_40px_-14px_rgba(27,25,23,0.22)] hover:border-[#C99035] transition-colors"
+              >
+                <span class="block font-adj-serif text-lg sm:text-xl font-bold text-[#1B1917] leading-tight">Free consultation</span>
+                <span class="block text-xs sm:text-[13px] font-semibold text-[#966619] mt-1">(610) 707-8414 • Huntingdon Valley, PA</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: TRACK RECORD & INTERACTIVE CLAIM MATCHER ──────────────── -->
+    <section class="bg-white border-y border-[#E7DECB] py-12 lg:py-16">
+      <div class="max-w-[1260px] mx-auto px-5 sm:px-8 space-y-12">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 pb-10 border-b border-[#E7DECB]">
+          <div class="space-y-1">
+            <p class="font-adj-serif adj-num text-3xl sm:text-4xl font-bold text-[#1B1917]">50+</p>
+            <p class="text-sm font-semibold text-[#8F6014]">Satisfied Clients</p>
+            <p class="text-xs sm:text-[13px] text-[#555048]">Homeowners &amp; commercial property owners across PA &amp; NJ</p>
+          </div>
+          <div class="space-y-1">
+            <p class="font-adj-serif adj-num text-3xl sm:text-4xl font-bold text-[#1B1917]">60+</p>
+            <p class="text-sm font-semibold text-[#8F6014]">Projects Completed</p>
+            <p class="text-xs sm:text-[13px] text-[#555048]">Coordinated from first claim inspection through final repair</p>
+          </div>
+          <div class="space-y-1">
+            <p class="font-adj-serif adj-num text-3xl sm:text-4xl font-bold text-[#1B1917]">20+</p>
+            <p class="text-sm font-semibold text-[#8F6014]">Vetted Local Experts</p>
+            <p class="text-xs sm:text-[13px] text-[#555048]">Licensed public adjusters, certified roofers &amp; siding pros</p>
+          </div>
+          <div class="space-y-1">
+            <p class="font-adj-serif adj-num text-3xl sm:text-4xl font-bold text-[#1B1917]">$0</p>
+            <p class="text-sm font-semibold text-[#8F6014]">Upfront Referral Cost</p>
+            <p class="text-xs sm:text-[13px] text-[#555048]">Free matching — only pay specialists if you move forward</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+          <div class="lg:col-span-6 space-y-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <h2 class="text-2xl sm:text-3xl lg:text-[2.2rem] font-bold text-[#1B1917] leading-tight">
+                Not sure whether to call an adjuster or a contractor <em class="italic text-[#C99035]">first?</em>
+              </h2>
+              <p class="text-sm sm:text-base text-[#4E4A44] leading-relaxed">
+                Calling a contractor before your loss is documented can leave hidden damage out of your settlement. Select your damage type and location to preview the exact team Adjustering matches for you.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#6B645A] mb-2.5">1. Select Property Damage Type</p>
+                <div id="triage-buttons" class="flex flex-wrap gap-2"></div>
+              </div>
+              <div>
+                <label for="triage-region" class="block text-xs font-semibold uppercase tracking-[0.12em] text-[#6B645A] mb-2">2. Select Property Region (PA &amp; NJ)</label>
+                <select id="triage-region" class="w-full sm:max-w-sm rounded-xl bg-[#FBF8F1] border border-[#D8BE89] px-4 py-3 text-sm font-medium text-[#1B1917]">
+                  <option value="Philadelphia">Philadelphia</option>
+                  <option value="Bucks County, PA" selected>Bucks County, PA</option>
+                  <option value="Montgomery County, PA">Montgomery County, PA</option>
+                  <option value="Chester / Delaware County">Chester / Delaware County</option>
+                  <option value="South / Central New Jersey">South / Central New Jersey</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div id="triage-card" class="h-full rounded-2xl bg-[#FBF8F1] border border-[#E7DECB] p-6 sm:p-8 flex flex-col justify-between space-y-6"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: CORE SERVICES ─────────────────────────────────────────── -->
+    <section id="services" class="bg-[#FBF8F1] py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-[1260px] mx-auto px-5 sm:px-8 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <h2 class="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-[#1B1917] leading-tight">
+            One trusted network from <em class="italic text-[#C99035]">claim negotiation</em> to final roof &amp; siding repair.
+          </h2>
+          <p class="text-base sm:text-lg text-[#4E4A44] leading-relaxed">
+            Whether your property suffered fire, water, storm, mold, or exterior damage, Adjustering connects you with licensed PA &amp; NJ specialists tailored to your loss.
+          </p>
+        </div>
+
+        <div id="service-tabs" role="tablist" aria-label="Adjustering core services" class="flex flex-wrap gap-2.5"></div>
+        <div id="service-panel" class="rounded-3xl bg-white border border-[#E7DECB] p-6 sm:p-10 shadow-[0_24px_60px_-32px_rgba(27,25,23,0.14)]"></div>
+
+        <!-- Fire Perils Grid -->
+        <div class="rounded-3xl bg-white border border-[#E7DECB] p-6 sm:p-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-11 h-11 rounded-2xl bg-[#FBF8F1] border border-[#D8BE89] text-[#8F6014] flex items-center justify-center shrink-0">
+                <i data-lucide="flame" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="text-xl sm:text-2xl font-bold text-[#1B1917]">Fire &amp; Smoke Damage Claims in Greater Philadelphia</h3>
+                <p class="text-sm text-[#4E4A44] mt-1">Protecting homeowners from lowball settlements and hidden soot/HVAC exclusions — with zero upfront cost.</p>
+              </div>
+            </div>
+            <button
+              id="toggle-fire-btn"
+              type="button"
+              aria-expanded="true"
+              class="cursor-pointer self-start sm:self-center inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#D8BE89] bg-[#FBF8F1] hover:bg-[#F4EEE1] text-xs font-semibold text-[#1B1917] min-h-[44px]"
+            >
+              <span>Hide 6 Fire Claim Types</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 rotate-180 transition-transform"></i>
+            </button>
+          </div>
+          <div id="fire-perils-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-6 pt-6 border-t border-[#E7DECB]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: LINK • CLAIM • RESTORE ────────────────────────────────── -->
+    <section class="bg-[#1B1917] text-[#FBF8F1] py-16 lg:py-24">
+      <div class="max-w-[1260px] mx-auto px-5 sm:px-8 space-y-12">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl space-y-3">
+            <h2 class="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-white leading-tight">
+              From disaster to pre-loss condition in <em class="italic text-[#E0A84B]">three clear steps.</em>
+            </h2>
+            <p class="text-base text-[#D6CEC0] leading-relaxed">
+              Adjustering removes the stress of navigating policy fine print and vetting contractors alone — staying involved from first call to final walkthrough.
+            </p>
+          </div>
+          <a href="tel:+16107078414" class="self-start lg:self-auto inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-[#C99035] hover:bg-[#B37C24] text-white font-semibold text-sm transition-colors min-h-[48px]">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>24/7 Dispatch: (610) 707-8414</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-2xl bg-[#25221E] border border-[#3A352E] p-7 flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold tracking-[0.16em] uppercase text-[#E0A84B]">01 • LINK</span>
+                <span class="w-10 h-10 rounded-full bg-[#1B1917] border border-[#3A352E] text-[#E0A84B] flex items-center justify-center"><i data-lucide="umbrella" class="w-4 h-4"></i></span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white leading-snug">One call connects your entire recovery team</h3>
+              <p class="text-sm text-[#D6CEC0] leading-relaxed">Share your property location and damage type. Within 24 hours (or same-day 24/7 for emergencies), we match you with a vetted local public adjuster and restoration or roofing specialist.</p>
+            </div>
+            <p class="pt-4 border-t border-[#3A352E] text-xs font-medium text-[#E0A84B]">Free referral service — zero obligation or upfront cost.</p>
+          </div>
+          <div class="rounded-2xl bg-[#25221E] border border-[#3A352E] p-7 flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold tracking-[0.16em] uppercase text-[#E0A84B]">02 • CLAIM</span>
+                <span class="w-10 h-10 rounded-full bg-[#1B1917] border border-[#3A352E] text-[#E0A84B] flex items-center justify-center"><i data-lucide="file-search" class="w-4 h-4"></i></span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white leading-snug">Policy-backed documentation &amp; negotiation</h3>
+              <p class="text-sm text-[#D6CEC0] leading-relaxed">Your licensed public adjuster inspects visible and hidden damage—from roof decking to HVAC smoke infiltration—and negotiates directly with your insurer to prevent lowball settlements.</p>
+            </div>
+            <p class="pt-4 border-t border-[#3A352E] text-xs font-medium text-[#E0A84B]">Built to maximize lawful coverage under your policy.</p>
+          </div>
+          <div class="rounded-2xl bg-[#25221E] border border-[#3A352E] p-7 flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold tracking-[0.16em] uppercase text-[#E0A84B]">03 • RESTORE</span>
+                <span class="w-10 h-10 rounded-full bg-[#1B1917] border border-[#3A352E] text-[#E0A84B] flex items-center justify-center"><i data-lucide="hammer" class="w-4 h-4"></i></span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white leading-snug">Code-compliant repair to pre-loss condition</h3>
+              <p class="text-sm text-[#D6CEC0] leading-relaxed">While your claim advances, insured roofing, siding, and restoration crews execute emergency tarping, mitigation, and full reconstruction so your property returns stronger.</p>
+            </div>
+            <p class="pt-4 border-t border-[#3A352E] text-xs font-medium text-[#E0A84B]">We follow up end-to-end so you're never left hanging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: TESTIMONIALS ──────────────────────────────────────────── -->
+    <section id="testimonials" class="bg-[#F4EEE1] border-y border-[#E7DECB] py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-[1260px] mx-auto px-5 sm:px-8 space-y-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl space-y-2.5">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#1B1917] leading-tight">
+              Trusted by PA &amp; NJ homeowners, <em class="italic text-[#8F6014]">property managers &amp; business owners.</em>
+            </h2>
+            <p class="text-sm sm:text-base text-[#4E4A44]">Real stories from storm, fire, roofing, and siding clients matched through Adjustering.</p>
+          </div>
+          <div id="testimonial-filters" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div id="testimonial-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6: SERVICE AREAS ─────────────────────────────────────────── -->
+    <section id="areas" class="bg-white py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-[1260px] mx-auto px-5 sm:px-8 space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-7 space-y-3">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#1B1917] leading-tight">
+              Local coverage across <em class="italic text-[#C99035]">Greater Philadelphia &amp; New Jersey.</em>
+            </h2>
+            <p class="text-sm sm:text-base text-[#4E4A44] leading-relaxed max-w-2xl">
+              Headquartered in Huntingdon Valley, PA, our vetted adjuster and contractor network dispatches across Bucks, Montgomery, Philadelphia, Chester, Delaware, South Jersey, and Central Jersey.
+            </p>
+          </div>
+          <div class="lg:col-span-5 relative">
+            <label for="town-search" class="sr-only">Filter towns in selected county</label>
+            <i data-lucide="search" class="w-4 h-4 text-[#6B645A] absolute left-4 top-1/2 -translate-y-1/2"></i>
+            <input
+              id="town-search"
+              type="search"
+              placeholder="Search towns in Bucks County, PA..."
+              class="w-full rounded-full bg-[#FBF8F1] border border-[#D8BE89] pl-11 pr-4 py-3 text-sm text-[#1B1917]"
+            />
+          </div>
+        </div>
+
+        <div id="county-tabs" class="flex flex-wrap gap-2.5"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div id="county-panel" class="lg:col-span-8 rounded-2xl bg-[#FBF8F1] border border-[#E7DECB] p-6 sm:p-8 space-y-5"></div>
+          <div class="lg:col-span-4 rounded-2xl bg-[#1B1917] text-[#FBF8F1] p-6 sm:p-7 space-y-5">
+            <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#E0A84B]">
+              <i data-lucide="home" class="w-4 h-4"></i>
+              <span>Your Claim Resource Center</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-white">Huntingdon Valley Office</h3>
+              <p class="text-sm text-[#D6CEC0] mt-2 leading-relaxed">1079 Old Ford Road, Huntingdon Valley, PA 19006, United States</p>
+            </div>
+            <div class="space-y-2.5 pt-2 border-t border-[#3A352E] text-sm">
+              <a href="tel:+16107078414" class="flex items-center gap-2.5 text-white hover:text-[#E0A84B] font-semibold">
+                <i data-lucide="phone" class="w-4 h-4 text-[#E0A84B]"></i>
+                <span>(610) 707-8414</span>
+              </a>
+              <a href="mailto:rene@adjustering.com" class="flex items-center gap-2.5 text-[#D6CEC0] hover:text-[#E0A84B]">
+                <i data-lucide="mail" class="w-4 h-4 text-[#E0A84B]"></i>
+                <span>rene@adjustering.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 7: FAQ ───────────────────────────────────────────────────── -->
+    <section id="faq" class="bg-[#FBF8F1] border-t border-[#E7DECB] py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-[1000px] mx-auto px-5 sm:px-8 space-y-10">
+        <div class="text-center max-w-2xl mx-auto space-y-2.5">
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#1B1917]">Frequently Asked <em class="italic text-[#C99035]">Questions</em></h2>
+          <p class="text-sm sm:text-base text-[#4E4A44]">Clear answers on our free referral model, adjuster licensing, response times, and PA/NJ coverage.</p>
+        </div>
+        <div id="faq-list" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 8: CONSULTATION FORM ─────────────────────────────────────── -->
+    <section id="consultation-form" class="bg-white border-t border-[#E7DECB] py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-[1260px] mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-5 space-y-6">
+            <div class="space-y-3">
+              <h2 class="text-3xl sm:text-4xl font-bold text-[#1B1917] leading-tight">Book your free <em class="italic text-[#C99035]">consultation</em></h2>
+              <p class="text-sm sm:text-base text-[#4E4A44] leading-relaxed">
+                Whether you need a licensed public adjuster in Philadelphia, emergency roof tarping in Bucks or Montgomery County, or siding repair in Central Jersey, we match you within 24 hours — at zero upfront referral cost.
+              </p>
+            </div>
+            <div class="rounded-2xl bg-[#FBF8F1] border border-[#E7DECB] p-6 space-y-4">
+              <div class="flex items-start gap-3">
+                <i data-lucide="phone" class="w-4 h-4 text-[#8F6014] shrink-0 mt-1"></i>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-[#6B645A]">Direct &amp; 24/7 Emergency Line</p>
+                  <a href="tel:+16107078414" class="text-base font-bold text-[#1B1917] hover:text-[#8F6014]">(610) 707-8414</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="mail" class="w-4 h-4 text-[#8F6014] shrink-0 mt-1"></i>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-[#6B645A]">Email Claim Support</p>
+                  <a href="mailto:rene@adjustering.com" class="text-sm font-semibold text-[#1B1917] hover:text-[#8F6014]">rene@adjustering.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="w-4 h-4 text-[#8F6014] shrink-0 mt-1"></i>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-[#6B645A]">Headquarters</p>
+                  <p class="text-sm text-[#2E2A25]">1079 Old Ford Road, Huntingdon Valley, PA 19006, United States</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-[#FBF8F1] border border-[#E7DECB] p-6 sm:p-10 shadow-[0_20px_50px_-28px_rgba(27,25,23,0.16)]">
+              <form id="adj-form" novalidate class="space-y-5">
+                <div id="adj-form-errors" class="hidden rounded-xl bg-red-50 border border-red-200 p-4 text-sm text-red-900 space-y-1"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="adj-name" class="block text-xs font-semibold text-[#2E2A25] mb-1.5">Full Name *</label>
+                    <input id="adj-name" type="text" required placeholder="Mike Reynolds" class="w-full rounded-xl bg-white text-[#1B1917] px-4 py-3 text-sm border border-[#D8BE89]" />
+                  </div>
+                  <div>
+                    <label for="adj-phone" class="block text-xs font-semibold text-[#2E2A25] mb-1.5">Phone Number *</label>
+                    <input id="adj-phone" type="tel" required placeholder="(610) 555-0148" class="w-full rounded-xl bg-white text-[#1B1917] px-4 py-3 text-sm border border-[#D8BE89]" />
+                  </div>
+                  <div>
+                    <label for="adj-email" class="block text-xs font-semibold text-[#2E2A25] mb-1.5">Email Address *</label>
+                    <input id="adj-email" type="email" required placeholder="homeowner@example.com" class="w-full rounded-xl bg-white text-[#1B1917] px-4 py-3 text-sm border border-[#D8BE89]" />
+                  </div>
+                  <div>
+                    <label for="adj-location" class="block text-xs font-semibold text-[#2E2A25] mb-1.5">City / County (PA or NJ) *</label>
+                    <input id="adj-location" type="text" required value="Huntingdon Valley / Montgomery County" class="w-full rounded-xl bg-white text-[#1B1917] px-4 py-3 text-sm border border-[#D8BE89]" />
+                  </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="adj-service" class="block text-xs font-semibold text-[#2E2A25] mb-1.5">How Can We Help?</label>
+                    <select id="adj-service" class="w-full rounded-xl bg-white text-[#1B1917] px-4 py-3 text-sm border border-[#D8BE89]">
+                      <option value="Public Adjusting Services">Public Adjusting Services</option>
+                      <option value="24/7 Emergency Services & Tarping">24/7 Emergency Services &amp; Tarping</option>
+                      <option value="Roofing & Storm Repair">Roofing &amp; Storm Repair</option>
+                      <option value="Siding & Gutter Restoration">Siding &amp; Gutter Restoration</option>
+                      <option value="Property Restoration Services">Property Restoration Services</option>
+                      <option value="Fire & Smoke Claim Advocacy">Fire &amp; Smoke Claim Advocacy</option>
+                      <option value="Water Damage & Leak Investigation">Water Damage &amp; Leak Investigation</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="adj-urgency" class="block text-xs font-semibold text-[#2E2A25] mb-1.5">Response Timeline</label>
+                    <select id="adj-urgency" class="w-full rounded-xl bg-white text-[#1B1917] px-4 py-3 text-sm border border-[#D8BE89]">
+                      <option value="Standard Review (Under 24 Hours)">Standard Review (Under 24 Hours)</option>
+                      <option value="24/7 Emergency Dispatch (Same-Day)">24/7 Emergency Dispatch (Same-Day)</option>
+                      <option value="Denied or Lowball Claim Second Opinion">Denied or Lowball Claim Second Opinion</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+                  <label for="adj-details" class="block text-xs font-semibold text-[#2E2A25] mb-1.5">Briefly Describe the Property Damage (Optional)</label>
+                  <textarea id="adj-details" rows="3" placeholder="e.g., Wind tore shingles near the ridge last night, water stain showing on upstairs ceiling..." class="w-full rounded-xl bg-white text-[#1B1917] px-4 py-3 text-sm border border-[#D8BE89]"></textarea>
+                </div>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                  <p class="text-xs text-[#555048]">100% free referral matching. Adjustering only connects you with licensed, insured PA &amp; NJ experts.</p>
+                  <button type="submit" class="cursor-pointer shrink-0 inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#C99035] hover:bg-[#B37C24] text-white font-semibold text-sm transition-colors min-h-[48px]">
+                    <span>Request Free Claim Review</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </form>
+              <div id="adj-form-success" class="hidden py-8 text-center space-y-4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────────────────────── -->
+  <footer class="bg-[#1B1917] text-[#D6CEC0] pt-12 pb-24">
+    <div class="max-w-[1260px] mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-[#3A352E]">
+      <div class="space-y-2.5">
+        <img src="/assets/adjustering/logo-adjustering-light.png" alt="Adjustering — Link • Claim • Restore" class="h-11 w-auto object-contain" />
+        <p class="text-xs text-[#BFB6A6]">1079 Old Ford Road, Huntingdon Valley, PA 19006, United States • (610) 707-8414</p>
+      </div>
+      <div aria-label="Original footer menu (non-linked preview)" class="flex flex-wrap items-center gap-5 text-xs font-medium text-[#D6CEC0]">
+        <span class="cursor-default select-none">Home</span>
+        <span class="cursor-default select-none">About</span>
+        <span class="cursor-default select-none">Public Adjusting</span>
+        <span class="cursor-default select-none">Restoration</span>
+        <span class="cursor-default select-none">Roofing/Siding</span>
+        <span class="cursor-default select-none">Blog</span>
+        <span class="cursor-default select-none">Contact Us</span>
+      </div>
+    </div>
+    <div class="max-w-[1260px] mx-auto px-5 sm:px-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#BFB6A6]">
+      <span>© 2025–2026 Adjustering. Adjustering is a DBA of EVENING2REMEMBER INC.</span>
+      <div class="flex flex-wrap items-center gap-4">
+        <button id="open-audit-btn" type="button" class="cursor-pointer text-[#E0A84B] font-semibold hover:underline">View Live Site Audit &amp; Redesign Notes</button>
+        <span>•</span>
+        <span>Redesign demo by <a href="https://miskathossain.net/" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">Miskat Hossain</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── FLOATING AUDIT & DEMO BAR ──────────────────────────────────────── -->
+  <div role="complementary" aria-label="Live site audit and redesign credit" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-24px)] sm:w-auto max-w-[96vw]">
+    <div class="flex flex-wrap sm:flex-nowrap items-center justify-center gap-2 sm:gap-3.5 px-4 sm:px-5 py-2.5 rounded-full bg-[#1B1917]/95 backdrop-blur-md border border-[#3A352E] text-[#FBF8F1] shadow-[0_18px_40px_-12px_rgba(27,25,23,0.48)] text-xs sm:text-[13px]">
+      <button id="open-audit-float-btn" type="button" class="cursor-pointer inline-flex items-center gap-1.5 font-semibold text-[#E0A84B] hover:text-white transition-colors whitespace-nowrap">
+        <i data-lucide="file-search" class="w-3.5 h-3.5 shrink-0"></i>
+        <span>View Live Site Audit &amp; Redesign Notes</span>
+      </button>
+      <span class="text-[#6B645A]" aria-hidden="true">•</span>
+      <span class="text-[#D6CEC0] whitespace-nowrap">
+        Redesign demo by <a href="https://miskathossain.net/" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-[#E0A84B] underline underline-offset-2 transition-colors">Miskat Hossain</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- ── AUDIT MODAL ────────────────────────────────────────────────────────── -->
+  <div id="audit-modal" role="dialog" aria-modal="true" aria-labelledby="audit-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="bg-white text-[#1B1917] rounded-2xl border border-[#E7DECB] max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 z-10 bg-[#1B1917] text-white px-6 py-4 flex items-center justify-between gap-4 border-b border-[#3A352E]">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#E0A84B]">Conversion, UX &amp; Technical Audit</p>
+          <h3 id="audit-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">Executive Site Audit: adjustering.com</h3>
+          <p class="text-xs text-[#D6CEC0] mt-0.5">Prepared by Miskat Hossain • Web Strategist &amp; Conversion Designer</p>
+        </div>
+        <button id="close-audit-btn" type="button" aria-label="Close site audit modal" class="cursor-pointer p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="audit-rows" class="p-6 sm:p-7 space-y-6"></div>
+    </div>
+  </div>
+
+  <script>
+    const DAMAGE_TRIAGE = [
+      { id: "storm-roof", shortLabel: "Storm & Roof", label: "Storm, Wind & Hail Roof Damage", matchedTeam: "Licensed Storm Public Adjuster + Certified Roofing Crew", responseSla: "Same-day 24/7 emergency tarping • Full match under 24 hours", claimCoverageNote: "We pair policy-backed shingle & flashing documentation with code-compliant roofing estimates.", firstSteps: ["Emergency roof tarping to prevent secondary interior leaks", "Full hail, wind-lift, and fascia/gutter claim documentation", "Transparent insurance-backed roof repair or replacement estimate"], recommendedService: "Roofing & Storm Claim Review" },
+      { id: "fire-smoke", shortLabel: "Fire & Smoke", label: "Fire, Soot & Smoke Infiltration", matchedTeam: "Senior Fire Public Adjuster + Structural Restoration Team", responseSla: "Priority dispatch under 24 hours • Zero upfront fee", claimCoverageNote: "Hidden soot inside HVAC ducts, framing, and personal contents is documented so insurers don't underpay.", firstSteps: ["Board-up, structural safety check, and temporary housing claim support", "Line-by-line documentation of smoke, soot, and HVAC contamination", "Full pre-loss interior and exterior restoration coordination"], recommendedService: "Fire & Smoke Claim Advocacy" },
+      { id: "water-pipe", shortLabel: "Water & Leaks", label: "Burst Pipe, Flood & Ceiling Leaks", matchedTeam: "Water Loss Public Adjuster + Mitigation & Leak Specialists", responseSla: "24/7 emergency water extraction • Adjuster match within 24 hrs", claimCoverageNote: "Moisture mapping catches hidden subfloor and drywall saturation before mold develops.", firstSteps: ["Immediate source leak detection and moisture mitigation", "Complete drywall, flooring, and cabinet loss valuation", "Mold prevention monitoring and insurer negotiation"], recommendedService: "Water Damage & Leak Investigation" },
+      { id: "siding-exterior", shortLabel: "Siding & Exterior", label: "Siding, Gutters & Exterior Impact", matchedTeam: "Exterior Claim Specialist + Certified Siding & Gutter Crew", responseSla: "Fast single-call estimate • Match within 24 hours", claimCoverageNote: "Seamless matching for vinyl, fiber cement, wood, and composite siding plus proper roofline drainage.", firstSteps: ["Inspection for hail cracks, wind detachment, and matching-siding rules", "Single transparent repair or full tear-off replacement quote", "Seamless gutter installation & drainage protection"], recommendedService: "Siding & Gutter Restoration" },
+      { id: "mold-structural", shortLabel: "Mold & Structural", label: "Mold Growth & Structural Damage", matchedTeam: "Mold & Structural Public Adjuster + Certified Remediation Pros", responseSla: "Inspection match within 24 hours • Licensed & insured network", claimCoverageNote: "Meticulous structural evidence protects homeowners from denied mold or foundation claims.", firstSteps: ["Air quality, moisture-source tracing, and structural framing check", "Policy coverage review for underlying water or storm triggers", "Safe containment, remediation, and rebuild coordination"], recommendedService: "Mold & Structural Claim Review" }
+    ];
+
+    const SERVICES = [
+      { id: "claims", navLabel: "Claims Adjusting", title: "Public Adjusting Services", subtitle: "Advocates who work for you — never the insurance company.", description: "We match you with licensed public adjusters who specialize in fire, water, storm, mold, smoke, structural, and theft claims. They handle documentation, inspection, policy interpretation, and insurer negotiation from start to final settlement.", image: "/assets/adjustering/service-claims.jpg", imageAlt: "Licensed public adjuster reviewing property damage claim documentation with homeowners", highlights: [{ name: "Fire, Smoke & Soot Claims", detail: "Kitchen, electrical, HVAC, and basement fires documented across structure, ductwork, and belongings." }, { name: "Storm, Wind & Water Claims", detail: "Roof uplift, fallen trees, burst pipes, and interior ceiling saturation built to prevent lowball payouts." }, { name: "Mold & Structural Advocacy", detail: "Detailed evidence for hidden moisture, cracked walls, and framing issues insurers often overlook." }], outcomes: ["Zero upfront referral fee — pay only if you hire a specialist", "Full documentation before adjusters or contractors miss hidden damage", "Dedicated advocate handling carrier pushback and claim delays"], ctaLabel: "Request Public Adjuster Match", formOption: "Public Adjusting Services" },
+      { id: "restoration", navLabel: "Property Restoration", title: "Emergency & Full Property Restoration", subtitle: "From 24/7 emergency stabilization to pre-loss condition.", description: "We connect you with trusted, licensed restoration contractors who handle everything from immediate board-up, water extraction, and temporary damage control to full structural and interior reconstruction.", image: "/assets/adjustering/service-restoration.jpg", imageAlt: "Restored Pennsylvania residential exterior with new siding and architectural finishes", highlights: [{ name: "24/7 Emergency Damage Control", detail: "Rapid response for storm openings, active leaks, fire board-ups, and emergency stabilization." }, { name: "Pre-Loss Interior Reconstruction", detail: "Drywall, flooring, framing, cabinetry, and smoke odor elimination coordinated alongside your claim." }, { name: "Single Vetted Point of Contact", detail: "Skip calling ten contractors — get paired with insured local crews matched to your loss scope." }], outcomes: ["Same-day emergency availability across PA & NJ", "Every restoration contractor is fully licensed, insured, and vetted", "Repair timelines aligned directly with your claim progress"], ctaLabel: "Request Restoration Crew", formOption: "Property Restoration Services" },
+      { id: "roofing", navLabel: "Roofing Services", title: "Insurance-Backed Roofing & Leak Detection", subtitle: "Storm damage repair, emergency tarping, and full roof replacement.", description: "We connect you with certified PA and NJ roofing contractors experienced in storm damage repair, insurance-backed roof replacement, emergency roof tarping, and precision interior/exterior leak detection.", image: "/assets/adjustering/service-roofing.jpg", imageAlt: "Freshly installed dark architectural shingle roof on a suburban Pennsylvania home", highlights: [{ name: "Emergency Roof Tarping", detail: "Fast protective tarping after fallen trees or high winds to stop rain before it ruins ceilings." }, { name: "Insurance-Backed Roof Replacement", detail: "Code-compliant shingle, flashing, and underlayment specs aligned with your approved claim scope." }, { name: "Roof & Attic Leak Investigation", detail: "Diagnostic inspection for stubborn leaks, chimney flashing failures, and hidden attic moisture." }], outcomes: ["Fast quote turnaround without chasing multiple roofers", "Built to Pennsylvania & New Jersey municipal building codes", "Seamless handoff between your public adjuster and roofing crew"], ctaLabel: "Get a Roofing Assessment", formOption: "Roofing & Storm Repair" },
+      { id: "siding", navLabel: "Siding & Gutters", title: "Siding Restoration & Seamless Gutters", subtitle: "Vinyl, fiber cement, wood, composite siding & roofline drainage.", description: "Restore the protection and curb appeal of your home or commercial building. We match you with experienced siding and gutter contractors who deliver clean replacements integrated smoothly with your insurance claim.", image: "/assets/adjustering/service-restoration.jpg", imageAlt: "Restored lap siding, white trim, and seamless gutters on a Northeast residential home", highlights: [{ name: "Vinyl, Fiber Cement & Wood Siding", detail: "Targeted storm-panel repairs or complete tear-off replacements that preserve architectural value." }, { name: "Seamless Gutter Installation", detail: "Custom-measured gutters tailored to your roofline to protect foundations, soffits, and siding." }, { name: "Gutter Cleaning & Maintenance", detail: "Preventive clearing and drainage checks to stop seasonal ice dams and fascia rot." }], outcomes: ["Transparent, fair pricing without endless contractor outreach", "Weather-tight exterior envelope engineered for Northeast storms", "Consistent quality across Central Jersey, South Jersey & PA"], ctaLabel: "Request Siding & Gutter Quote", formOption: "Siding & Gutter Restoration" }
+    ];
+
+    const FIRE_PERILS = [
+      { title: "Kitchen Fires", description: "Cooking, grease, or appliance fires leaving behind cabinet damage, soot, and concealed structural loss." },
+      { title: "Electrical & Wiring Fires", description: "Faulty wiring or overloaded circuits common in older Greater Philadelphia homes and commercial buildings." },
+      { title: "HVAC & Furnace Fires", description: "Heating malfunctions that push smoke residue and odor contamination throughout ductwork and walls." },
+      { title: "Basement Fires", description: "Panel or dryer fires causing both structural charring below and heavy smoke or water damage upstairs." },
+      { title: "Vehicle Impact & Fire", description: "Comprehensive documentation of structural collision impact alongside resulting fire and smoke loss." },
+      { title: "Whole-Home Smoke Infiltration", description: "Even without open flames in every room, smoke travels through vents and framing, affecting personal property." }
+    ];
+
+    const TESTIMONIALS = [
+      { quote: "When a tree fell on my roof during a storm, they connected me with both an adjuster and contractor within hours. Everyone they recommended was professional and experienced. I got my claim approved and repairs done faster.", author: "Mike R.", role: "Business Owner", category: "Claims & Fire", location: "Greater Philadelphia" },
+      { quote: "I was nervous about the process after a kitchen fire, but this service made it simple. I was matched with a great adjuster and a restoration team that handled everything. I didn’t even have to lift a finger.", author: "Sarah L.", role: "Homeowner", category: "Claims & Fire", location: "Montgomery County, PA" },
+      { quote: "They don’t just throw you a name and leave you hanging. They truly stay involved, make sure you're connected with the right people, and follow up to see how it's going. Felt like I had a personal advocate the whole time.", author: "John G.", role: "Property Manager", category: "Claims & Fire", location: "Bucks County, PA" },
+      { quote: "Adjustering made the process of finding a roofing contractor incredibly easy. I received a quote in just 20 minutes — super efficient!", author: "Abreham Mathew", role: "Homeowner", category: "Roofing & Emergency", location: "PA Metro" },
+      { quote: "When a storm hit, Adjustering connected me with an emergency roof repair team within the hour. Absolute lifesaver!", author: "Eabu Mathson", role: "Homeowner", category: "Roofing & Emergency", location: "Bucks / Montgomery, PA" },
+      { quote: "Thanks to Adjustering, I got affordable siding repair in Central Jersey without making a single call. Quick, easy, and hassle-free!", author: "Sophia Nguyen", role: "Homeowner", category: "Siding & Full Service", location: "Central Jersey, NJ" }
+    ];
+
+    const COUNTIES = [
+      { id: "bucks", name: "Bucks County, PA", countLabel: "26 Communities", summary: "Rapid public adjuster and storm roofing dispatch across Lower, Central, and Upper Bucks County.", towns: ["Bensalem", "Bristol", "Buckingham", "Chalfont", "Churchville", "Croydon", "Doylestown", "Fairless Hills", "Feasterville Trevose", "Furlong", "Holland", "Ivyland", "Jamison", "Langhorne", "Levittown", "Morrisville", "New Hope", "Newtown", "Northampton Township", "Richboro", "Southampton", "Warminster", "Warrington", "Washington Crossing", "Wrightstown", "Yardley"] },
+      { id: "montgomery", name: "Montgomery County, PA", countLabel: "9+ Communities", summary: "Headquartered in Huntingdon Valley on Old Ford Road — immediate on-site support throughout Montgomery County.", towns: ["Huntingdon Valley", "Abington", "Elkins Park", "Glenside", "Hatboro", "Horsham", "Jenkintown", "Willow Grove", "Wyncote"] },
+      { id: "philadelphia-metro", name: "Philadelphia, Chester & Delaware", countLabel: "Tri-County Metro", summary: "Full residential and commercial claim representation across Philadelphia County, Chester County, and Delaware County.", towns: ["Northeast Philadelphia", "Center City & Metro Philadelphia", "Chester County", "Delaware County"] },
+      { id: "new-jersey", name: "South & Central New Jersey", countLabel: "NJ Coverage", summary: "Licensed New Jersey public adjusters, roofers, and siding crews serving homeowners from South Jersey through Central Jersey.", towns: ["Central Jersey", "South Jersey"] }
+    ];
+
+    const FAQS = [
+      { question: "What does your service do exactly?", answer: "We specialize in connecting homeowners and business owners with licensed public adjusters and trusted restoration professionals, roofing, and siding experts in their local area. We don’t handle claims or repairs directly—we match and coordinate you with vetted qualified experts who do." },
+      { question: "Is your referral service free?", answer: "Yes! Our referral service is completely free to use. We connect you with vetted professionals, and you only pay the public adjuster, roofing/siding specialist, or restoration contractor if and when you choose to move forward with them." },
+      { question: "How fast can I get help after I contact you?", answer: "We aim to match you with a licensed public adjuster, roofing/siding expert, or restoration professional within 24 hours or less. For emergency storm, fire, or water situations, our partners are often available same-day, 24/7." },
+      { question: "Are the adjusters and contractors you refer licensed and insured?", answer: "Absolutely. Every professional in our network is fully licensed, insured, and vetted for quality, local code compliance, and reliability. Your peace of mind and property protection come first." },
+      { question: "What areas do you serve?", answer: "We proudly serve clients across Philadelphia, Bucks County, Montgomery County, Chester County, Delaware County, South Jersey, and Central Jersey. Our headquarters is in Huntingdon Valley, PA." },
+      { question: "How can Adjustering help with my roofing or siding damage after a storm?", answer: "Adjustering connects you with licensed public adjusters who specialize in storm damage claims alongside trusted roofing and siding contractors. We help ensure your claim is properly documented and negotiated while coordinating timely repair or replacement." },
+      { question: "Are the roofing and siding contractors in your network insured and certified?", answer: "Yes. Every roofing and siding contractor we match you with is vetted, licensed, and insured, meeting PA and NJ local building codes and manufacturer standards." },
+      { question: "Do I need to contact multiple contractors for estimates?", answer: "No need. Adjustering simplifies the process by matching you directly with a qualified, available contractor who fits your damage type and location—delivering a fair, transparent estimate without endless phone calls." }
+    ];
+
+    const AUDITS = [
+      { severity: "Critical", area: "Swapped Service Copy & Empty 'Our Work' Section", businessImpact: "Homeowners facing fire or storm loss scan rapidly. Reading contractor copy under Public Adjusting erodes immediate credibility.", beforeIssue: "On adjustering.com, 'Claims Adjusting' accidentally displays the Restoration copy while 'Restoration Services' displays the Public Adjusting copy, and 'Our Work' renders as an empty heading.", afterSolution: "Corrected every service definition, unified Claims, Restoration, Roofing, Siding, and Fire Damage Perils into a clear interactive showcase backed by real PA/NJ recovery proof." },
+      { severity: "Critical", area: "Unedited Template Consent Leak & Hidden Email", businessImpact: "Leads abandon quote forms when third-party AI marketing names appear on an insurance claim submission.", beforeIssue: "The /contact form asks visitors to consent to calls and texts from 'Corevia Technologies LLC about Voice AI, CRM automation,' while rene@adjustering.com sits behind Cloudflare obfuscation.", afterSolution: "Replaced with clean, compliant Adjustering-only intake routing directly to (610) 707-8414 and rene@adjustering.com with explicit $0 upfront referral clarity." },
+      { severity: "High Impact", area: "Off-Region Stock Imagery & Passive Above-the-Fold UX", businessImpact: "Visitors don't see local PA/NJ homes or an obvious next step when deciding whether to call an adjuster or roofer first.", beforeIssue: "Live pages rely on mismatched stock visuals (an abandoned farmhouse, European clay tiles, tropical purple siding) with no guided claim triage.", afterSolution: "Anchored the hero in Warm Ivory & Heritage Gold with authentic suburban PA/NJ photography plus a 2-click Claim & Damage Triage Bar immediately below." },
+      { severity: "High Impact", area: "Duplicate Navigation, Inconsistent Slugs & Township Typos", businessImpact: "Mixed URL patterns and misspelled town names weaken Google rankings across Bucks, Montgomery, Philadelphia & Central Jersey.", beforeIssue: "Header repeats 'Fire Damage Claims' twice, alternates between /public_adjusting and /public-adjusting-expert, and misspells 'Richboror' and 'Newton' in the footer.", afterSolution: "Standardized site architecture, corrected all 37+ PA/NJ townships in a searchable county directory, and preserved a clean single-row navigation structure." },
+      { severity: "Technical & SEO", area: "644 KB GoHighLevel Payload, 13 Fonts & Six <h1> Tags", businessImpact: "Bloated scripts slow down mobile emergency searches and multiple <h1> tags confuse search engine topic hierarchy.", beforeIssue: "Homepage ships ~644 KB of GoHighLevel markup, loads 13 competing fonts, and wraps every testimonial author name in an <h1> tag.", afterSolution: "Engineered with a single semantic <h1>, crisp 2-font editorial pairing (Playfair Display + Inter), WCAG AA/AAA contrast, and instant responsive interactions." }
+    ];
+
+    let activeDamage = "storm-roof";
+    let activePillar = "claims";
+    let activeTestimonialFilter = "All";
+    let activeCounty = "bucks";
+    let openFaq = 0;
+
+    function prefillAndScroll(opts) {
+      if (opts.service) document.getElementById("adj-service").value = opts.service;
+      if (opts.location) document.getElementById("adj-location").value = opts.location;
+      if (opts.urgency) document.getElementById("adj-urgency").value = opts.urgency;
+      if (opts.details) document.getElementById("adj-details").value = opts.details;
+      document.getElementById("adj-form").classList.remove("hidden");
+      document.getElementById("adj-form-success").classList.add("hidden");
+      document.getElementById("consultation-form").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function renderTriage() {
+      const region = document.getElementById("triage-region").value;
+      const item = DAMAGE_TRIAGE.find(x => x.id === activeDamage) || DAMAGE_TRIAGE[0];
+      document.getElementById("triage-buttons").innerHTML = DAMAGE_TRIAGE.map(opt => {
+        const active = opt.id === activeDamage;
+        return `<button type="button" data-damage="${opt.id}" class="cursor-pointer px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-colors min-h-[44px] ${active ? 'bg-[#1B1917] text-white border-[#1B1917]' : 'bg-[#FBF8F1] text-[#2E2A25] border-[#E7DECB] hover:border-[#C99035]'}">${opt.shortLabel}</button>`;
+      }).join("");
+      document.querySelectorAll("[data-damage]").forEach(btn => btn.addEventListener("click", () => { activeDamage = btn.dataset.damage; renderTriage(); }));
+
+      document.getElementById("triage-card").innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#E7DECB]">
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.1em] text-[#8F6014]">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              <span>Recommended Match • ${region}</span>
+            </span>
+            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white border border-[#E7DECB] text-[#1B1917]">$0 Referral Fee</span>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-[#6B645A] uppercase tracking-wider">${item.label}</p>
+            <h3 class="text-xl sm:text-2xl font-bold text-[#1B1917] mt-1">${item.matchedTeam}</h3>
+            <p class="mt-2 inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#8F6014]"><i data-lucide="clock" class="w-4 h-4"></i><span>${item.responseSla}</span></p>
+          </div>
+          <p class="text-sm text-[#4E4A44] leading-relaxed">${item.claimCoverageNote}</p>
+          <ul class="space-y-2 pt-1">
+            ${item.firstSteps.map(s => `<li class="flex items-start gap-2.5 text-sm text-[#2E2A25]"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#C99035] shrink-0 mt-0.5"></i><span>${s}</span></li>`).join("")}
+          </ul>
+        </div>
+        <div class="pt-2 flex flex-wrap items-center gap-3">
+          <button id="triage-cta" type="button" class="cursor-pointer inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#C99035] hover:bg-[#B37C24] text-white font-semibold text-sm min-h-[44px]">
+            <span>Start Free Claim &amp; Crew Match</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+          <a href="tel:+16107078414" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-white border border-[#D8BE89] text-sm font-semibold text-[#1B1917] min-h-[44px]">
+            <i data-lucide="phone" class="w-4 h-4 text-[#8F6014]"></i><span>(610) 707-8414</span>
+          </a>
+        </div>
+      `;
+      document.getElementById("triage-cta").addEventListener("click", () => {
+        prefillAndScroll({ service: item.recommendedService, location: region, details: `Damage type: ${item.label} in ${region}.` });
+      });
+      lucide.createIcons();
+    }
+
+    function renderServices() {
+      const p = SERVICES.find(x => x.id === activePillar) || SERVICES[0];
+      document.getElementById("service-tabs").innerHTML = SERVICES.map(s => {
+        const active = s.id === activePillar;
+        return `<button type="button" role="tab" aria-selected="${active}" data-pillar="${s.id}" class="cursor-pointer px-5 py-3 rounded-full text-sm font-semibold border transition-all min-h-[44px] ${active ? 'bg-[#C99035] text-white border-[#C99035] shadow-sm' : 'bg-white text-[#2E2A25] border-[#E7DECB] hover:border-[#C99035]'}">${s.navLabel}</button>`;
+      }).join("");
+      document.querySelectorAll("[data-pillar]").forEach(btn => btn.addEventListener("click", () => { activePillar = btn.dataset.pillar; renderServices(); }));
+
+      document.getElementById("service-panel").innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#8F6014]">${p.navLabel}</p>
+              <h3 class="text-2xl sm:text-3xl font-bold text-[#1B1917] mt-1.5">${p.title}</h3>
+              <p class="text-sm sm:text-base font-medium text-[#6B645A] mt-1">${p.subtitle}</p>
+            </div>
+            <p class="text-sm sm:text-base text-[#4E4A44] leading-relaxed">${p.description}</p>
+            <div class="space-y-3 pt-1">
+              ${p.highlights.map(h => `<div class="rounded-2xl bg-[#FBF8F1] border border-[#E7DECB] p-4"><p class="text-sm font-bold text-[#1B1917]">${h.name}</p><p class="text-xs sm:text-sm text-[#4E4A44] mt-1 leading-relaxed">${h.detail}</p></div>`).join("")}
+            </div>
+            <button id="pillar-cta" type="button" class="cursor-pointer inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#1B1917] hover:bg-[#2E2A25] text-white font-semibold text-sm min-h-[44px]">
+              <span>${p.ctaLabel}</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="lg:col-span-6 space-y-5">
+            <div class="relative">
+              <div class="hidden sm:block absolute -top-3 -right-3 w-full h-full rounded-2xl border border-[#D8BE89] pointer-events-none"></div>
+              <div class="relative z-10 rounded-2xl overflow-hidden bg-[#F4EEE1] aspect-[16/10] border border-[#E7DECB]">
+                <img src="${p.image}" alt="${p.imageAlt}" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <div class="rounded-2xl bg-[#F4EEE1]/70 border border-[#E7DECB] p-5 space-y-2.5">
+              <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#8F6014]">What You Can Expect</p>
+              <ul class="space-y-2">
+                ${p.outcomes.map(o => `<li class="flex items-start gap-2.5 text-sm text-[#1B1917]"><i data-lucide="shield-check" class="w-4 h-4 text-[#8F6014] shrink-0 mt-0.5"></i><span>${o}</span></li>`).join("")}
+              </ul>
+            </div>
+          </div>
+        </div>
+      `;
+      document.getElementById("pillar-cta").addEventListener("click", () => prefillAndScroll({ service: p.formOption }));
+      lucide.createIcons();
+    }
+
+    function renderTestimonials() {
+      const cats = ["All", "Claims & Fire", "Roofing & Emergency", "Siding & Full Service"];
+      document.getElementById("testimonial-filters").innerHTML = cats.map(c => {
+        const active = c === activeTestimonialFilter;
+        return `<button type="button" data-tfilter="${c}" class="cursor-pointer px-4 py-2 rounded-full text-xs font-semibold border transition-colors min-h-[40px] ${active ? 'bg-[#1B1917] text-white border-[#1B1917]' : 'bg-white text-[#2E2A25] border-[#D8BE89] hover:border-[#1B1917]'}">${c}</button>`;
+      }).join("");
+      document.querySelectorAll("[data-tfilter]").forEach(btn => btn.addEventListener("click", () => { activeTestimonialFilter = btn.dataset.tfilter; renderTestimonials(); }));
+
+      const list = activeTestimonialFilter === "All" ? TESTIMONIALS : TESTIMONIALS.filter(t => t.category === activeTestimonialFilter);
+      document.getElementById("testimonial-grid").innerHTML = list.map(t => `
+        <article class="rounded-2xl bg-white border border-[#E7DECB] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-[0_14px_34px_-24px_rgba(27,25,23,0.22)]">
+          <div class="space-y-3.5">
+            <div class="flex items-center justify-between gap-2">
+              <i data-lucide="quote" class="w-5 h-5 text-[#C99035]"></i>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-[#8F6014]">${t.location}</span>
+            </div>
+            <p class="text-sm sm:text-[15px] text-[#2E2A25] leading-relaxed">&ldquo;${t.quote}&rdquo;</p>
+          </div>
+          <div class="pt-4 border-t border-[#E7DECB]">
+            <p class="font-adj-serif text-base font-bold text-[#1B1917]">${t.author}</p>
+            <p class="text-xs text-[#6B645A] mt-0.5">${t.role}</p>
+          </div>
+        </article>
+      `).join("");
+      lucide.createIcons();
+    }
+
+    function renderAreas() {
+      const c = COUNTIES.find(x => x.id === activeCounty) || COUNTIES[0];
+      const q = document.getElementById("town-search").value.trim().toLowerCase();
+      document.getElementById("town-search").placeholder = `Search towns in ${c.name}...`;
+      document.getElementById("county-tabs").innerHTML = COUNTIES.map(area => {
+        const active = area.id === activeCounty;
+        return `<button type="button" data-county="${area.id}" class="cursor-pointer px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-colors min-h-[44px] ${active ? 'bg-[#C99035] text-white border-[#C99035]' : 'bg-[#FBF8F1] text-[#2E2A25] border-[#E7DECB] hover:border-[#C99035]'}">${area.name} (${area.countLabel})</button>`;
+      }).join("");
+      document.querySelectorAll("[data-county]").forEach(btn => btn.addEventListener("click", () => { activeCounty = btn.dataset.county; document.getElementById("town-search").value = ""; renderAreas(); }));
+
+      const towns = q ? c.towns.filter(t => t.toLowerCase().includes(q)) : c.towns;
+      document.getElementById("county-panel").innerHTML = `
+        <div class="pb-4 border-b border-[#E7DECB]">
+          <h3 class="text-xl font-bold text-[#1B1917]">${c.name}</h3>
+          <p class="text-xs sm:text-sm text-[#4E4A44] mt-0.5">${c.summary}</p>
+        </div>
+        ${towns.length === 0 ? `<p class="text-sm text-[#4E4A44]">No township matched "${q}" in ${c.name}.</p>` : `<div class="flex flex-wrap gap-2">${towns.map(t => `<button type="button" data-town="${t}" class="cursor-pointer inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white hover:bg-[#F4EEE1] border border-[#E7DECB] hover:border-[#C99035] text-xs sm:text-sm font-medium text-[#1B1917]"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#C99035]"></i><span>${t}</span></button>`).join("")}</div>`}
+      `;
+      document.querySelectorAll("[data-town]").forEach(btn => btn.addEventListener("click", () => prefillAndScroll({ location: `${btn.dataset.town} (${c.name})` })));
+      lucide.createIcons();
+    }
+
+    function renderFaqs() {
+      document.getElementById("faq-list").innerHTML = FAQS.map((faq, idx) => {
+        const isOpen = openFaq === idx;
+        return `
+          <div class="rounded-2xl bg-white border border-[#E7DECB] overflow-hidden">
+            <button type="button" data-faq="${idx}" aria-expanded="${isOpen}" class="cursor-pointer w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-[#FBF8F1]/60">
+              <span class="font-adj-serif text-base sm:text-lg font-bold text-[#1B1917]">${faq.question}</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-[#8F6014] shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}"></i>
+            </button>
+            ${isOpen ? `<div class="px-6 pb-5 pt-1 text-sm sm:text-[15px] text-[#4E4A44] leading-relaxed border-t border-[#E7DECB]/60">${faq.answer}</div>` : ''}
+          </div>
+        `;
+      }).join("");
+      document.querySelectorAll("[data-faq]").forEach(btn => btn.addEventListener("click", () => {
+        const i = Number(btn.dataset.faq);
+        openFaq = openFaq === i ? null : i;
+        renderFaqs();
+      }));
+      lucide.createIcons();
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("fire-perils-grid").innerHTML = FIRE_PERILS.map(p => `<div class="rounded-2xl bg-[#FBF8F1] border border-[#E7DECB] p-4"><p class="text-sm font-bold text-[#1B1917]">${p.title}</p><p class="text-xs sm:text-sm text-[#4E4A44] mt-1.5 leading-relaxed">${p.description}</p></div>`).join("");
+      document.getElementById("audit-rows").innerHTML = `
+        <div class="rounded-2xl bg-[#FBF8F1] border border-[#D8BE89] p-5 space-y-3">
+          <p class="text-xs font-bold uppercase tracking-[0.12em] text-[#8F6014]">Executive Summary</p>
+          <p class="text-sm sm:text-[15px] text-[#2E2A25] leading-relaxed">
+            Adjustering delivers an essential bridge for PA &amp; NJ property owners—connecting them with licensed public adjusters and vetted restoration crews at <strong class="text-[#1B1917]">$0 upfront cost</strong>. However, an inspection of the live <span class="font-medium">adjustering.com</span> build uncovered critical copy swaps, unedited template leakage, and structural SEO errors that quietly reduce trust and cost high-intent emergency calls.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+            <div class="rounded-xl bg-white border border-[#E7DECB] p-3.5"><p class="font-adj-serif adj-num text-2xl font-bold text-[#1B1917]">6</p><p class="text-xs font-bold text-[#8F6014] mt-0.5">Critical Bugs Fixed</p><p class="text-[11px] text-[#555048] mt-0.5">Swapped copy, consent leak &amp; typos</p></div>
+            <div class="rounded-xl bg-white border border-[#E7DECB] p-3.5"><p class="font-adj-serif adj-num text-2xl font-bold text-[#1B1917]">13 → 2</p><p class="text-xs font-bold text-[#8F6014] mt-0.5">Font Families Trimmed</p><p class="text-[11px] text-[#555048] mt-0.5">Faster mobile load in storms</p></div>
+            <div class="rounded-xl bg-white border border-[#E7DECB] p-3.5"><p class="font-adj-serif adj-num text-2xl font-bold text-[#1B1917]">37+</p><p class="text-xs font-bold text-[#8F6014] mt-0.5">PA &amp; NJ Towns Indexed</p><p class="text-[11px] text-[#555048] mt-0.5">Structured for local SEO &amp; triage</p></div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          ${AUDITS.map(row => `
+            <div class="rounded-2xl border border-[#E7DECB] bg-[#FBF8F1] p-4 sm:p-5 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p class="text-sm sm:text-base font-bold text-[#1B1917]">${row.area}</p>
+                <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full ${row.severity === 'Critical' ? 'bg-red-100 text-red-900' : row.severity === 'High Impact' ? 'bg-amber-100 text-amber-900' : 'bg-stone-200 text-stone-800'}">${row.severity}</span>
+              </div>
+              <p class="text-xs sm:text-[13px] text-[#4E4A44] leading-relaxed"><strong class="text-[#1B1917]">Why it affects conversions:</strong> ${row.businessImpact}</p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-[13px]">
+                <div class="rounded-xl bg-red-50/90 border border-red-200/80 p-3.5 text-red-950"><span class="block font-bold text-red-800 mb-1">Before (adjustering.com)</span><p class="leading-relaxed">${row.beforeIssue}</p></div>
+                <div class="rounded-xl bg-white border border-[#D8BE89] p-3.5 text-[#1B1917]"><span class="block font-bold text-[#8F6014] mb-1">After (This Redesign Demo)</span><p class="leading-relaxed">${row.afterSolution}</p></div>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+        <div class="rounded-2xl bg-[#1B1917] text-[#FBF8F1] p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+          <div class="space-y-1.5 max-w-md">
+            <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#E0A84B]">Next Step • Full Production Rollout</p>
+            <h4 class="font-adj-serif text-xl sm:text-2xl font-bold text-white leading-snug">Want me to deploy this across your full site?</h4>
+            <p class="text-xs sm:text-sm text-[#D6CEC0] leading-relaxed">I can rebuild your complete multi-page site (Claims, Roofing, Restoration, Fire Damage &amp; 37+ PA/NJ Local Area SEO pages), wire up clean GHL/CRM lead routing, and launch without downtime.</p>
+          </div>
+          <div class="flex flex-col gap-2.5 shrink-0">
+            <a href="https://miskathossain.net/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#C99035] hover:bg-[#B37C24] text-white font-semibold text-xs sm:text-sm whitespace-nowrap">
+              <span>Hire Miskat Hossain</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="https://miskathossain.net/work" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full border border-[#3A352E] hover:border-[#E0A84B] text-[#D6CEC0] hover:text-white font-medium text-xs whitespace-nowrap">
+              <span>View Case Studies</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      `;
+
+      renderTriage();
+      renderServices();
+      renderTestimonials();
+      renderAreas();
+      renderFaqs();
+
+      document.getElementById("triage-region").addEventListener("change", renderTriage);
+      document.getElementById("town-search").addEventListener("input", renderAreas);
+
+      document.querySelectorAll("[data-jump-pillar]").forEach(btn => btn.addEventListener("click", () => {
+        activePillar = btn.dataset.jumpPillar;
+        renderServices();
+        document.getElementById("mobile-menu").classList.add("hidden");
+        document.getElementById("services").scrollIntoView({ behavior: "smooth", block: "start" });
+      }));
+
+      document.querySelectorAll("[data-prefill-service]").forEach(btn => btn.addEventListener("click", () => {
+        prefillAndScroll({ service: btn.dataset.prefillService, urgency: btn.dataset.prefillUrgency });
+      }));
+
+      const fireBtn = document.getElementById("toggle-fire-btn");
+      fireBtn.addEventListener("click", () => {
+        const grid = document.getElementById("fire-perils-grid");
+        const hidden = grid.classList.toggle("hidden");
+        fireBtn.setAttribute("aria-expanded", String(!hidden));
+        fireBtn.querySelector("span").textContent = hidden ? "View 6 Fire Claim Types" : "Hide 6 Fire Claim Types";
+        fireBtn.querySelector("svg").classList.toggle("rotate-180", !hidden);
+      });
+
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileBtn.addEventListener("click", () => {
+        const hidden = mobileMenu.classList.toggle("hidden");
+        mobileBtn.setAttribute("aria-expanded", String(!hidden));
+      });
+      document.querySelectorAll(".mobile-close-link").forEach(a => a.addEventListener("click", () => mobileMenu.classList.add("hidden")));
+
+      const auditModal = document.getElementById("audit-modal");
+      document.getElementById("open-audit-btn").addEventListener("click", () => auditModal.classList.remove("hidden"));
+      document.getElementById("open-audit-float-btn").addEventListener("click", () => auditModal.classList.remove("hidden"));
+      document.getElementById("close-audit-btn").addEventListener("click", () => auditModal.classList.add("hidden"));
+      auditModal.addEventListener("click", e => { if (e.target === auditModal) auditModal.classList.add("hidden"); });
+      document.addEventListener("keydown", e => { if (e.key === "Escape") { auditModal.classList.add("hidden"); mobileMenu.classList.add("hidden"); } });
+
+      document.getElementById("adj-form").addEventListener("submit", e => {
+        e.preventDefault();
+        const name = document.getElementById("adj-name").value.trim();
+        const phone = document.getElementById("adj-phone").value.trim();
+        const email = document.getElementById("adj-email").value.trim();
+        const location = document.getElementById("adj-location").value.trim();
+        const service = document.getElementById("adj-service").value;
+        const urgency = document.getElementById("adj-urgency").value;
+        const details = document.getElementById("adj-details").value.trim();
+
+        const errs = [];
+        if (!name) errs.push("Please enter your full name.");
+        if (!phone || phone.replace(/\D/g, "").length < 7) errs.push("Please enter a valid callback phone number.");
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errs.push("Please enter a valid email address.");
+        if (!location) errs.push("Please tell us your PA or NJ town/county.");
+
+        const errBox = document.getElementById("adj-form-errors");
+        if (errs.length) {
+          errBox.innerHTML = `<p class="font-bold">Please complete the required fields:</p><ul class="list-disc pl-5 text-xs">${errs.map(x => `<li>${x}</li>`).join("")}</ul>`;
+          errBox.classList.remove("hidden");
+          return;
+        }
+        errBox.classList.add("hidden");
+        document.getElementById("adj-form").classList.add("hidden");
+        const successBox = document.getElementById("adj-form-success");
+        const mailHref = `mailto:rene@adjustering.com?subject=${encodeURIComponent(`Adjustering Consultation: ${service} — ${location}`)}&body=${encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${location}\nService: ${service}\nUrgency: ${urgency}\n\nDetails:\n${details}`)}`;
+        successBox.innerHTML = `
+          <div class="w-14 h-14 rounded-full bg-white border border-[#D8BE89] text-[#8F6014] flex items-center justify-center mx-auto"><i data-lucide="check-circle-2" class="w-7 h-7"></i></div>
+          <h3 class="text-2xl font-bold text-[#1B1917]">Claim Consultation Request Ready</h3>
+          <p class="text-sm sm:text-base text-[#4E4A44] max-w-md mx-auto">Thank you, <strong class="text-[#1B1917]">${name}</strong>. Your request for <strong class="text-[#1B1917]">${service}</strong> in ${location} is prepared.</p>
+          <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+            <a href="${mailHref}" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#C99035] hover:bg-[#B37C24] text-white font-semibold text-sm"><span>Send to rene@adjustering.com</span></a>
+            <a href="tel:+16107078414" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-[#D8BE89] text-sm font-semibold text-[#1B1917]"><span>Call (610) 707-8414</span></a>
+          </div>
+        `;
+        successBox.classList.remove("hidden");
+        lucide.createIcons();
+      });
+
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
