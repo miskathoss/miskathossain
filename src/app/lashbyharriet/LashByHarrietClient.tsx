@@ -456,7 +456,6 @@ export default function LashByHarrietClient() {
                   alt="Harriet's treatment studio with a cream lash chair, lit mirrors and treatment trolley"
                   width={1212}
                   height={682}
-                  loading="lazy"
                 />
                 <figcaption>The studio</figcaption>
               </figure>
@@ -466,7 +465,6 @@ export default function LashByHarrietClient() {
                   alt="Harriet smiling while seated in a salon"
                   width={900}
                   height={988}
-                  loading="lazy"
                 />
                 <figcaption>Harriet</figcaption>
               </figure>
@@ -476,7 +474,6 @@ export default function LashByHarrietClient() {
                   alt="Lash'd By Harriet gold logo on a warm beige brushstroke"
                   width={1024}
                   height={1024}
-                  loading="lazy"
                 />
                 <figcaption>Lash&apos;d By Harriet</figcaption>
               </figure>
@@ -493,7 +490,6 @@ export default function LashByHarrietClient() {
                 alt="Harriet's own 'Meet your lash tech' introduction graphic, noting her 5+ years of expertise in Tenby, Pembrokeshire"
                 width={1000}
                 height={1250}
-                loading="lazy"
               />
             </div>
             <div className="about-copy">
@@ -889,7 +885,6 @@ export default function LashByHarrietClient() {
                   alt="Lash'd By Harriet logo"
                   width={910}
                   height={465}
-                  loading="lazy"
                 />
                 <div className="contact-rows">
                   <div className="row">
