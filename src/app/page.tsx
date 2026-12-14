@@ -17,7 +17,7 @@ import { IntakeModal } from "@/components/Common/IntakeModal";
 
 export default function Home() {
   return (
-    <main className="relative bg-dark min-h-screen text-cream overflow-x-hidden selection:bg-rose selection:text-white">
+    <main className="obsidian-hover-scope relative bg-dark min-h-screen text-cream overflow-x-hidden selection:bg-rose selection:text-white">
       {/* 1. Global Navigation */}
       <Navbar />
 

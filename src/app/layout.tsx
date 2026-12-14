@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/Common/SmoothScrollProvider";
-import { CustomCursor } from "@/components/Common/CustomCursor";
+import { ObsidianHoverSystem } from "@/components/Common/ObsidianHoverSystem";
 import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
@@ -88,7 +88,7 @@ export default function RootLayout({
       </head>
       <body className="bg-dark text-cream min-h-screen antialiased selection:bg-rose selection:text-white">
         <SmoothScrollProvider>
-          <CustomCursor />
+          <ObsidianHoverSystem />
           {children}
         </SmoothScrollProvider>
         <Analytics />

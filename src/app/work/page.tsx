@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function WorkIndexPage() {
   return (
-    <main className="relative bg-dark min-h-screen text-cream">
+    <main className="obsidian-hover-scope relative bg-dark min-h-screen text-cream">
       <Navbar />
 
       <section className="pt-28 sm:pt-36 pb-12 sm:pb-16 px-6 sm:px-12 lg:px-24">

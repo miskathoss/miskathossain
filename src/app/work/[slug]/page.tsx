@@ -42,7 +42,7 @@ export default function CaseStudyPage({ params }: Props) {
   const cs = project.caseStudy;
 
   return (
-    <main className="relative bg-dark min-h-screen text-cream selection:bg-rose selection:text-white">
+    <main className="obsidian-hover-scope relative bg-dark min-h-screen text-cream selection:bg-rose selection:text-white">
       <Navbar />
 
       {/* 1. HERO */}
