@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "Rosie Barnes Beauty — Woodbridge",
   description:
     "Rosie Barnes Beauty, Woodbridge. Personal one-to-one facials, skin treatments, lash lifts, brows, nails, waxing and massage at Orwell Fitness.",
+  alternates: {
+    canonical: "https://miskathossain.net/rosiebarnesbeauty",
+  },
   openGraph: {
     title: "Rosie Barnes Beauty — Woodbridge",
     description:

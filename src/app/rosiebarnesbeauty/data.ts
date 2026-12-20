@@ -6,13 +6,15 @@ export const INSTAGRAM_URL = "https://www.instagram.com/rosiebarnesbeauty";
 export const INSTAGRAM_HANDLE = "@rosiebarnesbeauty";
 
 export function whatsappUrl(message: string): string {
-  return `${WHATSAPP_BASE}?text=${encodeURIComponent(message)}`;
+  return `${WHATSAPP_BASE}?text=${encodeURIComponent(message).replace(/'/g, "%27")}`;
 }
 
 export const BOOK_APPOINTMENT_URL = whatsappUrl(
   "Hi Rosie, I'd like to book an appointment."
 );
-export const BOOK_WITH_TREATMENT_URL = `${WHATSAPP_BASE}?text=Hi%20Rosie%2C%20I%27d%20like%20to%20book%20an%20appointment.%20The%20treatment%20I%27m%20interested%20in%20is%3A%20`;
+export const BOOK_WITH_TREATMENT_URL = whatsappUrl(
+  "Hi Rosie, I'd like to book an appointment. The treatment I'm interested in is: "
+);
 export const PRICE_LIST_URL = whatsappUrl(
   "Hi Rosie, could you send me your current price list?"
 );

@@ -60,7 +60,7 @@ export default function RosieBarnesBeautyClient() {
             className="navcta"
             href={BOOK_APPOINTMENT_URL}
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
           >
             Book appointment
           </a>
@@ -81,23 +81,25 @@ export default function RosieBarnesBeautyClient() {
                   Beauty that
                   <br />
                   feels{" "}
-                  <span className="circled">
-                    personal
-                    <svg
-                      viewBox="0 0 320 92"
-                      preserveAspectRatio="none"
-                      aria-hidden="true"
-                    >
-                      <path
-                        d="M14 52 C20 18 110 4 196 8 C282 12 314 30 306 54 C298 80 196 90 108 86 C42 83 8 74 14 46"
-                        fill="none"
-                        stroke="#c96a82"
-                        strokeWidth={4}
-                        strokeLinecap="round"
-                      />
-                    </svg>
+                  <span className="circled-phrase">
+                    <span className="circled">
+                      personal
+                      <svg
+                        viewBox="0 0 320 96"
+                        preserveAspectRatio="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M8 52 C10 14 96 4 188 7 C278 10 314 26 312 52 C310 80 232 91 144 90 C62 89 6 79 8 48"
+                          fill="none"
+                          stroke="#c96a82"
+                          strokeWidth={4}
+                          strokeLinecap="round"
+                        />
+                      </svg>
+                    </span>
+                    .
                   </span>
-                  .
                 </h1>
                 <p className="desc">
                   I&rsquo;m Rosie, a beauty and skin therapist with over 11
@@ -110,7 +112,7 @@ export default function RosieBarnesBeautyClient() {
                     className="primary"
                     href={BOOK_APPOINTMENT_URL}
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                   >
                     Book on WhatsApp <span aria-hidden="true">&rarr;</span>
                   </a>
@@ -185,7 +187,7 @@ export default function RosieBarnesBeautyClient() {
                   <a
                     href={whatsappUrl(item.message)}
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                   >
                     {item.ctaLabel} &rarr;
                   </a>
@@ -195,7 +197,7 @@ export default function RosieBarnesBeautyClient() {
             <p className="note">
               Prices and availability change, so they&rsquo;re confirmed by
               message.{" "}
-              <a href={PRICE_LIST_URL} target="_blank" rel="noopener">
+              <a href={PRICE_LIST_URL} target="_blank" rel="noopener noreferrer">
                 Ask for the current price list &rarr;
               </a>
             </p>
@@ -266,7 +268,7 @@ export default function RosieBarnesBeautyClient() {
                   className="primary"
                   href={BOOK_WITH_TREATMENT_URL}
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                 >
                   Book on WhatsApp <span aria-hidden="true">&rarr;</span>
                 </a>
@@ -296,7 +298,7 @@ export default function RosieBarnesBeautyClient() {
                   </a>
                 </li>
                 <li>
-                  <a href={INSTAGRAM_URL} target="_blank" rel="noopener">
+                  <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">
                     <span>
                       <small>Instagram</small>
                       <b>{INSTAGRAM_HANDLE}</b>
@@ -318,11 +320,11 @@ export default function RosieBarnesBeautyClient() {
           <span>
             <a href="#treatments">Treatments</a> &nbsp;&middot;&nbsp;{" "}
             <a href="#about">About</a> &nbsp;&middot;&nbsp;{" "}
-            <a href={WHATSAPP_BASE} target="_blank" rel="noopener">
+            <a href={WHATSAPP_BASE} target="_blank" rel="noopener noreferrer">
               WhatsApp
             </a>{" "}
             &nbsp;&middot;&nbsp;{" "}
-            <a href={INSTAGRAM_URL} target="_blank" rel="noopener">
+            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">
               Instagram
             </a>
           </span>
@@ -333,7 +335,7 @@ export default function RosieBarnesBeautyClient() {
         className="sticky-book"
         href={BOOK_APPOINTMENT_URL}
         target="_blank"
-        rel="noopener"
+        rel="noopener noreferrer"
       >
         Book on WhatsApp &rarr;
       </a>
