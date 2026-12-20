@@ -48,6 +48,13 @@ export function ObsidianHoverSystem() {
   }>({ el: null, tx: 0, ty: 0, cx: 0, cy: 0 });
 
   useEffect(() => {
+    if (!isPortfolio) {
+      setEnabled(false);
+      setIsInteractive(false);
+      setCursorText("");
+      setIsPressed(false);
+      return;
+    }
     const isCoarse = window.matchMedia("(pointer: coarse)").matches;
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
@@ -299,7 +306,7 @@ export function ObsidianHoverSystem() {
         `}</style>
       )}
 
-      {enabled && (
+      {enabled && isPortfolio && (
         <>
           {/* 1. Ambient Studio Rim-Light Aura (Portfolio Routes Only) */}
           {isPortfolio && (
