@@ -1,0 +1,2594 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6efe6" />
+  <title>Daphne Paras | Keynote Speaker, Master Facilitator &amp; Executive Coach</title>
+  <meta name="description" content="From corporate boardrooms to global stages, Daphne Paras brings commanding presence, genuine connection, and transformative leadership experiences to Google, Salesforce, Delta Air Lines, SkyTeam and more." />
+  <meta property="og:title" content="Daphne Paras | More Than a Message. An Experience." />
+  <meta property="og:description" content="Keynote speaking, executive facilitation, transformational firewalk experiences, and event emceeing by Daphne Paras." />
+  <meta property="og:image" content="/assets/daphne-paras/daphne-hero-burgundy.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/assets/daphne-paras/dp-monogram.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+body { margin: 0; background-color: #f6efe6; color: #241510; }
+/* Daphne Paras — Editorial Luxury Design System */
+
+html:has(.dp-root),
+body:has(.dp-root) {
+  background-color: #f6efe6;
+  color: #241510;
+}
+
+html:has(.dp-root) {
+  scroll-behavior: smooth;
+}
+
+html:has(.dp-root) ::-webkit-scrollbar-track {
+  background: #f6efe6;
+}
+
+html:has(.dp-root) ::-webkit-scrollbar-thumb {
+  background: rgba(101, 13, 25, 0.28);
+}
+
+.dp-root {
+  --linen: #f6efe6;
+  --parchment: #efe5d7;
+  --alabaster: #fcf9f4;
+  --espresso: #1e130f;
+  --roast: #140c09;
+  --oxblood: #650d19;
+  --oxblood-deep: #480711;
+  --bronze: #7a5328; /* WCAG AA 5.4:1 on #f6efe6 */
+  --champagne: #dfb67e; /* WCAG AAA 7.7:1 on #1e130f */
+  --ink: #241510;
+  --muted: #5a453b; /* WCAG AAA 7.5:1 on #f6efe6 */
+  --muted-dark: #d7c7b7; /* WCAG AAA 9.2:1 on #1e130f */
+  --line: rgba(36, 21, 16, 0.14);
+  --line-dark: rgba(223, 182, 126, 0.22);
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Montserrat", Arial, sans-serif;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+
+  min-height: 100vh;
+  background-color: var(--linen);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.dp-root *,
+.dp-root *::before,
+.dp-root *::after {
+  box-sizing: border-box;
+}
+
+.dp-root [hidden] {
+  display: none !important;
+}
+
+.dp-root ::selection {
+  background: var(--oxblood);
+  color: #fff;
+}
+
+.dp-root h1,
+.dp-root h2,
+.dp-root h3,
+.dp-root h4 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.dp-root p {
+  margin: 0;
+}
+
+:where(.dp-root) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dp-root img {
+  display: block;
+  max-width: 100%;
+}
+
+.dp-root :is(a, button, input, textarea, select):focus-visible {
+  outline: 2px solid var(--oxblood);
+  outline-offset: 3px;
+}
+
+.dp-root .dp-dark :is(a, button, input, textarea, select):focus-visible,
+.dp-root .dp-modal-dark :is(a, button, input, textarea, select):focus-visible,
+.dp-root .dp-connect :is(a, button, input, textarea, select):focus-visible,
+.dp-root .dp-footer :is(a, button):focus-visible {
+  outline-color: var(--champagne);
+}
+
+.dp-root section[id] {
+  scroll-margin-top: 84px;
+}
+
+.dp-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 90;
+  background: var(--oxblood);
+  color: #fff;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+
+.dp-skip-link:focus {
+  top: 16px;
+}
+
+.dp-wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Header */
+.dp-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(246, 239, 230, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.dp-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--oxblood), #a6743d);
+  transform-origin: left center;
+  transition: width 80ms linear;
+  pointer-events: none;
+}
+
+.dp-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 78px;
+}
+
+.dp-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+
+.dp-brand-mark {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.dp-brand-divider {
+  width: 1px;
+  height: 28px;
+  background: rgba(122, 83, 40, 0.32);
+}
+
+.dp-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.dp-brand-name {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+  text-transform: uppercase;
+}
+
+.dp-brand-sub {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: var(--bronze);
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+.dp-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.dp-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: color 0.22s var(--ease-editorial);
+}
+
+.dp-nav-link:hover,
+.dp-nav-link[data-active="true"] {
+  color: var(--oxblood);
+}
+
+.dp-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 9px;
+  height: 1px;
+  background: var(--oxblood);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.26s var(--ease-editorial);
+}
+
+.dp-nav-link:hover::after,
+.dp-nav-link[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+.dp-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 26px;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.24s var(--ease-editorial),
+    color 0.24s var(--ease-editorial),
+    border-color 0.24s var(--ease-editorial),
+    transform 0.24s var(--ease-editorial);
+}
+
+.dp-btn:active {
+  transform: scale(0.985);
+}
+
+.dp-btn-primary {
+  background: var(--oxblood);
+  color: #fcf9f4;
+  border-color: var(--oxblood);
+}
+
+.dp-btn-primary:hover {
+  background: var(--oxblood-deep);
+  border-color: var(--oxblood-deep);
+}
+
+.dp-btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: rgba(36, 21, 16, 0.3);
+}
+
+.dp-btn-outline:hover {
+  border-color: var(--oxblood);
+  color: var(--oxblood);
+}
+
+.dp-btn-light {
+  background: #fcf9f4;
+  color: var(--oxblood);
+  border-color: #fcf9f4;
+}
+
+.dp-btn-light:hover {
+  background: var(--linen);
+}
+
+.dp-btn-ghost-light {
+  background: transparent;
+  color: #fcf9f4;
+  border-color: rgba(252, 249, 244, 0.45);
+}
+
+.dp-btn-ghost-light:hover {
+  border-color: #fcf9f4;
+  background: rgba(252, 249, 244, 0.08);
+}
+
+.dp-btn-sm {
+  min-height: 44px;
+  padding: 0 20px;
+  font-size: 11px;
+}
+
+.dp-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.dp-mobile-drawer {
+  display: none;
+  border-top: 1px solid var(--line);
+  background: var(--linen);
+  padding: 16px 24px 24px;
+}
+
+.dp-mobile-drawer[data-open="true"] {
+  display: block;
+}
+
+.dp-mobile-drawer a {
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+}
+
+/* Shared Typography */
+.dp-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--bronze);
+}
+
+.dp-eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.dp-dark .dp-eyebrow {
+  color: var(--champagne);
+}
+
+.dp-connect .dp-eyebrow {
+  color: #f0d7b5;
+}
+
+.dp-h2 {
+  font-size: clamp(36px, 4.4vw, 56px);
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.dp-dark .dp-h2,
+.dp-connect .dp-h2 {
+  color: #fcf9f4;
+}
+
+.dp-h2 em,
+.dp-h1 em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.dp-body {
+  font-size: 15px;
+  line-height: 1.78;
+  color: var(--muted);
+}
+
+.dp-dark .dp-body,
+.dp-modal-dark .dp-body {
+  color: var(--muted-dark);
+}
+
+/* Hero */
+.dp-hero {
+  position: relative;
+  padding: 56px 0 64px;
+  background:
+    radial-gradient(ellipse 70% 60% at 82% 38%, rgba(185, 139, 87, 0.12), transparent 70%),
+    linear-gradient(180deg, var(--linen) 0%, #f3e9dc 100%);
+  border-bottom: 1px solid var(--line);
+}
+
+.dp-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.dp-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.dp-h1 {
+  font-size: clamp(38px, 4.9vw, 68px);
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.dp-h1 em {
+  display: block;
+  color: var(--oxblood);
+  margin-top: 2px;
+}
+
+.dp-hero-lede {
+  font-size: 16.5px;
+  line-height: 1.75;
+  color: var(--muted);
+  max-width: 540px;
+}
+
+.dp-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.dp-hero-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 32px;
+  width: 100%;
+  max-width: 560px;
+  padding-top: 24px;
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.dp-meta-item b {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.dp-meta-item span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.dp-hero-media {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  justify-self: end;
+}
+
+.dp-hero-frame-outline {
+  position: absolute;
+  inset: -14px -14px 18px 18px;
+  border: 1px solid rgba(122, 83, 40, 0.35);
+  border-radius: 220px 220px 6px 6px;
+  pointer-events: none;
+}
+
+.dp-hero-arch {
+  position: relative;
+  border-radius: 220px 220px 6px 6px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: #e9d9c6;
+  box-shadow: 0 32px 70px rgba(30, 19, 15, 0.16);
+}
+
+.dp-hero-arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 16%;
+}
+
+.dp-hero-caption {
+  position: absolute;
+  left: -26px;
+  bottom: 26px;
+  background: var(--alabaster);
+  border: 1px solid var(--line);
+  padding: 14px 18px;
+  max-width: 260px;
+  box-shadow: 0 18px 40px rgba(30, 19, 15, 0.12);
+}
+
+.dp-hero-caption small {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bronze);
+}
+
+.dp-hero-caption strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-top: 3px;
+}
+
+/* Dark Stage Band */
+.dp-dark {
+  background: var(--espresso);
+  color: #fcf9f4;
+}
+
+.dp-stage-band {
+  padding: 96px 0;
+}
+
+.dp-stage-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.72fr);
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 44px;
+}
+
+.dp-stage-player {
+  position: relative;
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line-dark);
+  background: var(--roast);
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  aspect-ratio: 16 / 9;
+}
+
+.dp-stage-player img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+  opacity: 0.86;
+  transition: transform 0.8s var(--ease-editorial), opacity 0.4s ease;
+}
+
+.dp-stage-player:hover img {
+  transform: scale(1.025);
+  opacity: 0.96;
+}
+
+.dp-stage-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 12, 9, 0.14) 0%,
+    rgba(20, 12, 9, 0.36) 55%,
+    rgba(20, 12, 9, 0.78) 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+}
+
+.dp-stage-badge {
+  align-self: flex-start;
+  padding: 7px 14px;
+  border: 1px solid rgba(223, 182, 126, 0.45);
+  background: rgba(20, 12, 9, 0.56);
+  backdrop-filter: blur(8px);
+  color: var(--champagne);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.dp-stage-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.dp-play-ring {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  border: 1.5px solid var(--champagne);
+  background: rgba(30, 19, 15, 0.65);
+  backdrop-filter: blur(8px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--champagne);
+  transition: transform 0.32s var(--ease-editorial), background-color 0.28s ease;
+}
+
+.dp-stage-player:hover .dp-play-ring {
+  transform: scale(1.08);
+  background: var(--oxblood);
+  border-color: var(--oxblood);
+  color: #fcf9f4;
+}
+
+.dp-stage-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.dp-stage-bottom span {
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 2.6vw, 32px);
+  font-style: italic;
+  color: #fcf9f4;
+}
+
+.dp-stage-bottom small {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+
+.dp-proof-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line-dark);
+  margin-top: 48px;
+  padding-top: 32px;
+  gap: 28px;
+}
+
+.dp-proof-cell b {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--champagne);
+  line-height: 1.15;
+}
+
+.dp-proof-cell p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted-dark);
+  margin-top: 8px;
+}
+
+/* Editorial Philosophy */
+.dp-philosophy {
+  padding: 104px 0;
+  background: var(--linen);
+}
+
+.dp-phil-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.dp-phil-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dp-phil-quote {
+  margin-top: 8px;
+  padding: 18px 0 18px 22px;
+  border-left: 2px solid var(--oxblood);
+  font-family: var(--font-serif);
+  font-size: 23px;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.dp-phil-media {
+  position: relative;
+  padding-bottom: 58px;
+}
+
+.dp-phil-main {
+  border: 1px solid var(--line);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--parchment);
+  box-shadow: 0 24px 54px rgba(30, 19, 15, 0.1);
+}
+
+.dp-phil-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 18% 20%;
+}
+
+.dp-phil-inset {
+  position: absolute;
+  right: 18px;
+  bottom: 0;
+  width: 38%;
+  min-width: 168px;
+  max-width: 240px;
+  border: 6px solid var(--linen);
+  box-shadow: 0 20px 44px rgba(30, 19, 15, 0.18);
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background: var(--parchment);
+}
+
+.dp-phil-inset img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+}
+
+/* Client Matrix */
+.dp-clients {
+  padding: 88px 0;
+  background: var(--parchment);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.dp-clients-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.dp-seg-tabs {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  background: var(--alabaster);
+  padding: 4px;
+  gap: 4px;
+}
+
+.dp-seg-tab {
+  min-height: 44px;
+  padding: 0 18px;
+  background: transparent;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+.dp-seg-tab[aria-selected="true"] {
+  background: var(--ink);
+  color: #fcf9f4;
+}
+
+.dp-logo-matrix {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid rgba(36, 21, 16, 0.16);
+  border-left: 1px solid rgba(36, 21, 16, 0.16);
+}
+
+.dp-logo-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 108px;
+  padding: 20px 22px;
+  border-right: 1px solid rgba(36, 21, 16, 0.16);
+  border-bottom: 1px solid rgba(36, 21, 16, 0.16);
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ink);
+  background: rgba(252, 249, 244, 0.42);
+  transition: background-color 0.24s ease;
+}
+
+.dp-logo-cell:hover {
+  background: var(--alabaster);
+}
+
+/* Speaking & Experiences */
+.dp-speaking {
+  padding: 104px 0;
+  background: var(--linen);
+}
+
+.dp-sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  margin-bottom: 48px;
+}
+
+.dp-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.dp-pillar-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--alabaster);
+  border: 1px solid var(--line);
+  transition: transform 0.36s var(--ease-editorial),
+    box-shadow 0.36s var(--ease-editorial),
+    border-color 0.36s var(--ease-editorial);
+}
+
+.dp-pillar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 50px rgba(30, 19, 15, 0.08);
+  border-color: rgba(122, 83, 40, 0.38);
+}
+
+.dp-pillar-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--parchment);
+}
+
+.dp-pillar-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease-editorial);
+}
+
+.dp-pillar-card:hover .dp-pillar-media img {
+  transform: scale(1.03);
+}
+
+.dp-pillar-num {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 6px 11px;
+  background: rgba(30, 19, 15, 0.84);
+  color: var(--champagne);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.dp-pillar-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 30px;
+  gap: 14px;
+}
+
+.dp-pillar-title {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.dp-pillar-sub {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--oxblood);
+}
+
+.dp-pillar-quote {
+  margin-top: auto;
+  padding: 18px 20px;
+  background: var(--linen);
+  border-left: 2px solid var(--bronze);
+}
+
+.dp-pillar-quote blockquote {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.42;
+  color: var(--ink);
+}
+
+.dp-pillar-quote-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.dp-pillar-quote-meta span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.dp-pillar-quote-meta strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.dp-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 2px;
+  background: transparent;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--oxblood);
+  cursor: pointer;
+}
+
+.dp-inline-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.dp-pillar-foot {
+  margin-top: 0;
+  padding-top: 12px;
+}
+
+/* Keynote Themes */
+.dp-themes {
+  padding: 104px 0;
+}
+
+.dp-themes-list {
+  margin-top: 48px;
+  border-top: 1px solid var(--line-dark);
+}
+
+.dp-theme-row {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  padding: 30px 12px;
+  border-bottom: 1px solid var(--line-dark);
+  transition: background-color 0.28s var(--ease-editorial);
+}
+
+.dp-theme-row:hover {
+  background: rgba(223, 182, 126, 0.05);
+}
+
+.dp-theme-num {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-style: italic;
+  color: var(--champagne);
+}
+
+.dp-theme-title {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 2.6vw, 31px);
+  line-height: 1.18;
+  color: #fcf9f4;
+}
+
+.dp-theme-desc {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--muted-dark);
+}
+
+.dp-themes-note {
+  margin-top: 32px;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-style: italic;
+  color: var(--champagne);
+  max-width: 720px;
+}
+
+/* SkyTeam Case Study */
+.dp-case {
+  padding: 104px 0;
+  background: var(--alabaster);
+  border-bottom: 1px solid var(--line);
+}
+
+.dp-case-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 60px;
+  align-items: center;
+}
+
+.dp-case-photo {
+  position: relative;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  max-width: 470px;
+  width: 100%;
+  box-shadow: 0 28px 60px rgba(30, 19, 15, 0.12);
+}
+
+.dp-case-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 20%;
+}
+
+.dp-case-location {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bronze);
+}
+
+.dp-airline-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.dp-airline-item {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-serif);
+  font-size: 20px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* About Daphne */
+.dp-about {
+  padding: 104px 0;
+  background: var(--linen);
+}
+
+.dp-chapter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 32px 0 40px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+}
+
+.dp-chapter-tab {
+  min-height: 44px;
+  padding: 0 20px;
+  background: transparent;
+  border: 1px solid transparent;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.dp-chapter-tab:hover {
+  color: var(--oxblood);
+}
+
+.dp-chapter-tab[aria-selected="true"] {
+  background: var(--ink);
+  color: #fcf9f4;
+  border-color: var(--ink);
+}
+
+.dp-chapter-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.dp-chapter-frame {
+  position: relative;
+  max-width: 460px;
+  width: 100%;
+}
+
+.dp-chapter-img-box {
+  aspect-ratio: 4 / 4;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--linen);
+}
+
+.dp-chapter-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.dp-chapter-img-box[data-blend="true"] {
+  border-color: rgba(122, 83, 40, 0.22);
+  background: radial-gradient(circle at 50% 45%, #fcf9f4 0%, #f2e8db 100%);
+}
+
+.dp-chapter-img-box[data-blend="true"] img {
+  mix-blend-mode: multiply;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.dp-chapter-caption {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.dp-chapter-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Ventures */
+.dp-ventures {
+  padding: 104px 0;
+  background: var(--parchment);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.dp-ventures-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 44px;
+}
+
+.dp-venture-card {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--alabaster);
+  border: 1px solid var(--line);
+  padding: 28px;
+  gap: 16px;
+  transition: border-color 0.28s ease, transform 0.28s var(--ease-editorial);
+}
+
+.dp-venture-card:nth-child(4),
+.dp-venture-card:nth-child(5) {
+  grid-column: span 3;
+}
+
+.dp-venture-card:hover {
+  border-color: rgba(122, 83, 40, 0.48);
+  transform: translateY(-2px);
+}
+
+.dp-venture-logo-pad {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 84px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.dp-venture-logo-pad img {
+  max-height: 68px;
+  max-width: 220px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.dp-venture-mono {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid var(--bronze);
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--bronze);
+}
+
+.dp-venture-role {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bronze);
+}
+
+.dp-venture-name {
+  font-family: var(--font-serif);
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ink);
+  margin-top: 4px;
+}
+
+.dp-venture-foot {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.dp-venture-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--oxblood);
+}
+
+.dp-venture-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Voices */
+.dp-voices {
+  padding: 104px 0;
+  background: var(--linen);
+}
+
+.dp-voice-spotlight {
+  margin-top: 40px;
+  padding: 44px;
+  background: var(--alabaster);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--oxblood);
+}
+
+.dp-voice-quote {
+  font-family: var(--font-serif);
+  font-size: clamp(26px, 3.2vw, 40px);
+  font-style: italic;
+  line-height: 1.28;
+  color: var(--ink);
+  max-width: 920px;
+}
+
+.dp-voice-attr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.dp-voice-attr b {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--ink);
+}
+
+.dp-voice-attr span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.dp-voice-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.dp-voice-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-height: 76px;
+  padding: 16px 18px;
+  background: transparent;
+  border: 1px solid var(--line);
+  cursor: pointer;
+  transition: border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.dp-voice-tab:hover {
+  background: rgba(252, 249, 244, 0.7);
+}
+
+.dp-voice-tab[aria-selected="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fcf9f4;
+}
+
+.dp-voice-tab strong {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.dp-voice-tab span {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.dp-voice-tab[aria-selected="true"] span {
+  color: var(--champagne);
+}
+
+/* Connect Section */
+.dp-connect {
+  padding: 104px 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 88% 22%, rgba(223, 182, 126, 0.14), transparent 70%),
+    var(--oxblood);
+  color: #fcf9f4;
+}
+
+.dp-connect-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.dp-connect-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dp-connect-copy p.dp-body {
+  color: rgba(252, 249, 244, 0.88);
+}
+
+.dp-topic-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.dp-topic-chip {
+  min-height: 44px;
+  padding: 0 16px;
+  background: rgba(252, 249, 244, 0.08);
+  border: 1px solid rgba(252, 249, 244, 0.34);
+  color: #fcf9f4;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.dp-topic-chip[data-selected="true"] {
+  background: #fcf9f4;
+  color: var(--oxblood);
+  border-color: #fcf9f4;
+}
+
+.dp-form-card {
+  background: rgba(20, 12, 9, 0.34);
+  border: 1px solid rgba(252, 249, 244, 0.22);
+  padding: 36px;
+}
+
+.dp-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.dp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.dp-field label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f0d7b5;
+}
+
+.dp-field input,
+.dp-field textarea,
+.dp-field select {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 14px;
+  background: rgba(252, 249, 244, 0.08);
+  border: 1px solid rgba(252, 249, 244, 0.32);
+  color: #fcf9f4;
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+.dp-field select option {
+  color: #241510;
+  background: #fcf9f4;
+}
+
+.dp-field input::placeholder,
+.dp-field textarea::placeholder {
+  color: rgba(252, 249, 244, 0.58);
+}
+
+.dp-field textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+.dp-field-error {
+  font-size: 12px;
+  color: #ffd7c9;
+  font-weight: 500;
+}
+
+.dp-form-status {
+  margin-top: 14px;
+  padding: 18px 20px;
+  background: rgba(252, 249, 244, 0.12);
+  border: 1px solid rgba(240, 215, 181, 0.5);
+  color: #fcf9f4;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.dp-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+/* Footer */
+.dp-footer {
+  background: var(--roast);
+  color: #e6dacd;
+  padding: 72px 0 36px;
+  border-top: 1px solid var(--line-dark);
+}
+
+.dp-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 0.85fr));
+  gap: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(223, 182, 126, 0.16);
+}
+
+.dp-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dp-footer-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dp-footer-lockup img {
+  height: 44px;
+  width: auto;
+}
+
+.dp-footer-lockup span {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fcf9f4;
+}
+
+.dp-footer-col h3 {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin-bottom: 16px;
+}
+
+.dp-footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dp-footer-col a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 13.5px;
+  color: #d7c7b7;
+  transition: color 0.2s ease;
+}
+
+.dp-footer-col a:hover {
+  color: var(--champagne);
+}
+
+.dp-footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
+  font-size: 12px;
+  color: #b7a493;
+}
+
+/* Modal */
+.dp-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(20, 12, 9, 0.78);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.dp-modal {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--alabaster);
+  border: 1px solid rgba(122, 83, 40, 0.35);
+  padding: 40px;
+  color: var(--ink);
+  box-shadow: 0 36px 90px rgba(0, 0, 0, 0.45);
+}
+
+.dp-modal-dark {
+  max-width: 880px;
+  background: var(--roast);
+  color: #fcf9f4;
+  border-color: var(--line-dark);
+}
+
+.dp-modal-dark .dp-eyebrow {
+  color: var(--champagne);
+}
+
+.dp-modal-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid currentColor;
+  opacity: 0.75;
+  color: inherit;
+  cursor: pointer;
+  font-size: 20px;
+  margin-left: 16px;
+}
+
+.dp-modal-close:hover {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  .dp-hero-grid,
+  .dp-phil-grid,
+  .dp-case-grid,
+  .dp-chapter-panel,
+  .dp-connect-grid,
+  .dp-stage-head {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .dp-hero-media {
+    justify-self: start;
+    max-width: 430px;
+  }
+
+  .dp-hero-caption {
+    left: 16px;
+    bottom: 16px;
+  }
+
+  .dp-pillars-grid,
+  .dp-ventures-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dp-venture-card,
+  .dp-venture-card:nth-child(4),
+  .dp-venture-card:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .dp-venture-card:nth-child(5) {
+    grid-column: span 2;
+  }
+
+  .dp-proof-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dp-voice-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dp-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 880px) {
+  .dp-nav-links,
+  .dp-nav-actions .dp-btn {
+    display: none;
+  }
+
+  .dp-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .dp-logo-matrix {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dp-theme-row {
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 12px 18px;
+  }
+
+  .dp-theme-desc {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .dp-wrap {
+    padding: 0 20px;
+  }
+
+  .dp-nav-inner {
+    min-height: 70px;
+  }
+
+  .dp-brand-mark {
+    height: 36px;
+  }
+
+  .dp-brand-name {
+    font-size: 16px;
+    letter-spacing: 0.12em;
+  }
+
+  .dp-brand-sub {
+    display: none;
+  }
+
+  .dp-brand-divider {
+    height: 22px;
+  }
+
+  .dp-hero {
+    padding: 36px 0 48px;
+  }
+
+  .dp-stage-band,
+  .dp-philosophy,
+  .dp-clients,
+  .dp-speaking,
+  .dp-themes,
+  .dp-case,
+  .dp-about,
+  .dp-ventures,
+  .dp-voices,
+  .dp-connect {
+    padding: 68px 0;
+  }
+
+  .dp-hero-meta,
+  .dp-pillars-grid,
+  .dp-ventures-grid,
+  .dp-proof-row,
+  .dp-voice-tabs,
+  .dp-form-row,
+  .dp-airline-grid,
+  .dp-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dp-venture-card,
+  .dp-venture-card:nth-child(4),
+  .dp-venture-card:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .dp-airline-item {
+    white-space: normal;
+  }
+
+  .dp-hero-frame-outline {
+    inset: -8px -8px 12px 12px;
+  }
+
+  .dp-hero-caption {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+  }
+
+  .dp-voice-spotlight,
+  .dp-form-card,
+  .dp-modal {
+    padding: 24px;
+  }
+
+  .dp-pillar-body {
+    padding: 22px;
+  }
+
+  .dp-phil-inset {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 68%;
+    max-width: 240px;
+    margin: -48px 0 0 auto;
+  }
+
+  .dp-phil-media {
+    padding-bottom: 0;
+  }
+
+  .dp-seg-tabs {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .dp-seg-tab {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.dp-root) {
+    scroll-behavior: auto;
+  }
+
+  .dp-root *,
+  .dp-root *::before,
+  .dp-root *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+  </style>
+</head>
+<body>
+<div class="dp-root">
+  <a class="dp-skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="dp-header">
+    <div class="dp-wrap dp-nav-inner">
+      <a href="#top" class="dp-brand" aria-label="Daphne Paras, return to top">
+        <img src="/assets/daphne-paras/dp-monogram.png" alt="DP gold monogram" class="dp-brand-mark" />
+        <span class="dp-brand-divider" aria-hidden="true"></span>
+        <span class="dp-brand-text">
+          <span class="dp-brand-name">Daphne Paras</span>
+          <span class="dp-brand-sub">Speaker &middot; Facilitator</span>
+        </span>
+      </a>
+      <nav class="dp-nav-links" aria-label="Primary navigation">
+        <a href="#speaking" class="dp-nav-link" data-active="true">Speaking</a>
+        <a href="#themes" class="dp-nav-link" data-active="false">Themes</a>
+        <a href="#about" class="dp-nav-link" data-active="false">About</a>
+        <a href="#ventures" class="dp-nav-link" data-active="false">Ventures</a>
+        <a href="#voices" class="dp-nav-link" data-active="false">Voices</a>
+      </nav>
+      <div class="dp-nav-actions">
+        <button type="button" class="dp-btn dp-btn-primary dp-btn-sm" data-inquiry-topic="Keynote Speaking">Book Daphne</button>
+        <button type="button" class="dp-mobile-toggle" id="dp-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="dp-mobile-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="dp-mobile-nav" class="dp-mobile-drawer" data-open="false" aria-label="Mobile navigation">
+      <a href="#speaking">Speaking</a>
+      <a href="#themes">Themes</a>
+      <a href="#about">About</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#voices">Voices</a>
+      <a href="#connect">Book Daphne &rarr;</a>
+    </nav>
+    <div class="dp-progress" id="dp-progress" style="width:0%" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="dp-hero">
+      <div class="dp-wrap dp-hero-grid">
+        <div class="dp-hero-copy">
+          <span class="dp-eyebrow">Keynote Speaker &middot; Master Facilitator</span>
+          <h1 class="dp-h1">More Than a Message.<em>An Experience.</em></h1>
+          <p class="dp-hero-lede">From corporate boardrooms to global stages, Daphne Paras brings commanding presence, genuine connection, and transformative energy to every audience.</p>
+          <div class="dp-hero-ctas">
+            <button type="button" class="dp-btn dp-btn-primary" data-inquiry-topic="Keynote Speaking">Book Daphne <span aria-hidden="true">&rarr;</span></button>
+            <a href="#speaking" class="dp-btn dp-btn-outline">Explore Experiences</a>
+          </div>
+          <div class="dp-hero-meta" aria-label="Selected credentials">
+            <div class="dp-meta-item"><b>Corporate &amp; Global Stages</b><span>Google, Salesforce, Delta Air Lines, LinkedIn &amp; SkyTeam</span></div>
+            <div class="dp-meta-item"><b>Academic &amp; Experiential</b><span>M.S. Education &middot; Sundoor Master Firewalk Instructor</span></div>
+          </div>
+        </div>
+        <div class="dp-hero-media">
+          <div class="dp-hero-frame-outline" aria-hidden="true"></div>
+          <div class="dp-hero-arch">
+            <img src="/assets/daphne-paras/daphne-hero-burgundy.jpg" alt="Daphne Paras wearing a tailored burgundy suit against a warm sand backdrop" />
+          </div>
+          <div class="dp-hero-caption">
+            <small>Founder &middot; ETA &amp; Sacred Seeker</small>
+            <strong>Executive presence with genuine warmth.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-dark dp-stage-band" aria-labelledby="stage-heading">
+      <div class="dp-wrap">
+        <div class="dp-stage-head">
+          <div>
+            <span class="dp-eyebrow">On Stage &amp; In The Room</span>
+            <h2 id="stage-heading" class="dp-h2" style="margin-top:14px">Some Things Are Better <em>Experienced.</em></h2>
+          </div>
+          <p class="dp-body">Experience the presence, connection, and energy that make every keynote, leadership workshop, and breakthrough gathering uniquely Daphne.</p>
+        </div>
+        <button type="button" class="dp-stage-player" id="dp-open-reel" aria-label="Open keynote stage highlights preview">
+          <img src="/assets/daphne-paras/daphne-stage-room.jpg" alt="Daphne Paras on stage under a crystal chandelier with the entire audience raising their hands" />
+          <span class="dp-stage-scrim">
+            <span class="dp-stage-badge">Live Room Atmosphere &middot; Preview</span>
+            <span class="dp-stage-center"><span class="dp-play-ring" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.8-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/></svg></span></span>
+            <span class="dp-stage-bottom"><span>Every room leaves changed.</span><small>Open stage reel highlights &rarr;</small></span>
+          </span>
+        </button>
+        <div class="dp-proof-row">
+          <div class="dp-proof-cell"><b>Global Stages</b><p>Google, Salesforce, Delta Air Lines, LinkedIn &amp; SkyTeam</p></div>
+          <div class="dp-proof-cell"><b>1,800&deg;F Coals</b><p>Sundoor-trained Master Firewalk Instructor &amp; retreat guide</p></div>
+          <div class="dp-proof-cell"><b>22 Women &middot; 10 Airlines</b><p>Two consecutive years leading SkyTeam&rsquo;s RISE workshop in Amsterdam</p></div>
+          <div class="dp-proof-cell"><b>M.S. &middot; B.A.</b><p>M.S. in Education &amp; B.A. in Communication</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-philosophy" aria-labelledby="philosophy-heading">
+      <div class="dp-wrap dp-phil-grid">
+        <div class="dp-phil-copy">
+          <span class="dp-eyebrow">Philosophy</span>
+          <h2 id="philosophy-heading" class="dp-h2">Leadership Begins with <em>Connection.</em></h2>
+          <p class="dp-body">Whether addressing hundreds from a stage or connecting one-on-one, Daphne brings a rare combination of commanding presence and genuine human connection.</p>
+          <p class="dp-body">She creates environments where people feel seen, invited, and empowered to discover what they&rsquo;re capable of.</p>
+          <p class="dp-body">Her approach goes beyond inspiration, offering practical tools and meaningful experiences that help people recognize their potential and turn insight into action.</p>
+          <blockquote class="dp-phil-quote">&ldquo;The practical and the profound. The strategic and the intuitive.&rdquo;</blockquote>
+        </div>
+        <div class="dp-phil-media">
+          <div class="dp-phil-main"><img src="/assets/daphne-paras/daphne-workshop-laughter.jpg" alt="Daphne Paras leading an interactive workshop session filled with laughter" /></div>
+          <div class="dp-phil-inset"><img src="/assets/daphne-paras/daphne-skyline-speaking.jpg" alt="Daphne Paras speaking with a microphone overlooking a city skyline" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-clients" aria-labelledby="clients-heading">
+      <div class="dp-wrap">
+        <div class="dp-clients-top">
+          <div style="max-width:640px">
+            <span class="dp-eyebrow">Trusted Across Industries</span>
+            <h2 id="clients-heading" class="dp-h2" style="margin-top:12px">Experience That Speaks for Itself.</h2>
+            <p class="dp-body" style="margin-top:14px">Daphne has worked with leaders and teams across industries, cultures, and borders, including professionals from some of the world&rsquo;s most recognized organizations.</p>
+          </div>
+          <div class="dp-seg-tabs" role="tablist" aria-label="Filter organizations by engagement type">
+            <button type="button" role="tab" class="dp-seg-tab" data-audience="corporate" aria-selected="true">Corporate &amp; Executive (8)</button>
+            <button type="button" role="tab" class="dp-seg-tab" data-audience="speaking" aria-selected="false">Keynotes &amp; Events (12)</button>
+          </div>
+        </div>
+        <div class="dp-logo-matrix" id="dp-logo-matrix" role="tabpanel">
+<div class="dp-logo-cell">Google</div>
+<div class="dp-logo-cell">Salesforce</div>
+<div class="dp-logo-cell">Delta Air Lines</div>
+<div class="dp-logo-cell">LinkedIn</div>
+<div class="dp-logo-cell">General Motors</div>
+<div class="dp-logo-cell">Pinterest</div>
+<div class="dp-logo-cell">SkyTeam</div>
+<div class="dp-logo-cell">Interactive Advertising Bureau (IAB)</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="speaking" class="dp-speaking" aria-labelledby="speaking-heading">
+      <div class="dp-wrap">
+        <div class="dp-sec-head">
+          <div style="max-width:660px">
+            <span class="dp-eyebrow">Speaking &amp; Experiences</span>
+            <h2 id="speaking-heading" class="dp-h2" style="margin-top:12px">Different Stages. <em>One Powerful Connection.</em></h2>
+          </div>
+          <p class="dp-body" style="max-width:440px">From executive gatherings to transformational events, every engagement is designed to move audiences from insight into action.</p>
+        </div>
+        <div class="dp-pillars-grid">
+<article class="dp-pillar-card">
+  <div class="dp-pillar-media">
+    <img src="/assets/daphne-paras/pillar-keynote.jpg" alt="Daphne Paras smiling with microphone on stage against a warm brick backdrop" style="object-position:50% 18%" />
+    <span class="dp-pillar-num">01</span>
+  </div>
+  <div class="dp-pillar-body">
+    <p class="dp-pillar-sub">More Than a Presentation. A Shared Experience.</p>
+    <h3 class="dp-pillar-title">Keynote Speaking</h3>
+    <p class="dp-body">The most memorable keynotes don’t simply deliver a message. They invite people to become part of it.</p><p class="dp-body">Daphne combines compelling storytelling, dynamic audience engagement, meaningful connection, and practical tools to create experiences that inspire people to think differently and take action.</p><p class="dp-body">Whether addressing corporate executives, professional associations, or women’s organizations, she brings the energy of a keynote speaker and the expertise of a master facilitator.</p>
+    <div class="dp-pillar-quote">
+      <blockquote>&ldquo;Daphne Paras is not simply a speaker—she is a presence, a connector, and a true inspiration.&rdquo;</blockquote>
+      <div class="dp-pillar-quote-meta">
+        <span><strong>Alicia Gabriel</strong> &middot; Business Development, BEAR Construction</span>
+        <button type="button" class="dp-inline-link" data-open-testimonial="alicia-gabriel" aria-expanded="false">Read Full Testimonial +</button>
+      </div>
+    </div>
+    <div class="dp-pillar-foot"><button type="button" class="dp-btn dp-btn-primary dp-btn-sm" data-inquiry-topic="Keynote Speaking">Inquire About Keynote Speaking <span aria-hidden="true">&rarr;</span></button></div>
+  </div>
+</article>
+<article class="dp-pillar-card">
+  <div class="dp-pillar-media">
+    <img src="/assets/daphne-paras/pillar-facilitation-delta.jpg" alt="Daphne Paras facilitating an executive leadership workshop in front of a Delta Air Lines banner" style="object-position:50% 20%" />
+    <span class="dp-pillar-num">02</span>
+  </div>
+  <div class="dp-pillar-body">
+    <p class="dp-pillar-sub">Where Insight Becomes Action.</p>
+    <h3 class="dp-pillar-title">Executive Facilitation</h3>
+    <p class="dp-body">Meaningful leadership development requires more than information. It requires participation, practice, and the opportunity to experience something differently.</p><p class="dp-body">Daphne designs and facilitates interactive experiences that help executives and teams strengthen communication, build trust, align around shared goals, and lead with greater confidence.</p><p class="dp-body">Through demonstration, guided practice, real-time feedback, and reflection, she moves participants beyond understanding concepts to applying them.</p>
+    <div class="dp-pillar-quote">
+      <blockquote>&ldquo;She delivered engaging, insightful, and highly effective sessions that resonated with our employees.&rdquo;</blockquote>
+      <div class="dp-pillar-quote-meta">
+        <span><strong>Arianna Austin</strong> &middot; Learning Engagement Lead, Delta Air Lines</span>
+        <button type="button" class="dp-inline-link" data-open-testimonial="arianna-austin" aria-expanded="false">Read Full Testimonial +</button>
+      </div>
+    </div>
+    <div class="dp-pillar-foot"><a href="https://executivetrainingauthority.com/homepage" target="_blank" rel="noopener noreferrer" class="dp-btn dp-btn-outline dp-btn-sm">Explore Executive Training Authority <span aria-hidden="true">&rarr;</span></a></div>
+  </div>
+</article>
+<article class="dp-pillar-card">
+  <div class="dp-pillar-media">
+    <img src="/assets/daphne-paras/pillar-transformational.jpg" alt="Daphne Paras guiding participants through an outdoor arrow-break and firewalk experience at dusk" style="object-position:50% 25%" />
+    <span class="dp-pillar-num">03</span>
+  </div>
+  <div class="dp-pillar-body">
+    <p class="dp-pillar-sub">Discover What’s Possible Beyond the Familiar.</p>
+    <h3 class="dp-pillar-title">Transformational Experiences</h3>
+    <p class="dp-body">Some of the most meaningful breakthroughs happen when people step beyond what they believe is possible.</p><p class="dp-body">As a Master Firewalk Instructor and transformational facilitator, Daphne creates experiences that invite courage, self-discovery, and personal empowerment.</p><p class="dp-body">From firewalking and team-building to international retreats, she helps participants recognize their inner strength and reconnect with possibility. The transformation begins within.</p>
+    <div class="dp-pillar-quote">
+      <blockquote>&ldquo;I did this as a team outing and the energy from the fire was a true transformation. Daphne was amazing!&rdquo;</blockquote>
+      <div class="dp-pillar-quote-meta">
+        <span><strong>Cody Braun</strong> &middot; President, The Tranel Financial Group</span>
+        <button type="button" class="dp-inline-link" data-open-testimonial="cody-braun" aria-expanded="false">Read Full Testimonial +</button>
+      </div>
+    </div>
+    <div class="dp-pillar-foot"><a href="https://www.transfiremation.com/" target="_blank" rel="noopener noreferrer" class="dp-btn dp-btn-outline dp-btn-sm">Explore transFIREmation <span aria-hidden="true">&rarr;</span></a></div>
+  </div>
+</article>
+<article class="dp-pillar-card">
+  <div class="dp-pillar-media">
+    <img src="/assets/daphne-paras/pillar-emceeing.jpg" alt="Daphne Paras emceeing on stage in a teal tailored suit before an engaged audience" style="object-position:50% 18%" />
+    <span class="dp-pillar-num">04</span>
+  </div>
+  <div class="dp-pillar-body">
+    <p class="dp-pillar-sub">Bringing the Entire Experience Together.</p>
+    <h3 class="dp-pillar-title">Event Emceeing</h3>
+    <p class="dp-body">An exceptional event is more than a series of presentations. It’s an experience that flows, connects, and stays with the audience.</p><p class="dp-body">As an emcee, Daphne brings commanding presence, warmth, professionalism, and dynamic energy to every stage, creating genuine connections throughout the event.</p><p class="dp-body">She connects speakers, audiences, and moments while maintaining the rhythm and purpose of the event, creating an atmosphere that feels engaging, cohesive, and memorable.</p>
+    <div class="dp-pillar-quote">
+      <blockquote>&ldquo;She has a true gift for making everyone feel like they are part of something special!&rdquo;</blockquote>
+      <div class="dp-pillar-quote-meta">
+        <span><strong>Carolyn Litton</strong> &middot; Leader, The Vision Project</span>
+        <button type="button" class="dp-inline-link" data-open-testimonial="carolyn-litton" aria-expanded="false">Read Full Testimonial +</button>
+      </div>
+    </div>
+    <div class="dp-pillar-foot"><button type="button" class="dp-btn dp-btn-primary dp-btn-sm" data-inquiry-topic="Event Emceeing">Inquire About Event Emceeing <span aria-hidden="true">&rarr;</span></button></div>
+  </div>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="themes" class="dp-dark dp-themes" aria-labelledby="themes-heading">
+      <div class="dp-wrap">
+        <span class="dp-eyebrow">Keynote Themes</span>
+        <h2 id="themes-heading" class="dp-h2" style="margin-top:14px">Meaningful Messages. <em>Lasting Impact.</em></h2>
+        <p class="dp-body" style="max-width:640px;margin-top:16px">Every audience is different. Daphne draws from a broad range of expertise to craft keynotes tailored to the people, purpose, and desired outcome of each event.</p>
+        <div class="dp-themes-list">
+<div class="dp-theme-row"><span class="dp-theme-num">01</span><h3 class="dp-theme-title">Executive Presence, Communication &amp; Influence</h3><p class="dp-theme-desc">Communicating with confidence, commanding attention, building credibility, and inspiring action.</p></div>
+<div class="dp-theme-row"><span class="dp-theme-num">02</span><h3 class="dp-theme-title">Leadership, Trust &amp; Human Connection</h3><p class="dp-theme-desc">Strengthening relationships, building trust, and leading with authenticity and intention.</p></div>
+<div class="dp-theme-row"><span class="dp-theme-num">03</span><h3 class="dp-theme-title">Courage, Empowerment &amp; Personal Transformation</h3><p class="dp-theme-desc">Recognizing inner strengths, moving beyond perceived limitations, and embracing new possibilities.</p></div>
+<div class="dp-theme-row"><span class="dp-theme-num">04</span><h3 class="dp-theme-title">Meaningful Networking &amp; Relationship Building</h3><p class="dp-theme-desc">Turning everyday interactions into genuine connections and lasting professional relationships.</p></div>
+        </div>
+        <p class="dp-themes-note">These themes are starting points, not a fixed menu of presentations. Each keynote is customized to the audience, the occasion, and the desired outcome.</p>
+      </div>
+    </section>
+
+    <section class="dp-case" aria-labelledby="case-heading">
+      <div class="dp-wrap dp-case-grid">
+        <div>
+          <div class="dp-case-photo"><img src="/assets/daphne-paras/case-skyteam-amsterdam.jpg" alt="Daphne Paras facilitating the SkyTeam RISE leadership workshop for women in aviation in Amsterdam" /></div>
+          <span class="dp-case-location">Amsterdam, Netherlands</span>
+        </div>
+        <div>
+          <span class="dp-eyebrow">International Leadership Facilitation</span>
+          <h2 id="case-heading" class="dp-h2" style="margin-top:14px">Leadership Beyond <em>Borders.</em></h2>
+          <p class="dp-body" style="margin-top:18px">For two consecutive years, Daphne facilitated SkyTeam&rsquo;s 2.5-day RISE leadership workshop for women in aviation, working with 22 leaders from around the world&mdash;only one of whom was a native English speaker.</p>
+          <p class="dp-body" style="margin-top:14px">Among them were pioneering female pilots, airline presidents, and senior leaders representing ten international carriers.</p>
+          <div class="dp-airline-grid" aria-label="Participating airlines">
+<div class="dp-airline-item">Air France</div>
+<div class="dp-airline-item">China Airlines</div>
+<div class="dp-airline-item">KLM</div>
+<div class="dp-airline-item">Middle East Airlines</div>
+<div class="dp-airline-item">Vietnam Airlines</div>
+<div class="dp-airline-item">Aeromexico</div>
+<div class="dp-airline-item">Kenya Airways</div>
+<div class="dp-airline-item">Korean Air</div>
+<div class="dp-airline-item">SAS</div>
+<div class="dp-airline-item">Virgin Atlantic</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="dp-about" aria-labelledby="about-heading">
+      <div class="dp-wrap">
+        <span class="dp-eyebrow">About Daphne</span>
+        <h2 id="about-heading" class="dp-h2" style="margin-top:14px">Communicator. Educator. <em>Seeker.</em></h2>
+        <div class="dp-chapter-tabs" role="tablist" aria-label="Chapters of Daphne Paras's story">
+<button type="button" role="tab" class="dp-chapter-tab" data-chapter="journey" aria-selected="true">01 · The Journey</button>
+<button type="button" role="tab" class="dp-chapter-tab" data-chapter="credentials" aria-selected="false">02 · Credentials &amp; Practice</button>
+<button type="button" role="tab" class="dp-chapter-tab" data-chapter="beyond" aria-selected="false">03 · Beyond the Stage</button>
+        </div>
+        <div class="dp-chapter-panel" id="dp-chapter-panel" role="tabpanel">
+          <div class="dp-chapter-frame">
+            <div class="dp-chapter-img-box" id="dp-chap-box" data-blend="false">
+              <img id="dp-chap-img" src="/assets/daphne-paras/story-coba-ruins.jpg" alt="Travelers climbing the ancient Mayan stone pyramid at Cobá, Mexico" />
+            </div>
+            <p class="dp-chapter-caption" id="dp-chap-cap">Cobá, Mexico — where the 2016 shift began</p>
+          </div>
+          <div class="dp-chapter-copy" id="dp-chap-copy">
+            <span class="dp-eyebrow">A Journey Never Expected</span>
+            <h3 style="font-size:clamp(30px,3.4vw,44px);line-height:1.1;color:var(--ink)">A Powerful Presence. A Genuine Connection.</h3>
+            <p class="dp-body">Communicator. Educator. Entrepreneur. Mother. Speaker. Facilitator. Seeker. Each chapter has shaped how Daphne understands people, leadership, and the extraordinary possibilities within us.</p><p class="dp-body">She began her professional life in Radio &amp; TV, earned a Master of Science in Education, and spent foundational years raising her two daughters—capable, determined, and exceptionally good at getting things done.</p><p class="dp-body">In 2016, while visiting the ancient Mayan ruins of Cobá, Mexico, she experienced a profound spiritual awakening that reshaped her path, leading her to become a transformational teacher, Master Firewalk Instructor, and international retreat guide across Teotihuacán.</p>
+            <blockquote class="dp-phil-quote">&ldquo;I don’t create your potential. I help you recognize it, activate it, and put it into action.&rdquo;</blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ventures" class="dp-ventures" aria-labelledby="ventures-heading">
+      <div class="dp-wrap">
+        <div class="dp-sec-head">
+          <div style="max-width:660px">
+            <span class="dp-eyebrow">Ways To Work Together</span>
+            <h2 id="ventures-heading" class="dp-h2" style="margin-top:12px">Different Paths. <em>One Purpose.</em></h2>
+          </div>
+          <p class="dp-body" style="max-width:460px">Empowerment is the common thread across every organization Daphne leads&mdash;equipping people to recognize their strengths and put potential into action.</p>
+        </div>
+        <div class="dp-ventures-grid">
+<article class="dp-venture-card">
+  <div class="dp-venture-logo-pad"><img src="/assets/daphne-paras/logo-eta.png" alt="Executive Training Authority logo" /></div>
+  <div><p class="dp-venture-role">Founder</p><h3 class="dp-venture-name">Executive Training Authority</h3></div>
+  <p class="dp-body">Experiential leadership development that helps organizations and individuals strengthen executive presence, communicate with greater impact, and lead with confidence.</p>
+  <div class="dp-venture-foot"><a href="https://executivetrainingauthority.com/homepage" target="_blank" rel="noopener noreferrer" class="dp-venture-link">Visit ETA <span aria-hidden="true">&rarr;</span></a></div>
+</article>
+<article class="dp-venture-card">
+  <div class="dp-venture-logo-pad"><img src="/assets/daphne-paras/logo-integrity-sig.png" alt="Integrity SIG Systems Integration Group logo" /></div>
+  <div><p class="dp-venture-role">Chief Communications Officer</p><h3 class="dp-venture-name">Integrity SIG</h3></div>
+  <p class="dp-body">Helping organizations assess their technology environments, identify opportunities, and access solutions across connectivity, communications, cloud, security, and IT operations.</p>
+  <div class="dp-venture-foot"><a href="https://go.integritysig.com/homepage" target="_blank" rel="noopener noreferrer" class="dp-venture-link">Visit Integrity SIG <span aria-hidden="true">&rarr;</span></a></div>
+</article>
+<article class="dp-venture-card">
+  <div class="dp-venture-logo-pad"><img src="/assets/daphne-paras/logo-transfiremation.png" alt="transFIREmation by Daphne Paras logo" /></div>
+  <div><p class="dp-venture-role">Transformational Experiences</p><h3 class="dp-venture-name">transFIREmation</h3></div>
+  <p class="dp-body">Immersive team-building and transformational experiences—including firewalking and instructor certification—that invite participants beyond perceived limitations.</p>
+  <div class="dp-venture-foot"><a href="https://www.transfiremation.com/" target="_blank" rel="noopener noreferrer" class="dp-venture-link">Visit transFIREmation <span aria-hidden="true">&rarr;</span></a></div>
+</article>
+<article class="dp-venture-card">
+  <div class="dp-venture-logo-pad"><img src="/assets/daphne-paras/logo-sacred-seeker.png" alt="Sacred Seeker logo" /></div>
+  <div><p class="dp-venture-role">Founder</p><h3 class="dp-venture-name">Sacred Seeker</h3></div>
+  <p class="dp-body">Retreats and transformational experiences that invite individuals to reconnect with themselves, explore their unique gifts, and create a more intentional path forward.</p>
+  <div class="dp-venture-foot"><a href="https://www.sacredseeker.com/" target="_blank" rel="noopener noreferrer" class="dp-venture-link">Visit Sacred Seeker <span aria-hidden="true">&rarr;</span></a></div>
+</article>
+<article class="dp-venture-card">
+  <div class="dp-venture-logo-pad"><span class="dp-venture-mono" aria-hidden="true">TCJ</span></div>
+  <div><p class="dp-venture-role">Co-Founder</p><h3 class="dp-venture-name">The Collective Journey</h3></div>
+  <p class="dp-body">Helping entrepreneurs develop practical business skills and systems to support sustainable growth, clarity, and momentum.</p>
+  <div class="dp-venture-foot"><button type="button" class="dp-inline-link" data-inquiry-topic="Collaboration / Media">Ask about The Collective Journey <span aria-hidden="true">&rarr;</span></button></div>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="voices" class="dp-voices" aria-labelledby="voices-heading">
+      <div class="dp-wrap">
+        <span class="dp-eyebrow">In Their Words</span>
+        <h2 id="voices-heading" class="dp-h2" style="margin-top:14px">The Experience, <em>Remembered.</em></h2>
+        <div class="dp-voice-spotlight" role="tabpanel">
+          <p class="dp-eyebrow" id="dp-voice-tag" style="margin-bottom:16px">Executive Facilitation</p>
+          <blockquote class="dp-voice-quote" id="dp-voice-quote">&ldquo;She delivered engaging, insightful, and highly effective sessions that resonated with our employees.&rdquo;</blockquote>
+          <div class="dp-voice-attr">
+            <div><b id="dp-voice-name">Arianna Austin</b><span id="dp-voice-meta">Learning Engagement Lead &middot; Delta Air Lines</span></div>
+            <button type="button" class="dp-btn dp-btn-outline dp-btn-sm" id="dp-voice-open" data-open-testimonial="arianna-austin" aria-expanded="false">Read Full Testimonial +</button>
+          </div>
+        </div>
+        <div class="dp-voice-tabs" role="tablist" aria-label="Select a client testimonial">
+<button type="button" role="tab" class="dp-voice-tab" data-voice="arianna-austin" aria-selected="true"><strong>Arianna Austin</strong><span>Delta Air Lines</span></button>
+<button type="button" role="tab" class="dp-voice-tab" data-voice="alicia-gabriel" aria-selected="false"><strong>Alicia Gabriel</strong><span>BEAR Construction</span></button>
+<button type="button" role="tab" class="dp-voice-tab" data-voice="cody-braun" aria-selected="false"><strong>Cody Braun</strong><span>The Tranel Financial Group</span></button>
+<button type="button" role="tab" class="dp-voice-tab" data-voice="carolyn-litton" aria-selected="false"><strong>Carolyn Litton</strong><span>The Vision Project</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" class="dp-connect" aria-labelledby="connect-heading">
+      <div class="dp-wrap dp-connect-grid">
+        <div class="dp-connect-copy">
+          <span class="dp-eyebrow">Connect with Daphne</span>
+          <h2 id="connect-heading" class="dp-h2">Let&rsquo;s Create Something <em>Meaningful.</em></h2>
+          <p class="dp-body">Whether you&rsquo;re planning an event, developing your leaders, exploring a collaboration, or simply feeling inspired to connect, I&rsquo;d love to hear from you.</p>
+          <div style="margin-top:8px">
+            <p style="font-size:11px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#f0d7b5;margin-bottom:10px">Select an inquiry focus</p>
+            <div class="dp-topic-chips">
+<button type="button" class="dp-topic-chip" data-topic="Keynote Speaking" data-selected="true">Keynote Speaking</button>
+<button type="button" class="dp-topic-chip" data-topic="Executive Facilitation" data-selected="false">Executive Facilitation</button>
+<button type="button" class="dp-topic-chip" data-topic="Transformational Experiences" data-selected="false">Transformational Experiences</button>
+<button type="button" class="dp-topic-chip" data-topic="Event Emceeing" data-selected="false">Event Emceeing</button>
+<button type="button" class="dp-topic-chip" data-topic="Collaboration / Media" data-selected="false">Collaboration / Media</button>
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <a href="https://daphneparas.com/connect" target="_blank" rel="noopener noreferrer" class="dp-btn dp-btn-ghost-light dp-btn-sm">Visit Official Connect Page <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+        <div class="dp-form-card">
+          <form id="dp-inquiry-form" novalidate>
+            <div class="dp-form-row">
+              <div class="dp-field">
+                <label for="dp-name">Your Name *</label>
+                <input id="dp-name" type="text" placeholder="Jordan Miller" />
+                <span class="dp-field-error" id="err-name" role="alert" hidden></span>
+              </div>
+              <div class="dp-field">
+                <label for="dp-email">Email *</label>
+                <input id="dp-email" type="email" placeholder="you@company.com" />
+                <span class="dp-field-error" id="err-email" role="alert" hidden></span>
+              </div>
+            </div>
+            <div class="dp-form-row">
+              <div class="dp-field">
+                <label for="dp-org">Organization</label>
+                <input id="dp-org" type="text" placeholder="Company or association" />
+              </div>
+              <div class="dp-field">
+                <label for="dp-date">Target Date / Location</label>
+                <input id="dp-date" type="text" placeholder="e.g. October · Chicago" />
+              </div>
+            </div>
+            <div class="dp-field">
+              <label for="dp-message">About Your Event or Goal *</label>
+              <textarea id="dp-message" placeholder="Share your audience, desired outcome, or how you'd like to collaborate."></textarea>
+              <span class="dp-field-error" id="err-message" role="alert" hidden></span>
+            </div>
+            <button type="submit" class="dp-btn dp-btn-light">Prepare Inquiry Brief <span aria-hidden="true">&rarr;</span></button>
+            <div class="dp-form-status" id="dp-form-status" role="status" hidden>
+              <strong>Inquiry brief ready.</strong> This preview does not transmit form entries directly&mdash;copy your brief below and paste it into Daphne&rsquo;s official connect page.
+              <div class="dp-form-actions">
+                <button type="button" class="dp-btn dp-btn-light dp-btn-sm" id="dp-copy-btn">Copy Inquiry Brief</button>
+                <a href="https://daphneparas.com/connect" target="_blank" rel="noopener noreferrer" class="dp-btn dp-btn-ghost-light dp-btn-sm">Open daphneparas.com/connect &rarr;</a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dp-footer">
+    <div class="dp-wrap">
+      <div class="dp-footer-grid">
+        <div class="dp-footer-brand">
+          <a href="#top" class="dp-footer-lockup">
+            <img src="/assets/daphne-paras/dp-monogram.png" alt="DP gold monogram" />
+            <span>Daphne Paras</span>
+          </a>
+          <p style="max-width:380px;font-size:13.5px;line-height:1.7;color:#d7c7b7">Keynote Speaker, Master Facilitator &amp; Transformational Leader bringing commanding presence and genuine connection from boardrooms to global stages.</p>
+          <a href="https://daphneparas.com/connect" target="_blank" rel="noopener noreferrer" class="dp-btn dp-btn-ghost-light dp-btn-sm" style="align-self:flex-start">Start a Conversation &rarr;</a>
+        </div>
+        <div class="dp-footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#speaking">Speaking</a></li>
+            <li><a href="#themes">Themes</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#ventures">Ventures</a></li>
+            <li><a href="#voices">Voices</a></li>
+            <li><a href="#connect">Connect</a></li>
+          </ul>
+        </div>
+        <div class="dp-footer-col">
+          <h3>Ventures</h3>
+          <ul>
+            <li><a href="https://executivetrainingauthority.com/homepage" target="_blank" rel="noopener noreferrer">Executive Training Authority</a></li>
+            <li><a href="https://go.integritysig.com/homepage" target="_blank" rel="noopener noreferrer">Integrity SIG</a></li>
+            <li><a href="https://www.transfiremation.com/" target="_blank" rel="noopener noreferrer">transFIREmation</a></li>
+            <li><a href="https://www.sacredseeker.com/" target="_blank" rel="noopener noreferrer">Sacred Seeker</a></li>
+            <li><a href="#ventures">The Collective Journey</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="dp-footer-bottom">
+        <span>&copy; 2026 Daphne Paras. All rights reserved.</span>
+        <a href="https://daphneparas.com/" target="_blank" rel="noopener noreferrer">daphneparas.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="dp-modal-backdrop" id="dp-t-modal" role="dialog" aria-modal="true" aria-labelledby="dp-t-title" hidden>
+    <div class="dp-modal">
+      <button type="button" class="dp-modal-close" id="dp-t-close" aria-label="Close testimonial">&times;</button>
+      <span class="dp-eyebrow" id="dp-t-tag"></span>
+      <h3 id="dp-t-title" style="font-size:clamp(26px,3vw,34px);margin-top:12px;color:var(--ink)"></h3>
+      <p id="dp-t-meta" style="font-size:13px;color:var(--bronze);font-weight:600;letter-spacing:0.06em;margin-top:4px"></p>
+      <div id="dp-t-body" style="display:flex;flex-direction:column;gap:14px;margin-top:24px"></div>
+    </div>
+  </div>
+
+  <div class="dp-modal-backdrop" id="dp-r-modal" role="dialog" aria-modal="true" aria-labelledby="dp-r-title" hidden>
+    <div class="dp-modal dp-modal-dark">
+      <button type="button" class="dp-modal-close" id="dp-r-close" aria-label="Close stage highlights">&times;</button>
+      <span class="dp-eyebrow" style="color:var(--champagne)">Keynote Stage Highlights</span>
+      <h3 id="dp-r-title" style="font-size:clamp(26px,3vw,36px);margin-top:10px;color:#fcf9f4">Live Room Atmosphere</h3>
+      <div style="margin-top:22px;border:1px solid var(--line-dark);overflow:hidden;aspect-ratio:16/9">
+        <img src="/assets/daphne-paras/daphne-stage-room.jpg" alt="Daphne Paras leading an energized keynote room" style="width:100%;height:100%;object-fit:cover" />
+      </div>
+      <p class="dp-body" style="margin-top:18px">The full video reel streams directly on Daphne&rsquo;s live site. Visit daphneparas.com to watch her stage presence in motion, or inquire below for speaking availability and custom keynote topics.</p>
+      <div class="dp-form-actions" style="margin-top:20px">
+        <a href="https://daphneparas.com/" target="_blank" rel="noopener noreferrer" class="dp-btn dp-btn-light dp-btn-sm">Watch on daphneparas.com &rarr;</a>
+        <button type="button" class="dp-btn dp-btn-ghost-light dp-btn-sm" id="dp-r-book">Book Daphne</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const DATA = {"officialConnect": "https://daphneparas.com/connect", "officialSite": "https://daphneparas.com/", "assets": {"monogram": "/assets/daphne-paras/dp-monogram.png", "heroBurgundy": "/assets/daphne-paras/daphne-hero-burgundy.jpg", "stageRoom": "/assets/daphne-paras/daphne-stage-room.jpg", "workshopLaughter": "/assets/daphne-paras/daphne-workshop-laughter.jpg", "skylineSpeaking": "/assets/daphne-paras/daphne-skyline-speaking.jpg", "pillarKeynote": "/assets/daphne-paras/pillar-keynote.jpg", "pillarFacilitation": "/assets/daphne-paras/pillar-facilitation-delta.jpg", "pillarTransformational": "/assets/daphne-paras/pillar-transformational.jpg", "pillarEmceeing": "/assets/daphne-paras/pillar-emceeing.jpg", "skyteamAmsterdam": "/assets/daphne-paras/case-skyteam-amsterdam.jpg", "storyCoba": "/assets/daphne-paras/story-coba-ruins.jpg", "storyFamily": "/assets/daphne-paras/story-family.jpg", "storyHeadshot": "/assets/daphne-paras/story-headshot.jpg", "logoEta": "/assets/daphne-paras/logo-eta.png", "logoIntegrity": "/assets/daphne-paras/logo-integrity-sig.png", "logoTransfiremation": "/assets/daphne-paras/logo-transfiremation.png", "logoSacredSeeker": "/assets/daphne-paras/logo-sacred-seeker.png"}, "corporateClients": ["Google", "Salesforce", "Delta Air Lines", "LinkedIn", "General Motors", "Pinterest", "SkyTeam", "Interactive Advertising Bureau (IAB)"], "speakingEngagements": ["Corporate Boards USA", "Schaumburg Business Association", "International Women’s Day", "SWAG — SBA Women’s Advocacy & Gratitude", "Junior League of Rockford", "Goddess Elevated", "Grateful Connections", "Engaging Speakers", "Tony P’s Networking Events", "Women of Influence — Featured Panelist", "The Lilac Tree", "Worldwide Metaphysical Tribe"], "testimonials": [{"id": "arianna-austin", "name": "Arianna Austin", "role": "Learning Engagement Lead", "organization": "Delta Air Lines", "contextTag": "Executive Facilitation", "pullQuote": "She delivered engaging, insightful, and highly effective sessions that resonated with our employees.", "fullParagraphs": ["I had the pleasure of partnering with Daphne Paras as a vendor for my employer, and she consistently exceeded expectations. Her deep knowledge, accessibility, and professionalism made her a trusted partner and an invaluable resource.", "Whether facilitating Executive Presence workshops in person or virtually, she delivered engaging, insightful, and highly effective sessions that resonated with our employees. She also provided exceptional coaching and presentation feedback to leaders preparing for presentations to executive audiences, helping them build confidence and strengthen their communication skills.", "What set her apart was her ability to create a positive and impactful learning experience for every participant. I always knew I could count on her to deliver high-quality facilitation and ensure our employees received the support and guidance they needed to succeed.", "Daphne is a true professional, and I would highly recommend her to any organization seeking an exceptional facilitator, coach, and learning partner."]}, {"id": "alicia-gabriel", "name": "Alicia Gabriel", "role": "Business Development", "organization": "BEAR Construction", "contextTag": "Keynote Speaking", "pullQuote": "Daphne Paras is not simply a speaker—she is a presence, a connector, and a true inspiration.", "fullParagraphs": ["Daphne Paras is not simply a speaker—she is a presence, a connector, and a true inspiration.", "Having Daphne present to our Schaumburg Women’s Alliance Group (SWAG) was an extraordinary experience. From the moment she entered the room, her confidence, authenticity, and magnetic energy were undeniable. She has a remarkable gift for capturing an audience while making every individual feel as though she is speaking directly to them.", "What makes Daphne exceptional is her ability to go beyond delivering a powerful message. She creates genuine connections, sparks meaningful conversations, and challenges women to think bigger, believe in themselves, and recognize their own potential. Her presence is commanding yet approachable, her message is impactful yet deeply personal, and her passion is absolutely contagious.", "As someone who has attended and organized countless leadership events, I can confidently say that Daphne possesses something truly special. She doesn’t just inspire an audience in the moment—she leaves them with something they carry long after the presentation ends.", "What truly sets Daphne apart is her ability to do more than simply deliver a presentation—she creates an experience. Any organization fortunate enough to have her speak will experience an unforgettable connection, an empowering message, and a speaker who truly knows how to move a room."]}, {"id": "cody-braun", "name": "Cody Braun", "role": "President", "organization": "The Tranel Financial Group", "contextTag": "Transformational Experiences", "pullQuote": "I did this as a team outing and the energy from the fire was a true transformation. Daphne was amazing!", "fullParagraphs": ["This is an experience you are not going to want to pass up! I did this as a team outing and the energy from the fire was a true transformation. Daphne was amazing!", "She did such a great job teaching us, while also encouraging us to overcome and push through our fears. With a couple of added surprises, I still get chills thinking about it!", "The stories we share with our team will be a true lasting memory that we got to experience together."]}, {"id": "carolyn-litton", "name": "Carolyn Litton", "role": "Leader", "organization": "The Vision Project", "contextTag": "Event Emceeing", "pullQuote": "She has a true gift for making everyone feel like they are part of something special!", "fullParagraphs": ["Daphne Paras is an incredible emcee! I’ve had the honor and privilege of both speaking at and attending her Goddess Elevated event, and the energy in the room was absolutely contagious!", "That energy was a direct reflection of Daphne’s magnetic presence and her remarkable ability to bring people together and create an atmosphere of unity, connection, and inspiration.", "She has a true gift for making everyone feel like they are part of something special!"]}], "chapters": [{"id": "journey", "tab": "01 · The Journey", "eyebrow": "A Journey Never Expected", "title": "A Powerful Presence. A Genuine Connection.", "image": "/assets/daphne-paras/story-coba-ruins.jpg", "imageAlt": "Travelers climbing the ancient Mayan stone pyramid at Cobá, Mexico", "blend": false, "caption": "Cobá, Mexico — where the 2016 shift began", "paragraphs": ["Communicator. Educator. Entrepreneur. Mother. Speaker. Facilitator. Seeker. Each chapter has shaped how Daphne understands people, leadership, and the extraordinary possibilities within us.", "She began her professional life in Radio & TV, earned a Master of Science in Education, and spent foundational years raising her two daughters—capable, determined, and exceptionally good at getting things done.", "In 2016, while visiting the ancient Mayan ruins of Cobá, Mexico, she experienced a profound spiritual awakening that reshaped her path, leading her to become a transformational teacher, Master Firewalk Instructor, and international retreat guide across Teotihuacán."], "quote": "I don’t create your potential. I help you recognize it, activate it, and put it into action."}, {"id": "credentials", "tab": "02 · Credentials & Practice", "eyebrow": "Experience Earned. Wisdom Shared.", "title": "The Practical & The Profound.", "image": "/assets/daphne-paras/story-headshot.jpg", "imageAlt": "Studio portrait of Daphne Paras smiling warmly", "blend": true, "caption": "Corporate rooms, global keynotes & breakthrough retreats", "paragraphs": ["Daphne has facilitated hundreds of corporate workshops, guided thousands of people across 1,800-degree coals, delivered keynotes, built original leadership programs, and led three weeklong retreats in Teotihuacán, Mexico weaving experiential practices with Toltec teachings.", "Her corporate experience spans leaders and teams from Google, Salesforce, LinkedIn, Delta Air Lines, General Motors, Air France, KLM, SkyTeam, and China Airlines.", "Her academic and professional foundation combines a Master of Science in Education, a Bachelor of Arts in Communication, Sundoor Master Firewalk Instructor training (plus her own instructor certification), and extensive executive coaching and facilitation."], "quote": "I am the teacher. And I am also the student. I will never stop being both."}, {"id": "beyond", "tab": "03 · Beyond the Stage", "eyebrow": "Life Outside the Spotlight", "title": "Still Becoming.", "image": "/assets/daphne-paras/story-family.jpg", "imageAlt": "Daphne Paras celebrating outdoors with her husband and daughters", "blend": false, "caption": "Family, adventure & welcoming spaces at The Sanctuary", "paragraphs": ["Away from the stage, Daphne is a wife, a mother to two daughters, an adventurer, and a creator at heart—feeling most alive racing down a mountain on skis or sharing stories around a dinner table across cultures.", "She loves building welcoming environments: she personally tiled all seven bathrooms and both kitchens in her home, The Sanctuary, where she also hosts intimate retreats and gatherings.", "A few unexpected details? She’s a sharpshooter, loves a good adventure, and treasures laughing uncontrollably with her daughters."], "quote": "We are never finished becoming. There is always more to discover, experience, and learn."}]};
+  let selectedTopic = "Keynote Speaking";
+  let preparedSummary = "";
+
+  // Scroll progress
+  const progress = document.getElementById("dp-progress");
+  const onScroll = () => {
+    const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    const pct = Math.min(100, Math.max(0, (window.scrollY / max) * 100));
+    if (progress) progress.style.width = pct.toFixed(1) + "%";
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // Active nav indicator
+  const navLinks = Array.from(document.querySelectorAll(".dp-nav-link"));
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  if ("IntersectionObserver" in window && sections.length) {
+    const io = new IntersectionObserver(entries => {
+      const top = entries.filter(e => e.isIntersecting).sort((a,b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (!top) return;
+      navLinks.forEach(a => a.setAttribute("data-active", a.getAttribute("href") === "#" + top.target.id ? "true" : "false"));
+    }, { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35, 0.6] });
+    sections.forEach(s => io.observe(s));
+  }
+
+  // Mobile drawer
+  const menuBtn = document.getElementById("dp-menu-btn");
+  const drawer = document.getElementById("dp-mobile-nav");
+  if (menuBtn && drawer) {
+    menuBtn.addEventListener("click", () => {
+      const open = drawer.getAttribute("data-open") === "true";
+      drawer.setAttribute("data-open", open ? "false" : "true");
+      menuBtn.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+    drawer.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      drawer.setAttribute("data-open", "false");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }));
+  }
+
+  // Audience matrix switcher
+  const matrix = document.getElementById("dp-logo-matrix");
+  document.querySelectorAll(".dp-seg-tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const mode = btn.getAttribute("data-audience");
+      document.querySelectorAll(".dp-seg-tab").forEach(b => b.setAttribute("aria-selected", b === btn ? "true" : "false"));
+      const items = mode === "corporate" ? DATA.corporateClients : DATA.speakingEngagements;
+      matrix.innerHTML = items.map(o => '<div class="dp-logo-cell">' + o.replace(/</g, "&lt;") + '</div>').join("");
+    });
+  });
+
+  // Chapter switcher
+  const chapBox = document.getElementById("dp-chap-box");
+  const chapImg = document.getElementById("dp-chap-img");
+  const chapCap = document.getElementById("dp-chap-cap");
+  const chapCopy = document.getElementById("dp-chap-copy");
+  document.querySelectorAll(".dp-chapter-tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const id = btn.getAttribute("data-chapter");
+      const c = DATA.chapters.find(x => x.id === id);
+      if (!c) return;
+      document.querySelectorAll(".dp-chapter-tab").forEach(b => b.setAttribute("aria-selected", b === btn ? "true" : "false"));
+      chapBox.setAttribute("data-blend", c.blend ? "true" : "false");
+      chapImg.src = c.image;
+      chapImg.alt = c.imageAlt;
+      chapCap.textContent = c.caption;
+      chapCopy.innerHTML =
+        '<span class="dp-eyebrow">' + c.eyebrow + '</span>' +
+        '<h3 style="font-size:clamp(30px,3.4vw,44px);line-height:1.1;color:var(--ink)">' + c.title + '</h3>' +
+        c.paragraphs.map(p => '<p class="dp-body">' + p + '</p>').join("") +
+        '<blockquote class="dp-phil-quote">&ldquo;' + c.quote + '&rdquo;</blockquote>';
+    });
+  });
+
+  // Voice switcher
+  const vTag = document.getElementById("dp-voice-tag");
+  const vQuote = document.getElementById("dp-voice-quote");
+  const vName = document.getElementById("dp-voice-name");
+  const vMeta = document.getElementById("dp-voice-meta");
+  const vOpen = document.getElementById("dp-voice-open");
+  document.querySelectorAll(".dp-voice-tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const id = btn.getAttribute("data-voice");
+      const t = DATA.testimonials.find(x => x.id === id);
+      if (!t) return;
+      document.querySelectorAll(".dp-voice-tab").forEach(b => b.setAttribute("aria-selected", b === btn ? "true" : "false"));
+      vTag.textContent = t.contextTag;
+      vQuote.innerHTML = "&ldquo;" + t.pullQuote + "&rdquo;";
+      vName.textContent = t.name;
+      vMeta.textContent = t.role + " · " + t.organization;
+      vOpen.setAttribute("data-open-testimonial", t.id);
+    });
+  });
+
+  // Testimonial modal
+  const tModal = document.getElementById("dp-t-modal");
+  const closeT = () => {
+    tModal.hidden = true;
+    document.body.style.overflow = "";
+    document.querySelectorAll("[data-open-testimonial]").forEach(b => b.setAttribute("aria-expanded", "false"));
+  };
+  document.addEventListener("click", e => {
+    const trigger = e.target.closest("[data-open-testimonial]");
+    if (!trigger) return;
+    const t = DATA.testimonials.find(x => x.id === trigger.getAttribute("data-open-testimonial"));
+    if (!t) return;
+    document.getElementById("dp-t-tag").textContent = t.contextTag;
+    document.getElementById("dp-t-title").textContent = t.name;
+    document.getElementById("dp-t-meta").textContent = t.role + " · " + t.organization;
+    document.getElementById("dp-t-body").innerHTML = t.fullParagraphs.map(p => '<p class="dp-body">' + p + '</p>').join("");
+    trigger.setAttribute("aria-expanded", "true");
+    tModal.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+  document.getElementById("dp-t-close").addEventListener("click", closeT);
+  tModal.addEventListener("click", e => { if (e.target === tModal) closeT(); });
+
+  // Reel modal
+  const rModal = document.getElementById("dp-r-modal");
+  const closeR = () => { rModal.hidden = true; document.body.style.overflow = ""; };
+  document.getElementById("dp-open-reel").addEventListener("click", () => {
+    rModal.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+  document.getElementById("dp-r-close").addEventListener("click", closeR);
+  rModal.addEventListener("click", e => { if (e.target === rModal) closeR(); });
+  document.getElementById("dp-r-book").addEventListener("click", () => {
+    closeR();
+    jumpToInquiry("Keynote Speaking");
+  });
+
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      closeT();
+      closeR();
+      if (drawer) { drawer.setAttribute("data-open", "false"); menuBtn.setAttribute("aria-expanded", "false"); }
+    }
+  });
+
+  // Inquiry topic jump + chips
+  const setTopic = topic => {
+    selectedTopic = topic;
+    document.querySelectorAll(".dp-topic-chip").forEach(c => {
+      c.setAttribute("data-selected", c.getAttribute("data-topic") === topic ? "true" : "false");
+    });
+  };
+  const jumpToInquiry = topic => {
+    setTopic(topic);
+    document.getElementById("dp-form-status").hidden = true;
+    document.getElementById("connect").scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  document.querySelectorAll("[data-inquiry-topic]").forEach(el => {
+    el.addEventListener("click", () => jumpToInquiry(el.getAttribute("data-inquiry-topic")));
+  });
+  document.querySelectorAll(".dp-topic-chip").forEach(c => {
+    c.addEventListener("click", () => setTopic(c.getAttribute("data-topic")));
+  });
+
+  // Validated inquiry composer
+  const form = document.getElementById("dp-inquiry-form");
+  const statusBox = document.getElementById("dp-form-status");
+  const copyBtn = document.getElementById("dp-copy-btn");
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const nm = document.getElementById("dp-name").value.trim();
+    const em = document.getElementById("dp-email").value.trim();
+    const org = document.getElementById("dp-org").value.trim();
+    const dt = document.getElementById("dp-date").value.trim();
+    const msg = document.getElementById("dp-message").value.trim();
+
+    const en = document.getElementById("err-name");
+    const ee = document.getElementById("err-email");
+    const emsg = document.getElementById("err-message");
+
+    en.hidden = !!nm; en.textContent = "Please share your name so Daphne knows who is reaching out.";
+    ee.hidden = !!(em && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)); ee.textContent = "Please enter a valid email address.";
+    emsg.hidden = !!msg; emsg.textContent = "Add a brief note about your event, team, or goals.";
+
+    if (!en.hidden || !ee.hidden || !emsg.hidden) {
+      statusBox.hidden = true;
+      return;
+    }
+    preparedSummary = [
+      "Topic: " + selectedTopic,
+      "Name: " + nm,
+      "Email: " + em,
+      org ? "Organization: " + org : null,
+      dt ? "Target Date / Location: " + dt : null,
+      "",
+      msg
+    ].filter(x => x !== null).join("\n");
+    statusBox.hidden = false;
+    copyBtn.textContent = "Copy Inquiry Brief";
+  });
+  copyBtn.addEventListener("click", async () => {
+    if (!preparedSummary) return;
+    try {
+      await navigator.clipboard.writeText(preparedSummary);
+      copyBtn.textContent = "Copied Brief";
+    } catch {
+      copyBtn.textContent = "Copy failed";
+    }
+  });
+})();
+</script>
+</body>
+</html>
