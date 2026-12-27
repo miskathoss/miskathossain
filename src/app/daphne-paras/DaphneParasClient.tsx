@@ -9,6 +9,7 @@ import {
   EXPERIENCE_PILLARS,
   INQUIRY_TOPICS,
   KEYNOTE_THEMES,
+  LINKEDIN_URL,
   NAV_ITEMS,
   OFFICIAL_CONNECT_URL,
   OFFICIAL_SITE_URL,
@@ -307,16 +308,16 @@ export default function DaphneParasClient() {
           <div className="dp-wrap dp-hero-grid">
             <div className="dp-hero-copy">
               <span className="dp-eyebrow">
-                Keynote Speaker &middot; Master Facilitator
+                Keynote Speaker &middot; Master Facilitator &middot; Founder, Executive Training Authority
               </span>
               <h1 className="dp-h1">
-                More Than a Message.
-                <em>An Experience.</em>
+                Command the room.
+                <em>Lead with authority.</em>
               </h1>
               <p className="dp-hero-lede">
-                From corporate boardrooms to global stages, Daphne Paras brings
-                commanding presence, genuine connection, and transformative
-                energy to every audience.
+                From corporate boardrooms to global stages, Daphne Paras helps
+                leaders and teams strengthen executive presence, communicate
+                with clarity, and move rooms into action.
               </p>
               <div className="dp-hero-ctas">
                 <button
@@ -324,20 +325,20 @@ export default function DaphneParasClient() {
                   className="dp-btn dp-btn-primary"
                   onClick={() => jumpToInquiry("Keynote Speaking")}
                 >
-                  Book Daphne <span aria-hidden="true">&rarr;</span>
+                  Book Daphne to Speak <span aria-hidden="true">&rarr;</span>
                 </button>
                 <a href="#speaking" className="dp-btn dp-btn-outline">
-                  Explore Experiences
+                  Explore Executive Training
                 </a>
               </div>
               <div className="dp-hero-meta" aria-label="Selected credentials">
                 <div className="dp-meta-item">
-                  <b>Corporate &amp; Global Stages</b>
-                  <span>Google, Salesforce, Delta Air Lines, LinkedIn &amp; SkyTeam</span>
+                  <b>Leadership &amp; Teams</b>
+                  <span>Including professionals from Google, Salesforce, Delta Air Lines, LinkedIn, General Motors, Pinterest, SkyTeam and IAB</span>
                 </div>
                 <div className="dp-meta-item">
-                  <b>Academic &amp; Experiential</b>
-                  <span>M.S. Education &middot; Sundoor Master Firewalk Instructor</span>
+                  <b>Credentials</b>
+                  <span>MSEd (Health Education) &middot; Master Firewalk Instructor (Sundoor)</span>
                 </div>
               </div>
             </div>
@@ -1121,13 +1122,22 @@ export default function DaphneParasClient() {
 
           <div className="dp-footer-bottom">
             <span>&copy; 2026 Daphne Paras. All rights reserved.</span>
-            <a
-              href={OFFICIAL_SITE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              daphneparas.com
-            </a>
+            <div style={{ display: "flex", gap: 20, flexWrap: "wrap" }}>
+              <a
+                href={LINKEDIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a
+                href={OFFICIAL_SITE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                daphneparas.com
+              </a>
+            </div>
           </div>
         </div>
       </footer>

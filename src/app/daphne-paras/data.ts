@@ -1,5 +1,7 @@
 export const OFFICIAL_CONNECT_URL = "https://daphneparas.com/connect";
 export const OFFICIAL_SITE_URL = "https://daphneparas.com/";
+export const LINKEDIN_URL = "https://www.linkedin.com/in/daphneparas";
+export const ETA_URL = "https://www.executivetrainingauthority.com";
 
 export const ASSETS = {
   monogram: "/assets/daphne-paras/dp-monogram.png",
@@ -33,20 +35,21 @@ export const NAV_ITEMS = [
 
 export const PROOF_HIGHLIGHTS = [
   {
-    value: "Global Stages",
-    label: "Google, Salesforce, Delta Air Lines, LinkedIn & SkyTeam",
+    value: "Global Leaders",
+    label:
+      "Worked with leaders and teams including professionals from Google, Salesforce, Delta Air Lines, LinkedIn, General Motors, Pinterest, SkyTeam and IAB",
   },
   {
-    value: "1,800\u00b0F Coals",
-    label: "Sundoor-trained Master Firewalk Instructor & retreat guide",
+    value: "MSEd",
+    label: "Master\u2019s in Health Education",
   },
   {
-    value: "22 Women · 10 Airlines",
-    label: "Two consecutive years leading SkyTeam\u2019s RISE workshop in Amsterdam",
+    value: "Master Firewalk",
+    label: "Master Firewalk Instructor (Sundoor)",
   },
   {
-    value: "M.S. · B.A.",
-    label: "M.S. in Education & B.A. in Communication",
+    value: "Certified Facilitator",
+    label: "Certified Warrior Goddess Facilitator",
   },
 ] as const;
 
@@ -321,11 +324,11 @@ export const ABOUT_CHAPTERS: readonly AboutChapter[] = [
     image: ASSETS.storyHeadshot,
     imageAlt: "Studio portrait of Daphne Paras smiling warmly",
     imageBlend: true,
-    caption: "Corporate rooms, global keynotes & breakthrough retreats",
+    caption: "Corporate rooms, global keynotes & breakthrough experiences",
     paragraphs: [
-      "Daphne has facilitated hundreds of corporate workshops, guided thousands of people across 1,800-degree coals, delivered keynotes, built original leadership programs, and led three weeklong retreats in Teotihuac\u00e1n, Mexico weaving experiential practices with Toltec teachings.",
-      "Her corporate experience spans leaders and teams from Google, Salesforce, LinkedIn, Delta Air Lines, General Motors, Air France, KLM, SkyTeam, and China Airlines.",
-      "Her academic and professional foundation combines a Master of Science in Education, a Bachelor of Arts in Communication, Sundoor Master Firewalk Instructor training (plus her own instructor certification), and extensive executive coaching and facilitation.",
+      "As Founder & CEO of Executive Training Authority (ETA), Daphne leads Authority Labs, Leadership Intensives, Team Experiences, and Strategic Partnerships built to elevate executive presence and team alignment.",
+      "She has worked with leaders and teams including professionals from Google, Salesforce, Delta Air Lines, LinkedIn, General Motors, Pinterest, SkyTeam and IAB.",
+      "Her foundation includes an MSEd (Master\u2019s in Health Education), Master Firewalk Instructor certification (Sundoor), and Certified Warrior Goddess Facilitator training.",
     ],
     highlightQuote:
       "I am the teacher. And I am also the student. I will never stop being both.",

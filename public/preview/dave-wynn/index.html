@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf6f4" />
+  <title>Dave Wynn | Growth Partner &amp; Leadership Coach — Aberdeen, Scotland</title>
+  <meta name="description" content="From managing the business to leading it. 1:1 leadership coaching and Music Mapping for 7-figure founders and 2nd-generation family-business successors." />
+  <meta property="og:title" content="Dave Wynn | From Managing the Business to Leading It." />
+  <meta property="og:image" content="/assets/dave-wynn/dave-sea-hero.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+body { margin: 0; background-color: #faf6f4; color: #1d1528; }
+/* Dave Wynn — Growth Partner Editorial System */
+
+html:has(.dw-root),
+body:has(.dw-root) {
+  background-color: #faf6f4;
+  color: #1d1528;
+}
+
+html:has(.dw-root) {
+  scroll-behavior: smooth;
+}
+
+html:has(.dw-root) ::-webkit-scrollbar-track {
+  background: #faf6f4;
+}
+
+html:has(.dw-root) ::-webkit-scrollbar-thumb {
+  background: rgba(157, 29, 91, 0.28);
+}
+
+.dw-root {
+  --bg: #faf6f4;
+  --surface: #ffffff;
+  --tint: #f2eaee;
+  --navy: #1d1528; /* deep plum-navy echoing discodavewynn.com */
+  --navy-deep: #140e1c;
+  --accent: #9d1d5b; /* WCAG AA 6.4:1 on #faf6f4 — restrained music-world berry */
+  --accent-hover: #7d1548;
+  --accent-light: #e5a3c3; /* crisp on #1d1528 */
+  --muted: #52485c; /* WCAG AAA 8.1:1 on #faf6f4 */
+  --muted-dark: #d7cede;
+  --line: rgba(29, 21, 40, 0.13);
+  --line-dark: rgba(255, 255, 255, 0.15);
+  --font-sans: "Plus Jakarta Sans", Arial, sans-serif;
+  --font-serif: "Newsreader", Georgia, serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--navy);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.dw-root *,
+.dw-root *::before,
+.dw-root *::after {
+  box-sizing: border-box;
+}
+
+.dw-root [hidden] {
+  display: none !important;
+}
+
+:where(.dw-root) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dw-root img {
+  display: block;
+  max-width: 100%;
+}
+
+.dw-root h1,
+.dw-root h2,
+.dw-root h3,
+.dw-root p {
+  margin: 0;
+}
+
+.dw-root :is(a, button):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.dw-root .dw-dark :is(a, button):focus-visible,
+.dw-root .dw-footer :is(a, button):focus-visible {
+  outline-color: var(--accent-light);
+}
+
+.dw-root section[id] {
+  scroll-margin-top: 84px;
+}
+
+.dw-wrap {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* Header */
+.dw-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 246, 244, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.dw-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 76px;
+}
+
+.dw-brand {
+  display: inline-flex;
+  flex-direction: column;
+  min-height: 44px;
+  justify-content: center;
+}
+
+.dw-brand b {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.dw-brand small {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: 2px;
+}
+
+.dw-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.dw-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.dw-links a:hover {
+  color: var(--accent);
+}
+
+.dw-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 24px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.dw-btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+.dw-btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.dw-btn-outline {
+  background: transparent;
+  color: var(--navy);
+  border-color: rgba(29, 21, 40, 0.28);
+}
+
+.dw-btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.dw-btn-light {
+  background: #ffffff;
+  color: var(--navy);
+  border-color: #ffffff;
+}
+
+.dw-btn-light:hover {
+  background: var(--tint);
+}
+
+.dw-btn-ghost-light {
+  background: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.38);
+}
+
+.dw-btn-ghost-light:hover {
+  border-color: var(--accent-light);
+  color: var(--accent-light);
+}
+
+.dw-btn-sm {
+  min-height: 44px;
+  padding: 0 18px;
+  font-size: 12.5px;
+}
+
+.dw-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.dw-mobile-nav {
+  display: none;
+  padding: 12px 20px 20px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.dw-mobile-nav[data-open="true"] {
+  display: block;
+}
+
+.dw-mobile-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Type helpers */
+.dw-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.dw-kicker::before {
+  content: "";
+  width: 24px;
+  height: 1.5px;
+  background: currentColor;
+}
+
+.dw-dark .dw-kicker {
+  color: var(--accent-light);
+}
+
+.dw-h1 {
+  font-size: clamp(38px, 4.9vw, 66px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  color: var(--navy);
+}
+
+.dw-h1 em,
+.dw-h2 em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.dw-h1 em {
+  color: var(--accent);
+}
+
+.dw-h2 {
+  font-size: clamp(30px, 3.8vw, 48px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+  text-wrap: balance;
+}
+
+.dw-dark .dw-h2 {
+  color: #ffffff;
+}
+
+.dw-body {
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: var(--muted);
+}
+
+.dw-dark .dw-body {
+  color: var(--muted-dark);
+}
+
+/* Hero */
+.dw-hero {
+  padding: 56px 0 64px;
+  background:
+    radial-gradient(ellipse 50% 55% at 88% 20%, rgba(157, 29, 91, 0.08), transparent 70%),
+    var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.dw-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.dw-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.dw-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.dw-portrait-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  justify-self: end;
+}
+
+.dw-portrait-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -12px -12px 12px 12px;
+  border: 1px solid rgba(157, 29, 91, 0.3);
+  pointer-events: none;
+}
+
+.dw-portrait-box {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--navy);
+  box-shadow: 0 28px 60px rgba(29, 21, 40, 0.16);
+}
+
+.dw-portrait-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+
+.dw-proof-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 52px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.dw-proof-item b {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+.dw-proof-item span {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* Sections */
+.dw-sec {
+  padding: 96px 0;
+}
+
+.dw-tint {
+  background: var(--tint);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.dw-dark {
+  background: var(--navy);
+  color: #ffffff;
+}
+
+.dw-sec-head {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 48px;
+}
+
+/* For you list */
+.dw-for-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dw-for-card {
+  display: flex;
+  gap: 16px;
+  padding: 26px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  align-items: flex-start;
+}
+
+.dw-for-idx {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-style: italic;
+  color: var(--accent);
+  line-height: 1.1;
+  flex-shrink: 0;
+}
+
+/* Shift cards */
+.dw-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dw-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  height: 100%;
+}
+
+.dw-num {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-style: italic;
+  color: var(--accent);
+}
+
+.dw-card h3 {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+/* Music Mapping */
+.dw-mm-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.dw-mm-steps {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line-dark);
+}
+
+.dw-mm-step {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 16px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.dw-mm-step span {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-style: italic;
+  color: var(--accent-light);
+}
+
+.dw-mm-step h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.dw-mm-photo {
+  max-width: 560px;
+  width: 100%;
+  justify-self: end;
+  border: 1px solid var(--line-dark);
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.dw-mm-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.dw-mm-caption {
+  padding: 16px 20px;
+  font-size: 13px;
+  color: var(--muted-dark);
+  border-top: 1px solid var(--line-dark);
+}
+
+/* Stories */
+.dw-story-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dw-story-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  height: 100%;
+}
+
+.dw-story-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.dw-story-hl {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--navy);
+}
+
+.dw-story-card blockquote {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18.5px;
+  line-height: 1.56;
+  color: var(--navy);
+}
+
+.dw-story-note {
+  font-size: 12px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.dw-story-meta {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.dw-story-meta b {
+  display: block;
+  font-size: 15px;
+  color: var(--navy);
+}
+
+.dw-story-meta span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* About */
+.dw-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.dw-about-img {
+  max-width: 440px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.dw-about-img img {
+  width: 100%;
+  height: auto;
+}
+
+.dw-ac-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  margin-top: 10px;
+  align-self: flex-start;
+}
+
+.dw-ac-badge img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+.dw-ac-badge span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Podcast strip */
+.dw-pod {
+  padding: 40px 0;
+  background: var(--tint);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.dw-pod-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Final CTA & Footer */
+.dw-cta-band {
+  padding: 96px 0;
+  background: var(--navy);
+  color: #ffffff;
+  text-align: center;
+}
+
+.dw-cta-band h2 {
+  font-size: clamp(32px, 4.2vw, 52px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.dw-cta-band p {
+  max-width: 600px;
+  margin: 18px auto 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted-dark);
+}
+
+.dw-footer {
+  background: var(--navy-deep);
+  color: var(--muted-dark);
+  padding: 44px 0;
+  border-top: 1px solid var(--line-dark);
+}
+
+.dw-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.dw-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.dw-footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.dw-footer-links a:hover {
+  color: var(--accent-light);
+}
+
+@media (max-width: 980px) {
+  .dw-hero-grid,
+  .dw-for-grid,
+  .dw-grid-3,
+  .dw-mm-grid,
+  .dw-story-grid,
+  .dw-about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dw-portrait-wrap,
+  .dw-mm-photo {
+    justify-self: start;
+    max-width: 440px;
+  }
+
+  .dw-proof-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 840px) {
+  .dw-links,
+  .dw-nav-cta {
+    display: none;
+  }
+
+  .dw-menu-btn {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .dw-wrap {
+    padding: 0 20px;
+  }
+
+  .dw-hero {
+    padding: 36px 0 48px;
+  }
+
+  .dw-sec,
+  .dw-cta-band {
+    padding: 68px 0;
+  }
+
+  .dw-proof-strip {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .dw-card,
+  .dw-story-card,
+  .dw-for-card {
+    padding: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.dw-root) {
+    scroll-behavior: auto;
+  }
+
+  .dw-root * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+  </style>
+</head>
+<body>
+<div class="dw-root">
+  <header class="dw-header">
+    <div class="dw-wrap dw-nav">
+      <a href="#top" class="dw-brand"><b>Dave Wynn</b><small>Growth Partner</small></a>
+      <nav class="dw-links" aria-label="Primary navigation">
+        <a href="#for-you">Who It&rsquo;s For</a>
+        <a href="#shift">The Shift</a>
+        <a href="#music-mapping">Music Mapping</a>
+        <a href="#stories">Stories</a>
+        <a href="#about">About</a>
+      </nav>
+      <a href="#conversation" class="dw-btn dw-btn-primary dw-btn-sm dw-nav-cta">Book a conversation</a>
+      <button type="button" class="dw-menu-btn" id="dw-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="dw-mobile-menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <nav id="dw-mobile-menu" class="dw-mobile-nav" data-open="false" aria-label="Mobile navigation">
+      <a href="#for-you">Who It&rsquo;s For</a>
+      <a href="#shift">The Shift</a>
+      <a href="#music-mapping">Music Mapping</a>
+      <a href="#stories">Stories</a>
+      <a href="#about">About</a>
+      <a href="#conversation">Book a conversation &rarr;</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="dw-hero">
+      <div class="dw-wrap">
+        <div class="dw-hero-grid">
+          <div class="dw-hero-copy">
+            <span class="dw-kicker">Growth Partner &middot; Aberdeen, Scotland</span>
+            <h1 class="dw-h1">From managing the business to <em>leading it.</em></h1>
+            <p class="dw-body" style="max-width:560px">For 7-figure founders and 2nd-generation family-business successors who have proven they can run the operation&mdash;and are ready to step up into clear, calm, lasting leadership.</p>
+            <div class="dw-hero-ctas">
+              <a href="#conversation" class="dw-btn dw-btn-primary">Book a conversation <span aria-hidden="true">&rarr;</span></a>
+              <a href="#music-mapping" class="dw-btn dw-btn-outline">See how Music Mapping works</a>
+            </div>
+          </div>
+          <div class="dw-portrait-wrap">
+            <div class="dw-portrait-box"><img src="/assets/dave-wynn/dave-sea-hero.jpg" alt="Dave Wynn in a white shirt looking out across the water" /></div>
+          </div>
+        </div>
+        <div class="dw-proof-strip" aria-label="Credentials and reach">
+          <div class="dw-proof-item"><b>16K</b><span>LinkedIn followers</span></div>
+          <div class="dw-proof-item"><b>AC Accredited</b><span>Advanced Coach Practitioner</span></div>
+          <div class="dw-proof-item"><b>20+ Years</b><span>DJ &amp; musical pattern craft</span></div>
+          <div class="dw-proof-item"><b>Aberdeen, UK</b><span>Working with 7-figure founders &amp; successors</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="for-you" class="dw-sec dw-tint" aria-labelledby="dw-for-h">
+      <div class="dw-wrap">
+        <div class="dw-sec-head"><span class="dw-kicker">Is This Your Stage?</span><h2 id="dw-for-h" class="dw-h2">This is for you <em>if&hellip;</em></h2></div>
+        <div class="dw-for-grid">
+          <div class="dw-for-card"><span class="dw-for-idx">01</span><p class="dw-body" style="color:var(--navy)">You lead a 7-figure business or inherited a 2nd-generation family company&mdash;and the rules that got you here no longer fit.</p></div>
+          <div class="dw-for-card"><span class="dw-for-idx">02</span><p class="dw-body" style="color:var(--navy)">You are still in the weeds managing, fixing, or dictating rather than developing leaders around you.</p></div>
+          <div class="dw-for-card"><span class="dw-for-idx">03</span><p class="dw-body" style="color:var(--navy)">You have the track record to prove your capability, yet quietly wonder: &ldquo;What does the next chapter actually look like?&rdquo;</p></div>
+          <div class="dw-for-card"><span class="dw-for-idx">04</span><p class="dw-body" style="color:var(--navy)">You want honest, human coaching grounded in depth&mdash;not corporate jargon or textbook frameworks.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="shift" class="dw-sec" aria-labelledby="dw-shift-h">
+      <div class="dw-wrap">
+        <div class="dw-sec-head">
+          <span class="dw-kicker">Managing to Leading</span>
+          <h2 id="dw-shift-h" class="dw-h2">Three shifts that change how the whole business <em>feels.</em></h2>
+          <p class="dw-body">What got you to a 7-figure business won&rsquo;t carry the next chapter. Real leverage starts when you shift from doing everything yourself to leading with intention.</p>
+        </div>
+        <div class="dw-grid-3">
+          <article class="dw-card"><span class="dw-num">01</span><h3>Clarity</h3><p class="dw-body">Cut through the noise of running everything day-to-day. Surface what actually matters, name the patterns keeping you reactive, and see the direction clearly.</p></article>
+          <article class="dw-card"><span class="dw-num">02</span><h3>Confidence</h3><p class="dw-body">Move out of proving, controlling, or seeking validation from your team. Lead open conversations, trust your judgement, and give people room to step up.</p></article>
+          <article class="dw-card"><span class="dw-num">03</span><h3>Legacy</h3><p class="dw-body">Build a business&mdash;and a life outside it&mdash;that endures beyond constant firefighting. Shift from carrying the weight alone to shaping what lasts.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="music-mapping" class="dw-sec dw-dark" aria-labelledby="dw-mm-h">
+      <div class="dw-wrap dw-mm-grid">
+        <div>
+          <div class="dw-sec-head" style="margin-bottom:32px">
+            <span class="dw-kicker">Signature Experience</span>
+            <h2 id="dw-mm-h" class="dw-h2">Music Mapping&trade;: depth without the <em>small talk.</em></h2>
+            <p class="dw-body">Born from over 20 years behind the decks and grounded in coaching and neuroscience, Music Mapping&trade; uses the songs of your life to surface patterns and clarity faster than ordinary conversation&mdash;then carries those insights into ongoing 1:1 leadership coaching.</p>
+          </div>
+          <div class="dw-mm-steps">
+            <div class="dw-mm-step"><span>01</span><div><h3>Curate the soundtrack of your life</h3><p class="dw-body">Before you ever step into another standard leadership audit, you select the songs that mark turning points, pressures, and moments that shaped how you lead.</p></div></div>
+            <div class="dw-mm-step"><span>02</span><div><h3>Surface hidden patterns &amp; clarity</h3><p class="dw-body">Guided by coaching and neuroscience-informed listening, music bypasses over-analysis&mdash;bringing beliefs, blind spots, and honest priorities into plain view quickly.</p></div></div>
+            <div class="dw-mm-step"><span>03</span><div><h3>Translate insight into ongoing leadership</h3><p class="dw-body">Ongoing 1:1 leadership coaching carries what surfaces into real conversations, team relationships, and day-to-day decisions as you step from managing into leading.</p></div></div>
+          </div>
+        </div>
+        <div class="dw-mm-photo">
+          <img src="/assets/dave-wynn/dave-dj-stage.jpg" alt="Dave Wynn behind the DJ decks celebrating music" />
+          <p class="dw-mm-caption">Over 20 years as a DJ taught Dave how directly music unlocks memory, emotion, and honest reflection.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="stories" class="dw-sec dw-tint" aria-labelledby="dw-stories-h">
+      <div class="dw-wrap">
+        <div class="dw-sec-head"><span class="dw-kicker">Client Stories</span><h2 id="dw-stories-h" class="dw-h2">In their own <em>words.</em></h2></div>
+        <div class="dw-story-grid">
+          <article class="dw-story-card"><span class="dw-story-tag">Founder &amp; Successor</span><h3 class="dw-story-hl">From &pound;500k turnover to over &pound;1m</h3><blockquote>&ldquo;I was dealing with my Dad&rsquo;s estate (after he suddenly passed away), I was running his business, I wasn&rsquo;t working on any personal passion projects. Our business went from &pound;500k turnover to over &pound;1m. Because I got better, I made a better version of myself. It&rsquo;s only later I realised &lsquo;That was because of the coaching!&rsquo;&rdquo;</blockquote><p class="dw-story-note">Individual client story &mdash; not a guarantee of results.</p><div class="dw-story-meta"><b>Chris Thomas</b><span>CEO, Entrepreneur &amp; Musical Artist</span></div></article>
+          <article class="dw-story-card"><span class="dw-story-tag">Family Business</span><h3 class="dw-story-hl">From managing &amp; dictating to leading</h3><blockquote>&ldquo;As a 2nd generation family business owner, I was stuck in a rut in business, conforming to rules &amp; regulations, managing, dictating rather than leading. This experience turned around the relationship I have with my team, my family and myself. I learned to listen and not judge. I gained the confidence to have conversations and share openly with people.&rdquo;</blockquote><div class="dw-story-meta"><b>Carol Gray</b><span>2nd-Generation Family Business Owner &amp; Training Director</span></div></article>
+          <article class="dw-story-card"><span class="dw-story-tag">Music Mapping</span><h3 class="dw-story-hl">Music Mapping breakthrough</h3><blockquote>&ldquo;I was coming into it feeling a bit burnt out. What is amazing about what you&rsquo;ve done is it allows you to reconnect with those incredible moments in your life through the music. That was one of the most, if not THE MOST powerful session I&rsquo;ve ever been involved in, in my life!&rdquo;</blockquote><div class="dw-story-meta"><b>Gerry McGread</b><span>2nd-Generation Family Business Owner</span></div></article>
+          <article class="dw-story-card"><span class="dw-story-tag">1:1 Coaching</span><h3 class="dw-story-hl">Transformational</h3><blockquote>&ldquo;I have been trying to sum up my coaching experience with Dave in one word and it is &lsquo;transformational&rsquo; &mdash; the key element for me was trust, which Dave built instantly. Everything else flowed from that. Dave is the coach to whom I would return.&rdquo;</blockquote><div class="dw-story-meta"><b>Lesley Billingham</b><span>Director, Writer &amp; Coach</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="dw-sec" aria-labelledby="dw-about-h">
+      <div class="dw-wrap dw-about-grid">
+        <div class="dw-about-img"><img src="/assets/dave-wynn/dave-dj-origin.jpg" alt="Dave Wynn wearing DJ headphones smiling directly at the camera" /></div>
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <span class="dw-kicker">About Dave</span>
+          <h2 id="dw-about-h" class="dw-h2">Aberdeen roots. 20+ years behind the decks. <em>All in as your coach.</em></h2>
+          <p class="dw-body">Based in Aberdeen, Scotland, Dave grew up moving regularly as an RAF kid&mdash;learning adaptability, resilience, and instant rapport long before becoming a coach.</p>
+          <p class="dw-body">For more than two decades, music has been central to his life as a DJ. By combining deep listening, mindfulness, and neuroscience-informed coaching with Music Mapping&trade;, he created a distinct space where accomplished founders drop the armour and find honest clarity about who they are and how they want to lead.</p>
+          <div class="dw-ac-badge"><img src="/assets/dave-wynn/dave-ac-logo.png" alt="Association for Coaching logo" /><span>AC Accredited Advanced Coach Practitioner</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dw-pod" aria-label="Podcast">
+      <div class="dw-wrap dw-pod-inner">
+        <div>
+          <span class="dw-kicker">Podcast</span>
+          <h2 style="font-size:26px;font-weight:800;letter-spacing:-0.02em;margin-top:6px">Deeper Than Disco</h2>
+          <p class="dw-body" style="margin-top:4px">Conversations on leadership, identity, music, and the stories beneath success.</p>
+        </div>
+        <a href="https://open.spotify.com/show/5uUfwvcMlqzhgUq66rr2U7" target="_blank" rel="noopener noreferrer" class="dw-btn dw-btn-outline dw-btn-sm">Listen on Spotify &rarr;</a>
+      </div>
+    </section>
+
+    <section id="conversation" class="dw-cta-band">
+      <div class="dw-wrap">
+        <span class="dw-kicker" style="color:var(--accent-light);margin-bottom:16px">Start the conversation</span>
+        <h2>Ready to move from managing the business to leading it?</h2>
+        <p>A conversation with Dave is simply a straight talk about where you are right now, what feels stuck as the business grows, and whether Music Mapping&trade; and 1:1 leadership coaching are the right fit for your next chapter.</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px">
+          <a href="https://www.linkedin.com/in/dave-wynn-growth-partner" target="_blank" rel="noopener noreferrer" class="dw-btn dw-btn-light">Connect on LinkedIn &rarr;</a>
+          <a href="https://www.discodavewynn.com/raves" target="_blank" rel="noopener noreferrer" class="dw-btn dw-btn-ghost-light">Read more client stories</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dw-footer">
+    <div class="dw-wrap dw-footer-inner">
+      <div><b style="color:#ffffff;letter-spacing:0.14em">DAVE WYNN</b><p style="font-size:12.5px;margin-top:4px">Growth Partner &amp; Leadership Coach &middot; Aberdeen, Scotland</p></div>
+      <nav class="dw-footer-links" aria-label="Footer links">
+        <a href="https://www.linkedin.com/in/dave-wynn-growth-partner" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://open.spotify.com/show/5uUfwvcMlqzhgUq66rr2U7" target="_blank" rel="noopener noreferrer">Deeper Than Disco</a>
+        <a href="https://www.discodavewynn.com/raves" target="_blank" rel="noopener noreferrer">Client Raves</a>
+      </nav>
+    </div>
+  </footer>
+</div>
+<script>
+(() => {
+  const btn = document.getElementById("dw-menu-btn");
+  const nav = document.getElementById("dw-mobile-menu");
+  if (btn && nav) {
+    btn.addEventListener("click", () => {
+      const o = nav.getAttribute("data-open") === "true";
+      nav.setAttribute("data-open", o ? "false" : "true");
+      btn.setAttribute("aria-expanded", o ? "false" : "true");
+    });
+    nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      nav.setAttribute("data-open", "false");
+      btn.setAttribute("aria-expanded", "false");
+    }));
+  }
+})();
+</script>
+</body>
+</html>

@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title:
     "Daphne Paras | Keynote Speaker, Master Facilitator & Executive Coach",
   description:
-    "From corporate boardrooms to global stages, Daphne Paras brings commanding presence, genuine connection, and transformative leadership experiences to Google, Salesforce, Delta Air Lines, SkyTeam and more.",
+    "Command the room. Lead with authority. Daphne Paras — Keynote Speaker, Master Facilitator, and Founder of Executive Training Authority (ETA).",
   alternates: {
     canonical: "https://miskathossain.net/daphne-paras",
   },
   openGraph: {
-    title: "Daphne Paras | More Than a Message. An Experience.",
+    title: "Daphne Paras | Command the Room. Lead with Authority.",
     description:
       "Keynote speaking, executive facilitation, transformational firewalk experiences, and event emceeing by Daphne Paras.",
     url: "https://miskathossain.net/daphne-paras",
