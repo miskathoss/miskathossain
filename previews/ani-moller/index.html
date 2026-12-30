@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#FCF8FC" />
+  <title>Ani Møller | Leadership Coaching Built for Your Brain</title>
+  <meta name="description" content="Strengths-based executive and leadership coaching for autistic, ADHD and neurodivergent leaders in Australia and beyond." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&amp;display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --bg: #FCF8FC;
+  --surface: #FFFFFF;
+  --tint: #F4E9F6;
+  --ink: #25183B;
+  --muted: #524168;
+  --dark: #3A2766;
+  --dark-muted: #E5DAF5;
+  --accent: #6E3AA6;
+  --accent-ink: #ffffff;
+  --accent-soft: #F5CA6B;
+  --cta-bg: #4D2C87;
+  --line: rgba(37,24,59,0.12);
+  --line-dark: rgba(255,255,255,0.18);
+  --font-display: 'Work Sans', Arial, sans-serif;
+  --font-body: 'Work Sans', Arial, sans-serif;
+  --font-italic: 'Work Sans', Arial, sans-serif;
+  --radius: 18px;
+  --btn-radius: 999px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 17.5px; line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p { margin: 0; }
+
+:is(a, button):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.sec-dark :is(a, button):focus-visible, .sec-cta :is(a, button):focus-visible, footer :is(a, button):focus-visible { outline-color: #ffffff; }
+section[id] { scroll-margin-top: 84px; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+
+/* Header */
+header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg) 93%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
+.brand { display: inline-flex; align-items: center; min-height: 44px; flex-shrink: 0; }
+.brand-logo { height: 42px; width: auto; max-width: 210px; object-fit: contain; }
+.brand-logo.logo-multiply { mix-blend-mode: multiply; }
+.logo-pill { display: inline-flex; align-items: center; padding: 6px 14px; background: var(--dark); border-radius: 10px; }
+.logo-pill .brand-logo { height: 34px; }
+.wordmark { display: inline-flex; flex-direction: column; }
+.wordmark b { font-family: var(--font-display); font-size: 19px; font-weight: 700; letter-spacing: 0.08em; color: var(--ink); line-height: 1.1; }
+.wordmark small { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-top: 2px; }
+.links { display: flex; align-items: center; gap: 24px; }
+.links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 600; color: var(--muted); transition: color 0.2s ease; }
+.links a:hover { color: var(--accent); }
+.menu-btn { display: none; width: 44px; height: 44px; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line); color: var(--ink); cursor: pointer; border-radius: var(--radius); }
+.mobile-nav { display: none; padding: 12px 20px 20px; background: var(--bg); border-top: 1px solid var(--line); }
+.mobile-nav[data-open="true"] { display: block; }
+.mobile-nav a { display: flex; align-items: center; min-height: 46px; font-size: 14px; font-weight: 600; border-bottom: 1px solid var(--line); color: var(--ink); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; font-family: var(--font-body); font-size: 13px; font-weight: 700; letter-spacing: 0.02em; border: 1px solid transparent; border-radius: var(--btn-radius); cursor: pointer; transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease; }
+.btn:active { transform: scale(0.985); }
+.btn-sm { min-height: 44px; padding: 0 18px; font-size: 12.5px; }
+.btn-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn-primary:hover { filter: brightness(0.9); }
+.btn-outline { background: transparent; color: var(--ink); border-color: color-mix(in srgb, var(--ink) 32%, transparent); }
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+.btn-light { background: #ffffff; color: #16161a; border-color: #ffffff; }
+.btn-light:hover { opacity: 0.92; }
+.btn-ghost-light { background: transparent; color: #ffffff; border-color: rgba(255,255,255,0.45); }
+.btn-ghost-light:hover { border-color: #ffffff; background: rgba(255,255,255,0.08); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.btn-row.center { justify-content: center; }
+
+/* Type */
+.kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+.kicker::before { content: ""; width: 22px; height: 1.5px; background: currentColor; }
+.sec-dark .kicker, .hero-full-dark .kicker, .sec-cta .kicker { color: var(--accent-soft); }
+.h1 { font-family: var(--font-display); font-size: clamp(36px, 4.9vw, 66px); font-weight: 700; line-height: 1.06; letter-spacing: -0.025em; color: var(--ink); text-wrap: balance; }
+.h2 { font-family: var(--font-display); font-size: clamp(28px, 3.6vw, 46px); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; color: var(--ink); text-wrap: balance; }
+.h1 em, .h2 em { font-family: var(--font-italic); font-style: italic; font-weight: 500; color: var(--accent); }
+.hero-full-dark .h1, .hero-full-dark .h1 em, .sec-dark .h2, .sec-cta .h2 { color: #ffffff; }
+.sec-dark .h2 em, .sec-cta .h2 em { color: var(--accent-soft); }
+.hero-sub, .lede { font-size: 18.5px; line-height: 1.7; color: var(--muted); max-width: 600px; }
+.hero-full-dark .hero-sub, .sec-dark .lede, .sec-cta .lede { color: var(--dark-muted); }
+.body { font-size: 17.5px; line-height: 1.72; color: var(--muted); }
+.sec-dark .body { color: var(--dark-muted); }
+.fine-note { margin-top: 20px; font-size: 12.5px; color: var(--muted); font-style: italic; }
+.sec-dark .fine-note { color: var(--dark-muted); }
+
+/* Hero */
+.hero { position: relative; padding: 60px 0 72px; overflow: hidden; border-bottom: 1px solid var(--line); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; position: relative; z-index: 2; }
+.hero-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.hero-chip { display: inline-flex; padding: 8px 14px; font-size: 12px; font-weight: 600; background: var(--tint); border: 1px solid var(--line); color: var(--ink); border-radius: var(--radius); }
+.hero-frame { width: 100%; max-width: 460px; justify-self: end; position: relative; }
+.hero-frame::before { content: ""; position: absolute; inset: -10px -10px 12px 12px; border: 1px solid color-mix(in srgb, var(--accent) 34%, transparent); pointer-events: none; border-radius: inherit; }
+.hero-img-box { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: var(--tint); border-radius: var(--radius); box-shadow: 0 26px 56px rgba(0,0,0,0.14); }
+.hero-img-box img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.frame-arch, .frame-arch .hero-img-box { border-radius: 240px 240px 6px 6px; }
+.frame-circle, .frame-circle .hero-img-box { border-radius: 999px; aspect-ratio: 1 / 1; }
+.frame-canvas .hero-img-box { border: 10px solid var(--surface); box-shadow: 0 22px 50px rgba(0,0,0,0.14); }
+.frame-landscape { max-width: 560px; }
+.frame-landscape .hero-img-box { aspect-ratio: 16 / 10; }
+.hero-motif-box { display: flex; align-items: center; justify-content: center; padding: 40px; border: 1px solid var(--line); background: var(--tint); border-radius: var(--radius); min-height: 300px; }
+.motif-compass { width: 200px; height: 200px; }
+.motif-crescent { width: 150px; height: 150px; }
+.motif-equals { width: 140px; height: 84px; }
+.motif-contours { position: absolute; right: 0; bottom: 0; width: 640px; max-width: 90%; pointer-events: none; opacity: 0.9; }
+.motif-horizon { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; pointer-events: none; }
+.motif-wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 56px; pointer-events: none; }
+
+.hero-full-dark { min-height: 580px; display: flex; align-items: center; background: var(--dark); color: #fff; border-bottom: none; padding: 92px 0; }
+.hero-bg-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; opacity: 0.48; }
+.hero-scrim { position: absolute; inset: 0; background: linear-gradient(95deg, rgba(14,16,18,0.88) 0%, rgba(14,16,18,0.62) 55%, rgba(14,16,18,0.34) 100%); }
+.hero-full-inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; max-width: 780px; }
+.hero-typo { text-align: center; padding: 96px 0; background: var(--tint); }
+.hero-typo-inner { display: flex; flex-direction: column; align-items: center; gap: 22px; max-width: 820px; margin: 0 auto; }
+.hero-typo .hero-sub { margin: 0 auto; }
+
+/* Sections */
+.sec { padding: 112px 0; }
+.sec-proof { padding: 44px 0; border-bottom: 1px solid var(--line); }
+.sec-tint { background: var(--tint); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.sec-dark { background: var(--dark); color: #ffffff; }
+.sec-cta { background: var(--cta-bg); color: #ffffff; text-align: center; }
+.sec-head { max-width: 740px; display: flex; flex-direction: column; gap: 14px; margin-bottom: 44px; }
+.cta-inner { display: flex; flex-direction: column; align-items: center; gap: 18px; max-width: 760px; margin: 0 auto; }
+.cta-note { font-size: 13px; color: rgba(255,255,255,0.8); max-width: 560px; }
+
+/* Proof grid */
+.proof-grid { display: grid; gap: 24px; }
+.proof-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.proof-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.proof-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.stat b { display: block; font-family: var(--font-display); font-size: clamp(24px, 2.6vw, 32px); font-weight: 700; color: var(--ink); line-height: 1.1; }
+.sec-dark .stat b { color: #fff; }
+.stat span { display: block; font-size: 13px; color: var(--muted); margin-top: 6px; }
+.sec-dark .stat span { color: var(--dark-muted); }
+
+/* Cards */
+.grid { display: grid; gap: 24px; }
+.grid.cols-1 { grid-template-columns: 1fr; max-width: 820px; }
+.grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; height: 100%; }
+.sec-dark .card { background: rgba(255,255,255,0.05); border-color: var(--line-dark); }
+.card-img { aspect-ratio: 16 / 10; overflow: hidden; background: var(--tint); }
+.card-img img { width: 100%; height: 100%; object-fit: cover; }
+.card-img.contain { aspect-ratio: 4 / 3; padding: 20px; display: flex; align-items: center; justify-content: center; background: var(--tint); }
+.card-img.contain img { width: auto; height: 100%; max-width: 100%; object-fit: contain; border-radius: 2px; box-shadow: 0 10px 26px rgba(0,0,0,0.18); }
+.card-inner { display: flex; flex-direction: column; gap: 12px; padding: 28px; flex: 1; }
+.card-num { font-family: var(--font-italic); font-style: italic; font-size: 22px; color: var(--accent); }
+.sec-dark .card-num { color: var(--accent-soft); }
+.card-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+.sec-dark .card-tag { color: var(--accent-soft); }
+.card h3 { font-family: var(--font-display); font-size: 24px; font-weight: 700; line-height: 1.2; color: var(--ink); }
+.sec-dark .card h3 { color: #ffffff; }
+.voice-quote { margin: 0; font-family: var(--font-italic); font-style: italic; font-size: 18px; line-height: 1.5; color: var(--ink); }
+.card-link { margin-top: auto; padding-top: 10px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); display: inline-flex; align-items: center; min-height: 44px; }
+.card-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Lists / Chips / Logos */
+.clean-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.clean-list.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.list-item { display: flex; gap: 14px; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); font-size: 15px; line-height: 1.6; }
+.sec-dark .list-item { background: rgba(255,255,255,0.05); border-color: var(--line-dark); color: var(--dark-muted); }
+.list-idx { font-family: var(--font-italic); font-style: italic; font-size: 20px; color: var(--accent); flex-shrink: 0; }
+.sec-dark .list-idx { color: var(--accent-soft); }
+.chip-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.chip { padding: 12px 20px; background: var(--surface); border: 1px solid var(--line); font-family: var(--font-display); font-size: 18px; font-weight: 600; color: var(--ink); border-radius: var(--radius); }
+.logo-strip { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.logo-cell { display: inline-flex; align-items: center; justify-content: center; padding: 16px 22px; background: #ffffff; border: 1px solid var(--line); min-height: 76px; border-radius: var(--radius); }
+.logo-cell img { max-height: 44px; max-width: 145px; width: auto; height: auto; object-fit: contain; }
+
+/* Quotes */
+.quote-card { display: flex; flex-direction: column; gap: 16px; padding: 30px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); height: 100%; }
+.sec-dark .quote-card { background: rgba(255,255,255,0.05); border-color: var(--line-dark); }
+.quote-solo { padding: 40px; border-left: 3px solid var(--accent); }
+.quote-card blockquote { margin: 0; font-family: var(--font-italic); font-style: italic; font-size: 19px; line-height: 1.56; color: var(--ink); }
+.sec-dark .quote-card blockquote { color: #ffffff; }
+.q-note { font-size: 12px; color: var(--muted); }
+.quote-meta { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); }
+.sec-dark .quote-meta { border-color: var(--line-dark); }
+.quote-meta b { display: block; font-size: 15px; color: var(--ink); }
+.sec-dark .quote-meta b { color: #fff; }
+.quote-meta span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.sec-dark .quote-meta span { color: var(--dark-muted); }
+
+/* Split */
+.split-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.split-copy { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.split-media { width: 100%; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--tint); justify-self: center; }
+.split-media img { width: 100%; height: auto; max-height: 540px; object-fit: cover; object-position: 50% 20%; }
+.split-media.contain img { object-fit: contain; background: var(--surface); padding: 18px; }
+.media-cap { padding: 12px 16px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); background: var(--surface); }
+.split-panel { padding: 44px; border: 1px solid var(--line); background: var(--tint); border-radius: var(--radius); display: flex; flex-direction: column; gap: 22px; align-items: center; text-align: center; }
+.panel-quote { font-family: var(--font-italic); font-style: italic; font-size: 24px; line-height: 1.4; color: var(--ink); }
+.tick-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.tick-list li { display: flex; gap: 10px; font-size: 15px; color: var(--muted); }
+.tick-list li::before { content: "✓"; color: var(--accent); font-weight: 800; }
+.sec-dark .tick-list li::before { color: var(--accent-soft); }
+.inline-badge { display: inline-flex; align-items: center; gap: 14px; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.inline-badge img { height: 42px; width: auto; object-fit: contain; }
+.inline-badge span { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+
+/* Steps */
+.steps-list { border-top: 1px solid var(--line); }
+.sec-dark .steps-list { border-color: var(--line-dark); }
+.step-row { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.sec-dark .step-row { border-color: var(--line-dark); }
+.step-num { font-family: var(--font-italic); font-style: italic; font-size: 26px; color: var(--accent); line-height: 1.1; }
+.sec-dark .step-num { color: var(--accent-soft); }
+.step-row h3 { font-family: var(--font-display); font-size: 23px; font-weight: 700; margin-bottom: 8px; color: var(--ink); }
+.sec-dark .step-row h3 { color: #ffffff; }
+
+/* Footer */
+footer { background: #3A2766; color: var(--dark-muted); padding: 42px 0; border-top: 1px solid var(--line-dark); }
+.foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+.foot-brand b { display: block; font-family: var(--font-display); font-size: 18px; letter-spacing: 0.08em; color: #ffffff; }
+.foot-brand span { font-size: 12.5px; color: var(--dark-muted); }
+.foot-links { display: flex; flex-wrap: wrap; gap: 22px; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 600; color: #ffffff; }
+.foot-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 960px) {
+  .hero-grid, .split-grid, .grid.cols-3, .grid.cols-2, .grid.cols-4, .clean-list.cols-2 { grid-template-columns: 1fr; }
+  .proof-grid.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-frame { justify-self: start; max-width: 400px; }
+}
+@media (max-width: 820px) {
+  .links, .nav-cta { display: none; }
+  .menu-btn { display: inline-flex; }
+}
+@media (max-width: 640px) {
+  .wrap { padding: 0 20px; }
+  .hero { padding: 40px 0 52px; }
+  .sec { padding: 64px 0; }
+  .proof-grid.cols-4, .proof-grid.cols-3, .proof-grid.cols-2 { grid-template-columns: 1fr; }
+  .card-inner, .quote-card, .quote-solo, .split-panel { padding: 24px; }
+  .btn-row .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#top" class="brand" aria-label="Ani Møller, return to top"><span class="logo-pill"><img src="/assets/ani-moller/logo-ani.png" alt="Ani Møller" class="brand-logo" /></span></a>
+      <nav class="links" aria-label="Primary navigation"><a href="#who">Who It’s For</a><a href="#story">Story</a><a href="#programmes">Programmes</a><a href="#testimonials">Stories</a></nav>
+      <a href="https://animoller.com/contact" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta">Book a free discovery session</a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" data-open="false" aria-label="Mobile navigation"><a href="#who">Who It’s For</a><a href="#story">Story</a><a href="#programmes">Programmes</a><a href="#testimonials">Stories</a><a href="https://animoller.com/contact" target="_blank" rel="noopener noreferrer">Book a free discovery session &rarr;</a></nav>
+  </header>
+  <main>
+    <section id="top" class="hero hero-circle">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">Melbourne, Australia · They / She</p>
+      <h1 class="h1">Leadership coaching built for <em>your brain.</em></h1>
+      <p class="hero-sub">Strengths-based coaching for autistic, ADHD and neurodivergent leaders—moving from distress and masking to thriving with fizz.</p>
+      <div class="btn-row"><a href="https://animoller.com/contact" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a free discovery session</a><a href="#programmes" class="btn btn-outline">See programmes</a></div>
+      
+    </div>
+    <div class="hero-frame frame-circle" style="max-width:380px"><div class="hero-img-box"><img src="/assets/ani-moller/ani-portrait.jpg" alt="Ani Møller smiling warmly, wearing glasses" style="object-position:50% 20%" /></div></div>
+  </div>
+  <svg class="motif-wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,80 480,0 720,38 C960,76 1200,12 1440,42 L1440,72 L0,72 Z" fill="var(--bg)"/></svg>
+</section>
+    <section id="who" class="sec sec-tint"><div class="wrap"><div class="sec-head"><p class="kicker">Who This Is For</p><h2 class="h2">Coaching that actually fits how you think.</h2></div><ul class="clean-list cols-2"><li class="list-item"><span class="list-idx">01</span><div>Autistic, ADHD and neurodivergent leaders (diagnosed or self-identified) tired of masking through burnout.</div></li><li class="list-item"><span class="list-idx">02</span><div>New and senior leaders, engineers, designers, founders and agency directors navigating people and overload.</div></li><li class="list-item"><span class="list-idx">03</span><div>High achievers who found traditional therapy or coaching didn’t work for their brain.</div></li><li class="list-item"><span class="list-idx">04</span><div>HR teams and companies building genuinely neuro-affirming support for high performers.</div></li></ul></div></section>
+<section id="story" class="sec sec-plain"><div class="wrap split-grid"><div class="split-copy"><p class="kicker">Ani’s Story</p><h2 class="h2">Diagnosed at 41. Ex-Executive Director leading 400 staff.</h2><p class="body">Before being diagnosed as autistic and ADHD at 41, Ani spent years masking and cycling through burnout—all while serving as Executive Director of a digital agency leading 400 staff and multi-million-dollar technology projects.</p><p class="body">Once diagnosed, the mismatch became clear: conventional advice focused on fixing challenges instead of building around strengths. Now Ani helps neurodivergent leaders move from distress to “fizz”—enthusiastically enjoying work and life.</p></div><div class="split-media" style="max-width:480px"><img src="/assets/ani-moller/ani-stage.jpg" alt="Ani Møller speaking on stage" /></div></div></section>
+<section class="sec sec-tint"><div class="wrap"><div class="sec-head"><p class="kicker">Qualifications &amp; Experience</p><h2 class="h2">Lived experience backed by formal training.</h2></div><div class="chip-row"><span class="chip">ICF Professional Coach</span><span class="chip">Certified ADHD Life Coach (IACT Center)</span><span class="chip">Positive Intelligence Coach</span><span class="chip">Certified Trauma-Informed Coach</span><span class="chip">15 years leadership</span><span class="chip">25 years project management</span><span class="chip">Certified Mental Health First Aider</span></div></div></section>
+<section id="programmes" class="sec sec-dark"><div class="wrap"><div class="sec-head"><p class="kicker">8-Week Group Programmes</p><h2 class="h2">Practical strategies that actually stick.</h2></div><div class="grid cols-2"><article class="card"><div class="card-inner"><span class="card-num">01</span><span class="card-tag">8-Week Programme · Starts 5 Feb 2027</span><h3>Overwhelm to Action</h3><p class="body">Focused on task management, organising your work and to-dos, and understanding how your brain works to build sustainable strategies.</p><a href="https://animoller.com/" target="_blank" rel="noopener noreferrer" class="card-link">Learn more &rarr;</a></div></article><article class="card"><div class="card-inner"><span class="card-num">02</span><span class="card-tag">8-Week Programme · Next cohort TBA</span><h3>Mental Fitness For Life</h3><p class="body">Designed to shift burnout cycles, rumination, imposter syndrome and reactivity into calm, intentional responses at work.</p><a href="https://animoller.com/" target="_blank" rel="noopener noreferrer" class="card-link">Learn more &rarr;</a></div></article></div></div></section>
+<section id="testimonials" class="sec sec-plain"><div class="wrap"><div class="sec-head"><p class="kicker">Client Stories</p><h2 class="h2">From feeling misunderstood to thriving.</h2></div><div class="grid cols-3"><article class="quote-card"><blockquote>&ldquo;What makes working with Ani so valuable is that she has lived the realities I’m navigating. She helps me arrive at the right answers rather than simply telling me what to do.&rdquo;</blockquote><div class="quote-meta"><b>Nadine</b><span>General Manager</span></div></article><article class="quote-card"><blockquote>&ldquo;Being in a learning space with other AuDHD women, non-binary and trans people felt incredibly safe, open, and generous. No one tried to fix my problems—there was space to show up as we were.&rdquo;</blockquote><div class="quote-meta"><b>ND Mental Fitness participant</b><span>Group Programme</span></div></article><article class="quote-card"><blockquote>&ldquo;Ani helped me come to grips with a late ADHD + Autism diagnosis and introduced neurodivergent-friendly strategies that I’m still using, more than a year later.&rdquo;</blockquote><div class="quote-meta"><b>Michael</b><span>Attorney</span></div></article></div></div></section>
+<section class="sec sec-cta"><div class="wrap cta-inner"><p class="kicker">Ready to move from distress to fizz?</p><h2 class="h2">Book your free discovery session.</h2><p class="lede">Welcoming clients in Australian Eastern Time—commonly Australia, New Zealand and the United States.</p><div class="btn-row center"><a href="https://animoller.com/contact" target="_blank" rel="noopener noreferrer" class="btn btn-light">Book a free discovery session</a><a href="https://animoller.com/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light">Visit animoller.com</a></div></div></section>
+  </main>
+  <footer>
+    <div class="wrap foot-inner">
+      <div class="foot-brand"><b>Ani Møller</b><span>Ani Møller Coaching · ABN 55676487826 · Melbourne, Australia</span></div>
+      <nav class="foot-links" aria-label="Footer links"><a href="https://animoller.com/" target="_blank" rel="noopener noreferrer">animoller.com</a><a href="https://animoller.com/contact" target="_blank" rel="noopener noreferrer">Contact</a></nav>
+    </div>
+  </footer>
+  <script>
+  (() => {
+    const btn = document.getElementById("menu-btn");
+    const nav = document.getElementById("mobile-nav");
+    if (btn && nav) {
+      btn.addEventListener("click", () => {
+        const open = nav.getAttribute("data-open") === "true";
+        nav.setAttribute("data-open", open ? "false" : "true");
+        btn.setAttribute("aria-expanded", open ? "false" : "true");
+      });
+      nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+        nav.setAttribute("data-open", "false");
+        btn.setAttribute("aria-expanded", "false");
+      }));
+    }
+  })();
+  </script>
+</body>
+</html>
